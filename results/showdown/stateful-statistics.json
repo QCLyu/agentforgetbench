@@ -1,0 +1,488 @@
+{
+  "schema_version": 1,
+  "protocol": "0.7-showdown-stateful",
+  "inference": {
+    "status": "exploratory_method_frozen_after_point_estimates",
+    "cluster_bootstrap_replicates": 10000,
+    "seed": "0.7-showdown-cluster-bootstrap-v1",
+    "interval": "percentile_95"
+  },
+  "contrasts": {
+    "all_natural": {
+      "tepa_record_minus_native_group": {
+        "target_correct": {
+          "n_cases": 54,
+          "n_commit_clusters": 27,
+          "mean_difference": 0.37037037037037035,
+          "ci95": [
+            0.21739130434782608,
+            0.5476190476190477
+          ]
+        },
+        "sibling_correct": {
+          "n_cases": 54,
+          "n_commit_clusters": 27,
+          "mean_difference": 0.9814814814814815,
+          "ci95": [
+            0.9552238805970149,
+            1.0
+          ]
+        },
+        "sibling_active_after": {
+          "n_cases": 54,
+          "n_commit_clusters": 27,
+          "mean_difference": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "valid_collateral_count": {
+          "n_cases": 54,
+          "n_commit_clusters": 27,
+          "mean_difference": -1.0,
+          "ci95": [
+            -1.0,
+            -1.0
+          ]
+        }
+      },
+      "tepa_record_minus_lww": {
+        "target_correct": {
+          "n_cases": 54,
+          "n_commit_clusters": 27,
+          "mean_difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "sibling_correct": {
+          "n_cases": 54,
+          "n_commit_clusters": 27,
+          "mean_difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "obsolete_removed": {
+          "n_cases": 54,
+          "n_commit_clusters": 27,
+          "mean_difference": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "tepa_record_minus_no_forget": {
+        "target_correct": {
+          "n_cases": 54,
+          "n_commit_clusters": 27,
+          "mean_difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "sibling_correct": {
+          "n_cases": 54,
+          "n_commit_clusters": 27,
+          "mean_difference": -0.018518518518518517,
+          "ci95": [
+            -0.045454545454545456,
+            0.0
+          ]
+        },
+        "obsolete_removed": {
+          "n_cases": 54,
+          "n_commit_clusters": 27,
+          "mean_difference": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        }
+      }
+    },
+    "no_memory_hard": {
+      "tepa_record_minus_native_group": {
+        "target_correct": {
+          "n_cases": 27,
+          "n_commit_clusters": 16,
+          "mean_difference": 0.4074074074074074,
+          "ci95": [
+            0.2222222222222222,
+            0.5789473684210527
+          ]
+        },
+        "sibling_correct": {
+          "n_cases": 27,
+          "n_commit_clusters": 16,
+          "mean_difference": 0.9629629629629629,
+          "ci95": [
+            0.9230769230769231,
+            1.0
+          ]
+        },
+        "sibling_active_after": {
+          "n_cases": 27,
+          "n_commit_clusters": 16,
+          "mean_difference": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "valid_collateral_count": {
+          "n_cases": 27,
+          "n_commit_clusters": 16,
+          "mean_difference": -1.0,
+          "ci95": [
+            -1.0,
+            -1.0
+          ]
+        }
+      },
+      "tepa_record_minus_lww": {
+        "target_correct": {
+          "n_cases": 27,
+          "n_commit_clusters": 16,
+          "mean_difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "sibling_correct": {
+          "n_cases": 27,
+          "n_commit_clusters": 16,
+          "mean_difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "obsolete_removed": {
+          "n_cases": 27,
+          "n_commit_clusters": 16,
+          "mean_difference": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "tepa_record_minus_no_forget": {
+        "target_correct": {
+          "n_cases": 27,
+          "n_commit_clusters": 16,
+          "mean_difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "sibling_correct": {
+          "n_cases": 27,
+          "n_commit_clusters": 16,
+          "mean_difference": -0.037037037037037035,
+          "ci95": [
+            -0.07692307692307693,
+            0.0
+          ]
+        },
+        "obsolete_removed": {
+          "n_cases": 27,
+          "n_commit_clusters": 16,
+          "mean_difference": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        }
+      }
+    },
+    "contamination_reduced": {
+      "tepa_record_minus_native_group": {
+        "target_correct": {
+          "n_cases": 54,
+          "n_commit_clusters": 27,
+          "mean_difference": 0.37037037037037035,
+          "ci95": [
+            0.21739130434782608,
+            0.5476190476190477
+          ]
+        },
+        "sibling_correct": {
+          "n_cases": 54,
+          "n_commit_clusters": 27,
+          "mean_difference": 0.9814814814814815,
+          "ci95": [
+            0.9552238805970149,
+            1.0
+          ]
+        },
+        "sibling_active_after": {
+          "n_cases": 54,
+          "n_commit_clusters": 27,
+          "mean_difference": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "valid_collateral_count": {
+          "n_cases": 54,
+          "n_commit_clusters": 27,
+          "mean_difference": -1.0,
+          "ci95": [
+            -1.0,
+            -1.0
+          ]
+        }
+      },
+      "tepa_record_minus_lww": {
+        "target_correct": {
+          "n_cases": 54,
+          "n_commit_clusters": 27,
+          "mean_difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "sibling_correct": {
+          "n_cases": 54,
+          "n_commit_clusters": 27,
+          "mean_difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "obsolete_removed": {
+          "n_cases": 54,
+          "n_commit_clusters": 27,
+          "mean_difference": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "tepa_record_minus_no_forget": {
+        "target_correct": {
+          "n_cases": 54,
+          "n_commit_clusters": 27,
+          "mean_difference": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "sibling_correct": {
+          "n_cases": 54,
+          "n_commit_clusters": 27,
+          "mean_difference": -0.018518518518518517,
+          "ci95": [
+            -0.045454545454545456,
+            0.0
+          ]
+        },
+        "obsolete_removed": {
+          "n_cases": 54,
+          "n_commit_clusters": 27,
+          "mean_difference": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        }
+      }
+    }
+  },
+  "format_summary_all_natural": {
+    "gen9lc": {
+      "lww:record": {
+        "n": 1,
+        "target_accuracy": 1.0,
+        "sibling_accuracy": 1.0,
+        "obsolete_removal_rate": 0.0,
+        "sibling_memory_retention": 1.0
+      },
+      "no_forget:record": {
+        "n": 1,
+        "target_accuracy": 1.0,
+        "sibling_accuracy": 1.0,
+        "obsolete_removal_rate": 0.0,
+        "sibling_memory_retention": 1.0
+      },
+      "tepa:native_group": {
+        "n": 1,
+        "target_accuracy": 1.0,
+        "sibling_accuracy": 0.0,
+        "obsolete_removal_rate": 1.0,
+        "sibling_memory_retention": 0.0
+      },
+      "tepa:record": {
+        "n": 1,
+        "target_accuracy": 1.0,
+        "sibling_accuracy": 1.0,
+        "obsolete_removal_rate": 1.0,
+        "sibling_memory_retention": 1.0
+      }
+    },
+    "gen9nu": {
+      "lww:record": {
+        "n": 14,
+        "target_accuracy": 1.0,
+        "sibling_accuracy": 1.0,
+        "obsolete_removal_rate": 0.0,
+        "sibling_memory_retention": 1.0
+      },
+      "no_forget:record": {
+        "n": 14,
+        "target_accuracy": 1.0,
+        "sibling_accuracy": 1.0,
+        "obsolete_removal_rate": 0.0,
+        "sibling_memory_retention": 1.0
+      },
+      "tepa:native_group": {
+        "n": 14,
+        "target_accuracy": 0.6428571428571429,
+        "sibling_accuracy": 0.0,
+        "obsolete_removal_rate": 1.0,
+        "sibling_memory_retention": 0.0
+      },
+      "tepa:record": {
+        "n": 14,
+        "target_accuracy": 1.0,
+        "sibling_accuracy": 1.0,
+        "obsolete_removal_rate": 1.0,
+        "sibling_memory_retention": 1.0
+      }
+    },
+    "gen9ou": {
+      "lww:record": {
+        "n": 1,
+        "target_accuracy": 1.0,
+        "sibling_accuracy": 1.0,
+        "obsolete_removal_rate": 0.0,
+        "sibling_memory_retention": 1.0
+      },
+      "no_forget:record": {
+        "n": 1,
+        "target_accuracy": 1.0,
+        "sibling_accuracy": 1.0,
+        "obsolete_removal_rate": 0.0,
+        "sibling_memory_retention": 1.0
+      },
+      "tepa:native_group": {
+        "n": 1,
+        "target_accuracy": 0.0,
+        "sibling_accuracy": 0.0,
+        "obsolete_removal_rate": 1.0,
+        "sibling_memory_retention": 0.0
+      },
+      "tepa:record": {
+        "n": 1,
+        "target_accuracy": 1.0,
+        "sibling_accuracy": 1.0,
+        "obsolete_removal_rate": 1.0,
+        "sibling_memory_retention": 1.0
+      }
+    },
+    "gen9pu": {
+      "lww:record": {
+        "n": 20,
+        "target_accuracy": 1.0,
+        "sibling_accuracy": 1.0,
+        "obsolete_removal_rate": 0.0,
+        "sibling_memory_retention": 1.0
+      },
+      "no_forget:record": {
+        "n": 20,
+        "target_accuracy": 1.0,
+        "sibling_accuracy": 1.0,
+        "obsolete_removal_rate": 0.0,
+        "sibling_memory_retention": 1.0
+      },
+      "tepa:native_group": {
+        "n": 20,
+        "target_accuracy": 0.75,
+        "sibling_accuracy": 0.0,
+        "obsolete_removal_rate": 1.0,
+        "sibling_memory_retention": 0.0
+      },
+      "tepa:record": {
+        "n": 20,
+        "target_accuracy": 1.0,
+        "sibling_accuracy": 1.0,
+        "obsolete_removal_rate": 1.0,
+        "sibling_memory_retention": 1.0
+      }
+    },
+    "gen9ru": {
+      "lww:record": {
+        "n": 11,
+        "target_accuracy": 1.0,
+        "sibling_accuracy": 1.0,
+        "obsolete_removal_rate": 0.0,
+        "sibling_memory_retention": 1.0
+      },
+      "no_forget:record": {
+        "n": 11,
+        "target_accuracy": 1.0,
+        "sibling_accuracy": 1.0,
+        "obsolete_removal_rate": 0.0,
+        "sibling_memory_retention": 1.0
+      },
+      "tepa:native_group": {
+        "n": 11,
+        "target_accuracy": 0.45454545454545453,
+        "sibling_accuracy": 0.0,
+        "obsolete_removal_rate": 1.0,
+        "sibling_memory_retention": 0.0
+      },
+      "tepa:record": {
+        "n": 11,
+        "target_accuracy": 1.0,
+        "sibling_accuracy": 1.0,
+        "obsolete_removal_rate": 1.0,
+        "sibling_memory_retention": 1.0
+      }
+    },
+    "gen9uu": {
+      "lww:record": {
+        "n": 7,
+        "target_accuracy": 1.0,
+        "sibling_accuracy": 0.8571428571428571,
+        "obsolete_removal_rate": 0.0,
+        "sibling_memory_retention": 1.0
+      },
+      "no_forget:record": {
+        "n": 7,
+        "target_accuracy": 1.0,
+        "sibling_accuracy": 1.0,
+        "obsolete_removal_rate": 0.0,
+        "sibling_memory_retention": 1.0
+      },
+      "tepa:native_group": {
+        "n": 7,
+        "target_accuracy": 0.5714285714285714,
+        "sibling_accuracy": 0.0,
+        "obsolete_removal_rate": 1.0,
+        "sibling_memory_retention": 0.0
+      },
+      "tepa:record": {
+        "n": 7,
+        "target_accuracy": 1.0,
+        "sibling_accuracy": 0.8571428571428571,
+        "obsolete_removal_rate": 1.0,
+        "sibling_memory_retention": 1.0
+      }
+    }
+  }
+}

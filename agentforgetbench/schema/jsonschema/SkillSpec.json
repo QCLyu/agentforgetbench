@@ -1,0 +1,47 @@
+{
+  "properties": {
+    "skill_id": {
+      "title": "Skill Id",
+      "type": "string"
+    },
+    "granule": {
+      "default": "fact_domain",
+      "title": "Granule",
+      "type": "string"
+    },
+    "canonical_keys": {
+      "items": {
+        "additionalProperties": true,
+        "type": "object"
+      },
+      "title": "Canonical Keys",
+      "type": "array"
+    },
+    "subjects": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Subjects",
+      "type": "array"
+    },
+    "attributes": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Attributes",
+      "type": "array"
+    },
+    "tool_names": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Tool Names",
+      "type": "array"
+    }
+  },
+  "required": [
+    "skill_id"
+  ],
+  "title": "SkillSpec",
+  "type": "object"
+}

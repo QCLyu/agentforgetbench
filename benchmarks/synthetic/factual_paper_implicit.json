@@ -1,0 +1,36 @@
+{
+  "world": "factual",
+  "conflict_mode": "implicit",
+  "n_entities": 500,
+  "n_attributes": 5,
+  "T": 2000,
+  "drift_rate": 0.004,
+  "scheduled_frac": 0.7,
+  "capacity": 4096,
+  "top_k": 5,
+  "relearn_delay": 3,
+  "implicit_hard_extra": 3,
+  "facts_per_episode": 1,
+  "granularity": "token",
+  "policies": [
+    "no_forget",
+    "fifo",
+    "lww",
+    "tepa",
+    "oracle"
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "probe_budget_frac": 0.5,
+  "note": "Phase 1 Type-I implicit. Soft at K, hard at 2K \u21d2 7 probes/hit; r=0.004 so demand fits T. Pair with factual_paper_explicit_r004.json (same N/T/K/r). Not paired with main factual_paper at r=0.01."
+}

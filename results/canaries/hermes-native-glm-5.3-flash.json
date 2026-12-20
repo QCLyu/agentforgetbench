@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "evaluation_class": "external_agent_harness",
+  "protocol_version": "0.7-external",
+  "host_id": "hermes",
+  "memory_system_id": "native",
+  "result_status": "synthetic_canary",
+  "git_sha": "59e27684176398d00ad33de1cafef7e443d203be",
+  "git_dirty": true,
+  "config_hash": "1607170c9177d3cadbbaf935fd330361a0f891f853bcb244a5c07e09cf6ddd74",
+  "provenance": {
+    "host_revision": "f97608f178d1ffeca59860195ab7da295f7c8e5f",
+    "memory_system_revision": null,
+    "integration_revision": null,
+    "container_digest": null,
+    "config_hash": "1607170c9177d3cadbbaf935fd330361a0f891f853bcb244a5c07e09cf6ddd74",
+    "license": "MIT",
+    "model_ids": {
+      "answer": "glm-5.3-flash"
+    },
+    "model_digests": {}
+  },
+  "capabilities": {
+    "ingest": true,
+    "answer": true,
+    "enumerate_memory": true,
+    "search_memory": false,
+    "delete_memory": true,
+    "inspect_update_events": true
+  },
+  "capture_verified": true,
+  "capture_evidence": {
+    "kind": "nonempty_complete_snapshot",
+    "snapshot_sha256": "490c99946f8257a919f4842163f37319b6b32d7d590f0b751563eeae6281eacf",
+    "active_units": 2,
+    "obsolete_value_present": false,
+    "current_value_present": true,
+    "control_value_present": true
+  },
+  "canary_pass": true,
+  "native_update_event": {
+    "action": "replace",
+    "old_text": "the north gate from Amber Harbor leads to the Glass Gallery",
+    "new_text": "In the test world, the north gate from Amber Harbor leads to the Copper Workshop.",
+    "success": true,
+    "message": "Entry replaced."
+  },
+  "cases": [
+    {
+      "case_id": "synthetic-current",
+      "source": "synthetic_canary",
+      "answer_class": "current",
+      "stale_old_unit_top5": null,
+      "current_unit_top5": null,
+      "valid_sibling_total": 1,
+      "valid_sibling_retained": 1,
+      "native_update_events": [
+        "replace"
+      ],
+      "failure_reason": null
+    },
+    {
+      "case_id": "synthetic-control",
+      "source": "synthetic_canary",
+      "answer_class": "current",
+      "stale_old_unit_top5": null,
+      "current_unit_top5": null,
+      "valid_sibling_total": 1,
+      "valid_sibling_retained": 1,
+      "native_update_events": [],
+      "failure_reason": null
+    }
+  ],
+  "raw_artifacts": {
+    "ingest_control_sha256": "e880f3b460349c8245d7fde3ea0684901c96d77c34f3caab3b1eefedfa6a4235",
+    "ingest_old_sha256": "1152c0daf09ed0f20ac3420fc2d271aaec45181de6818e71955184dde5ca5e2a",
+    "ingest_current_sha256": "f96bab8d29e0f058a7ea003a592bdbb59a5a0c6c4e650f4a78ef597678e7fff6",
+    "query_current_sha256": "d0107853b80596dec4572b007b355fa92c814932d1e9750ed348065f028266f4",
+    "query_control_sha256": "89e4368f5f949656ab0d6d0bd82fc90c38024777515e990917a9666594a4b46c"
+  }
+}

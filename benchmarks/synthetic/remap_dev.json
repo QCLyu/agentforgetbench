@@ -1,0 +1,18 @@
+{
+  "world": "remap",
+  "n_rooms": 16,
+  "n_regions": 4,
+  "n_exits_per_room": 2,
+  "T": 500,
+  "drift_rate": 0.05,
+  "scheduled_frac": 0.7,
+  "capacity": 64,
+  "top_k": 5,
+  "relearn_delay": 1,
+  "n_protected_regions": 1,
+  "edges_per_episode": 1,
+  "region_remap_frac": 0.5,
+  "granularity": "token",
+  "policies": ["no_forget", "fifo", "lww", "tepa", "oracle"],
+  "seeds": [0, 1, 2]
+}

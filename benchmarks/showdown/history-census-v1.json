@@ -1,0 +1,3485 @@
+{
+  "schema_version": 1,
+  "protocol": "0.7-showdown-history",
+  "repository": {
+    "url": "https://github.com/smogon/pokemon-showdown",
+    "license": "MIT"
+  },
+  "range": {
+    "base_exclusive": "42861c0c9bc368ebd23e925a72d5eb55cae20392",
+    "end_inclusive": "bebf328c69f5d065b4c0f738197e146cab699771",
+    "start": "2025-10-01T00:00:00Z",
+    "stop": "2026-09-30T23:59:59Z"
+  },
+  "candidate_commit_count": 384,
+  "commits": [
+    {
+      "sha": "1d741a1209a048f675c8fcde22a4438cc04d012b",
+      "parent": "42861c0c9bc368ebd23e925a72d5eb55cae20392",
+      "committed_at": "2025-10-01T12:18:52-06:00",
+      "subject": "Implement October 2025 tier shifts",
+      "changed_paths": [
+        "config/formats.ts",
+        "data/formats-data.ts"
+      ]
+    },
+    {
+      "sha": "fbe978a9c970fc75baae4e5e602c93b997dd5c8b",
+      "parent": "1d741a1209a048f675c8fcde22a4438cc04d012b",
+      "committed_at": "2025-10-01T12:41:03-06:00",
+      "subject": "Add October PMotM: Blank Canvas Random Battle (#11463)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "1731cf159e6418f7ff277a17c5e7d255f68dd4f0",
+      "parent": "fbe978a9c970fc75baae4e5e602c93b997dd5c8b",
+      "committed_at": "2025-10-01T12:43:38-06:00",
+      "subject": "35 Pokes: Update list of allowed Pokemon for October 2025 (#11467)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "2dbd3e8772f6e7c306fdaadb84fb7ead0abc3460",
+      "parent": "b1192c40e5d1ff87605d742fb3e22e30fa489e57",
+      "committed_at": "2025-10-01T19:51:50-06:00",
+      "subject": "Add October 2025 rotational formats",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "f34f220a668b63d6e5a5a276d7e2550e08a651be",
+      "parent": "75542878219ce64b3892bf35a7bc3b1974d60015",
+      "committed_at": "2025-10-01T20:04:21-06:00",
+      "subject": "ADV PU: Ban Baton Pass + Substitute (#11470)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "8f75a35759e90fc6ab14049002be85d60eb9c954",
+      "parent": "f34f220a668b63d6e5a5a276d7e2550e08a651be",
+      "committed_at": "2025-10-01T20:08:53-06:00",
+      "subject": "Update ZU by usage NFEs (#11469)",
+      "changed_paths": [
+        "data/formats-data.ts"
+      ]
+    },
+    {
+      "sha": "f52bc482bb43057f6566a55cb0e10adca7b179b0",
+      "parent": "8f75a35759e90fc6ab14049002be85d60eb9c954",
+      "committed_at": "2025-10-01T21:13:50-06:00",
+      "subject": "Add Terastal Crescendo online competition (#11471)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "9292dd4546571cc0717f67c352f25eab0df5c001",
+      "parent": "f52bc482bb43057f6566a55cb0e10adca7b179b0",
+      "committed_at": "2025-10-01T21:24:29-06:00",
+      "subject": "ADV: Ban Glalie from RU (#11468)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "45e4f2e882fb10f434bb1233346275aa4d6e5cb8",
+      "parent": "9292dd4546571cc0717f67c352f25eab0df5c001",
+      "committed_at": "2025-10-01T21:34:19-06:00",
+      "subject": "Fix Drednaw and Inteleon's tiers",
+      "changed_paths": [
+        "data/formats-data.ts"
+      ]
+    },
+    {
+      "sha": "05aa26d108116a4d1bfe8946db96fbe3d4e36f80",
+      "parent": "45e4f2e882fb10f434bb1233346275aa4d6e5cb8",
+      "committed_at": "2025-10-02T13:31:43-06:00",
+      "subject": "Add October 2025 OMotM and fix Flower Veil",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "912a4c1388a622e582c09fa86ea623c288dfb1d2",
+      "parent": "c75fe52753139ee7e21884c3dd5218fe0cd03e98",
+      "committed_at": "2025-10-02T13:33:37-06:00",
+      "subject": "35 Pokes: Ban Spinda, unban Moltres (#11473)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "6dc97b208c521bc15ddbcd7871e30c83816ac221",
+      "parent": "912a4c1388a622e582c09fa86ea623c288dfb1d2",
+      "committed_at": "2025-10-02T13:37:26-06:00",
+      "subject": "RU: Update bans (#11472)",
+      "changed_paths": [
+        "data/formats-data.ts"
+      ]
+    },
+    {
+      "sha": "03cf977b1268f13c3c5f0ad685bcba90e83d5563",
+      "parent": "6dc97b208c521bc15ddbcd7871e30c83816ac221",
+      "committed_at": "2025-10-02T13:49:42-06:00",
+      "subject": "Fix Lilligant-Hisui and Diancie's tiers",
+      "changed_paths": [
+        "data/formats-data.ts"
+      ]
+    },
+    {
+      "sha": "2f0fb7432564bfe29927eab5a669d9e4a72c2d46",
+      "parent": "2dc477f9d809cf80052d01d510335a4ff6bd44a5",
+      "committed_at": "2025-10-06T02:07:36-06:00",
+      "subject": "SV Revelationmons: Ban Gliscor (#11485)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "d4e84d80d70411c3eb3de09ea575a78557a967a5",
+      "parent": "2f0fb7432564bfe29927eab5a669d9e4a72c2d46",
+      "committed_at": "2025-10-06T02:08:58-06:00",
+      "subject": "ZU: Ban Heat Rock (#11482)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "57d62f664a0712ad1a15560c5bab4350a5ab4fe4",
+      "parent": "d4e84d80d70411c3eb3de09ea575a78557a967a5",
+      "committed_at": "2025-10-06T02:13:03-06:00",
+      "subject": "Slight set changes/fixes + Slate 24 (#11486)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "859e6dcaa9b2672a4a45ab526a3b864022bac331",
+      "parent": "8890d95d61fababa04eee228e113ac75e9af94f8",
+      "committed_at": "2025-10-06T02:14:16-06:00",
+      "subject": "Camomons: Update bans (#11477)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "4db305f846d26b7e90c916ca54dc4eeeb65d03d9",
+      "parent": "859e6dcaa9b2672a4a45ab526a3b864022bac331",
+      "committed_at": "2025-10-06T02:17:10-06:00",
+      "subject": "National Dex Ubers UU: Implement shifts (#11481)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "afbe769358410b44cf0caa52c3003d454b923f2e",
+      "parent": "4db305f846d26b7e90c916ca54dc4eeeb65d03d9",
+      "committed_at": "2025-10-06T02:17:20-06:00",
+      "subject": "Pok\u00e9bilities: Update bans (#11475)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "c7bd8da8b6cddac3cfe79bacd65341b32ed857f1",
+      "parent": "afbe769358410b44cf0caa52c3003d454b923f2e",
+      "committed_at": "2025-10-06T02:17:50-06:00",
+      "subject": "Advertise Ladder Achievements Project for the Randomized Spotlight (#11483)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "4425ec27199d8b7658a5a9b3381a069f0acf6c1c",
+      "parent": "c7bd8da8b6cddac3cfe79bacd65341b32ed857f1",
+      "committed_at": "2025-10-06T02:20:44-06:00",
+      "subject": "Add onChooseTeam event for formats (#11476)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "c2162bd4426a770bf1900b9fc8fe5c85449b56bd",
+      "parent": "4425ec27199d8b7658a5a9b3381a069f0acf6c1c",
+      "committed_at": "2025-10-06T02:20:57-06:00",
+      "subject": "NU: Ban Azelf (#11487)",
+      "changed_paths": [
+        "data/formats-data.ts"
+      ]
+    },
+    {
+      "sha": "5ead2874eb6c215978bd3e69d26de06ee2b4169a",
+      "parent": "c2162bd4426a770bf1900b9fc8fe5c85449b56bd",
+      "committed_at": "2025-10-06T18:19:07-07:00",
+      "subject": "Reset ability and item state on switch in (#11488)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "e3854f06e844f6bd6ac2ca4044c5c46bb29ffa4c",
+      "parent": "5ead2874eb6c215978bd3e69d26de06ee2b4169a",
+      "committed_at": "2025-10-10T18:36:35-06:00",
+      "subject": "Trademarked: Update bans (#11499)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "0d555b62f40b341533133b93b46aa70a0199171d",
+      "parent": "dc48d8234ed6066b120a71e9dba35a6ae7bd7cae",
+      "committed_at": "2025-10-14T20:34:08-06:00",
+      "subject": "PU: Ban Heracross (#11501)",
+      "changed_paths": [
+        "data/formats-data.ts"
+      ]
+    },
+    {
+      "sha": "c4cd55e39787e95ec7aee4508818f066f8a7c0b2",
+      "parent": "0d555b62f40b341533133b93b46aa70a0199171d",
+      "committed_at": "2025-10-14T20:35:20-06:00",
+      "subject": "Pok\u00e9bilities: Ban Icy/Smooth/Damp Rocks (#11495)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "612707d654a9ea44d9bd2c0748c1d579296c9e51",
+      "parent": "c4cd55e39787e95ec7aee4508818f066f8a7c0b2",
+      "committed_at": "2025-10-14T20:35:30-06:00",
+      "subject": "National Dex Ubers UU: Ban Chien Pao and Dracovish (#11504)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "051a404478460a077912b86de92725c67b5ddfa0",
+      "parent": "612707d654a9ea44d9bd2c0748c1d579296c9e51",
+      "committed_at": "2025-10-15T16:46:14-06:00",
+      "subject": "Add Legends: Z-A Pokemon and items",
+      "changed_paths": [
+        "config/formats.ts",
+        "data/formats-data.ts"
+      ]
+    },
+    {
+      "sha": "1bc2d58eec05052665dd847fe318841a6cff3019",
+      "parent": "debd7bebc3d02eaa2d0512815d980d28fb56f8a1",
+      "committed_at": "2025-10-19T23:05:00-06:00",
+      "subject": "RU: Ban Mamoswine (#11514)",
+      "changed_paths": [
+        "data/formats-data.ts"
+      ]
+    },
+    {
+      "sha": "65c3bf81c6e40cadeb979dd921f73ca6a78ea5bb",
+      "parent": "1bc2d58eec05052665dd847fe318841a6cff3019",
+      "committed_at": "2025-10-19T23:05:09-06:00",
+      "subject": "Godly Gift: Restrict Araquanid and Iron Hands (#11513)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "851acf73ba5b3e88c6d8cb2573b977a07ad2e930",
+      "parent": "0c69a1f7e3c2a45933c73851bf1fd7a89a8b33f4",
+      "committed_at": "2025-10-20T12:55:24-06:00",
+      "subject": "Tera Override: Update bans (#11515)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "b3374fb2e52a98a79ed623d544b44b7c87a3dce5",
+      "parent": "851acf73ba5b3e88c6d8cb2573b977a07ad2e930",
+      "committed_at": "2025-10-20T13:04:13-06:00",
+      "subject": "Move Terrakion back to NUBL",
+      "changed_paths": [
+        "data/formats-data.ts"
+      ]
+    },
+    {
+      "sha": "93e8759892aec6f4800eb75466f383f1e27d675b",
+      "parent": "f69ebf7fedc4607abc5b34286fe2ec1728a14139",
+      "committed_at": "2025-10-20T22:49:30-06:00",
+      "subject": "Add Legends Z-A speculative ladder",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "6d4985c51ea65c4417ff95de5a3d92ed8d73b521",
+      "parent": "0a2112b19bca3a301d1e0ae3e5964388b30e67fa",
+      "committed_at": "2025-10-20T23:07:53-06:00",
+      "subject": "Fix typo",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "332093b59eafbd58258526885667591431acc587",
+      "parent": "6d4985c51ea65c4417ff95de5a3d92ed8d73b521",
+      "committed_at": "2025-10-20T23:30:31-06:00",
+      "subject": "Fix Legends Z-A format legality",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "fd782a300b940922f6191281c608a78989f642b0",
+      "parent": "1aaa8137e6683d185fc250af898b5125b3742bd9",
+      "committed_at": "2025-10-24T14:00:53-06:00",
+      "subject": "Hackmons Cup: Remove new megas (#11529)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "b2a85d2559c66db3029dd3fd17b146396013b080",
+      "parent": "2f2e193dad57bf621116dee73d3ddc1778c47e8c",
+      "committed_at": "2025-10-24T14:22:59-06:00",
+      "subject": "BH: Ban Sleep Talk and unban Comatose (#11527)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "963d49aa93580e8641e68fbc7da9e317ad1259a1",
+      "parent": "b2a85d2559c66db3029dd3fd17b146396013b080",
+      "committed_at": "2025-10-24T16:25:03-05:00",
+      "subject": "Remove Terastal Crescendo",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "46980af8ce0ee823147f9620a5cbf0a9560ab48e",
+      "parent": "87a0f0fcde3cc93385bd21da65f410a4310e82be",
+      "committed_at": "2025-10-25T14:42:42-06:00",
+      "subject": "Z-A OU: Ban Mega Metagross",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "27f2a9d3b97e6b209472afd0f06e896a576ec3c8",
+      "parent": "ac406bb3aa39545a468b84d20c87c8ba77310303",
+      "committed_at": "2025-10-27T01:02:11-06:00",
+      "subject": "Formemons: Fix Arceus validation",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "5421909ffce26f71367235f8e1edeee2683753b0",
+      "parent": "6e5e42e1d34f8df3d04cea55a640cb336e286daf",
+      "committed_at": "2025-11-01T08:31:57-04:00",
+      "subject": "Update Gen 4 Draft (#11546)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "97c7a70bfd6acbf214410a25faf2fba981f4e188",
+      "parent": "0005dd6a40382ed80d63dc8396d0fc4c70c047fa",
+      "committed_at": "2025-11-01T20:04:38-06:00",
+      "subject": "Add November 2025 rotational ladders (#11554)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "59318c3f960030396d38537c3a935e0a1ec0933c",
+      "parent": "97c7a70bfd6acbf214410a25faf2fba981f4e188",
+      "committed_at": "2025-11-01T23:26:41-06:00",
+      "subject": "Add VGC Regulation F (#11555)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "e06072ed8b1e33f9984f6b915da88bc91e286852",
+      "parent": "9b9112c22799e6c4758d17a56d10fa1ccceaefc6",
+      "committed_at": "2025-11-01T23:28:23-06:00",
+      "subject": "Add November 2025 Randomized Format Spotlight (#11549)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "bbad9183f2ab2e87b449c8638238cc35401fa452",
+      "parent": "0f4a8bd0c24ee65cfef79c11e261d0524f09fce7",
+      "committed_at": "2025-11-01T23:32:03-06:00",
+      "subject": "Implement November 2025 tier shifts",
+      "changed_paths": [
+        "data/formats-data.ts"
+      ]
+    },
+    {
+      "sha": "bc580f98afdd093dd203b4bb9ba0fa1a978f03fe",
+      "parent": "bbad9183f2ab2e87b449c8638238cc35401fa452",
+      "committed_at": "2025-11-04T22:07:05-07:00",
+      "subject": "SV Fortemons: Update bans (#11560)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "039ee5a8ae598d65fadb91388f677cd63e3e5ba9",
+      "parent": "bc580f98afdd093dd203b4bb9ba0fa1a978f03fe",
+      "committed_at": "2025-11-04T22:10:20-07:00",
+      "subject": "NatDex Doubles: Ban Deoxys-Attack (#11558)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "ca306027fa99e723313f22862186e8829b3e8716",
+      "parent": "039ee5a8ae598d65fadb91388f677cd63e3e5ba9",
+      "committed_at": "2025-11-05T09:31:01-07:00",
+      "subject": "UU: Ban Ogerpon-Cornerstone (#11559)",
+      "changed_paths": [
+        "data/formats-data.ts"
+      ]
+    },
+    {
+      "sha": "af7e9dbb3ccdd626199048b15ad07d07a68e7753",
+      "parent": "b971dd072e64610cbb1b3a847af8e050e111bf21",
+      "committed_at": "2025-11-06T14:35:20-07:00",
+      "subject": "35 Pokes: Update list of allowed Pokemon for November 2025 (#11557)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "69081ea829bb3d2554350354607dea59d2f0a1ea",
+      "parent": "ba853775639242d931b6672f7effda0444678a8e",
+      "committed_at": "2025-11-08T15:04:15-07:00",
+      "subject": "Add November's Pet Mod of the Month (#11552)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "e8eda2446fc3865f8648cb61ea48af80382d7bcf",
+      "parent": "c1e7db77353618a0d3066f8ff0909c3a67b7a7a0",
+      "committed_at": "2025-11-10T21:29:53-06:00",
+      "subject": "DPP Doubles: Ban Explosion and Self-Destruct (#11569)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "8ebb431d6c5408a6b2e072e6cf01de0bf7592e86",
+      "parent": "90020fbf67c28d6893766a112d44f586e8fe7c58",
+      "committed_at": "2025-11-15T09:36:22-07:00",
+      "subject": "Pok\u00e9bilities: Ban Kingambit (#11574)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "c919f52630694a6041eb05bba9396476f1f19234",
+      "parent": "8ebb431d6c5408a6b2e072e6cf01de0bf7592e86",
+      "committed_at": "2025-11-15T09:37:00-07:00",
+      "subject": "ADV NU: One Boost Passer Clause (#11567)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "5390fc1d202d0e9d4508529e595d3eca4c88b913",
+      "parent": "5e542aae99f4ee58850c5e51a1c0fe899c1cc20f",
+      "committed_at": "2025-11-16T20:52:36-07:00",
+      "subject": "SV Fortemons: Update bans (#11576)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "1ee0986f67f3511926fde9c3322d9996e97a5cb0",
+      "parent": "5390fc1d202d0e9d4508529e595d3eca4c88b913",
+      "committed_at": "2025-11-18T17:36:22-07:00",
+      "subject": "Advertise Ladder Achievements Project for the Randomized Spotlight (#11577)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "aa1ff9fbe5de8714b7146e27816089a6c1d3b9ef",
+      "parent": "972f89fa2847739097517e1a4c7ec0d2a2274265",
+      "committed_at": "2025-11-24T09:10:51-05:00",
+      "subject": "SV PU: Ban Frosmoth",
+      "changed_paths": [
+        "data/formats-data.ts"
+      ]
+    },
+    {
+      "sha": "526f4f17d5f0641f4dda1331dc0920051745e3f3",
+      "parent": "aa1ff9fbe5de8714b7146e27816089a6c1d3b9ef",
+      "committed_at": "2025-11-24T18:39:03-07:00",
+      "subject": "UU: Ban Zarude (#11588)",
+      "changed_paths": [
+        "data/formats-data.ts"
+      ]
+    },
+    {
+      "sha": "9fae1b8a01bbde578343a541a1b68117d6c32bfd",
+      "parent": "08bcb3991275fb94c0f531adc62efbe07e250195",
+      "committed_at": "2025-11-28T09:42:12-07:00",
+      "subject": "National Dex Doubles: Ban Espathra (#11593)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "bccddf397535ee1de047007b9b59b3109f261646",
+      "parent": "9fae1b8a01bbde578343a541a1b68117d6c32bfd",
+      "committed_at": "2025-11-30T21:20:33-06:00",
+      "subject": "Remove VGC Reg H formats",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "7c154118e51f202bf1fe90615b3576625213c944",
+      "parent": "bccddf397535ee1de047007b9b59b3109f261646",
+      "committed_at": "2025-12-01T18:23:17-07:00",
+      "subject": "35 Pokes: Unban certain Z-Crystals (#11600)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "3a5828895d13c56c9a9635befb5d3a9717ed8c20",
+      "parent": "fba466c13dc00a048d3419949e1d7c2576172dc5",
+      "committed_at": "2025-12-01T21:47:48-07:00",
+      "subject": "Move Toxicroak to PU",
+      "changed_paths": [
+        "data/formats-data.ts"
+      ]
+    },
+    {
+      "sha": "b2b885d68c2b687ecea9d4ef9b51dfc96d8e52d1",
+      "parent": "3a5828895d13c56c9a9635befb5d3a9717ed8c20",
+      "committed_at": "2025-12-01T21:48:28-07:00",
+      "subject": "LC UU: Unban Munchlax",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "b27e545e94a19911652e31448bf697c6dad9b8ea",
+      "parent": "b2b885d68c2b687ecea9d4ef9b51dfc96d8e52d1",
+      "committed_at": "2025-12-01T23:06:26-07:00",
+      "subject": "Add December 2025 rotational ladders",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "df6ec6faa14ec66721c0cb925e51c79b263186f2",
+      "parent": "c6028d64584fc2225be66f07b08b6c2877fae69f",
+      "committed_at": "2025-12-01T23:08:19-07:00",
+      "subject": "35 Pokes: Update list of allowed Pokemon for December 2025 (#11599)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "7112ed956486a1e01fb747035ef68a4a520f8cda",
+      "parent": "df6ec6faa14ec66721c0cb925e51c79b263186f2",
+      "committed_at": "2025-12-01T23:08:28-07:00",
+      "subject": "Add December's Pet Mod of the Month, Monster Hunter Showdown Random Battle, and Remove the Previous PMOTM (#11597)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "3b8813e3a2d33c21e7e4de173757f4040f56c7c0",
+      "parent": "2f948d7a5dcaa3021dbcabeed6e96ac482dca735",
+      "committed_at": "2025-12-02T18:49:28-07:00",
+      "subject": "Rename 2v2 Doubles",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "5b3f2a121eca78aed3103b8e7b7d00dac2a8b729",
+      "parent": "3b8813e3a2d33c21e7e4de173757f4040f56c7c0",
+      "committed_at": "2025-12-02T18:49:42-07:00",
+      "subject": "Move Toxicroak to ZU (#11601)",
+      "changed_paths": [
+        "data/formats-data.ts"
+      ]
+    },
+    {
+      "sha": "533de76f4e09cf4fa76bbf4bfd976b713a0eb16c",
+      "parent": "5b3f2a121eca78aed3103b8e7b7d00dac2a8b729",
+      "committed_at": "2025-12-03T23:19:24-07:00",
+      "subject": "Revert 2v2 rename",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "787fd585e63b78a72fe12c3411b3a3e7a44c25b4",
+      "parent": "96904095bf17823a4a1e44c7fb29fafba1a5ada6",
+      "committed_at": "2025-12-05T10:01:28-07:00",
+      "subject": "SV Convergence: Update Bans (#11603)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "7828ec32204eb92bd0317e7332dc11e446ec7143",
+      "parent": "13aa6355afcd3061614abed4df21ca6f6f4de245",
+      "committed_at": "2025-12-08T20:11:21-07:00",
+      "subject": "RU: Ban Lilligant-Hisui (#11606)",
+      "changed_paths": [
+        "data/formats-data.ts"
+      ]
+    },
+    {
+      "sha": "30ff784f2cca1294bbec517d8b6ce82361023be2",
+      "parent": "7828ec32204eb92bd0317e7332dc11e446ec7143",
+      "committed_at": "2025-12-12T00:04:05-07:00",
+      "subject": "Z-A: Add DLC Pokemon (#11613)",
+      "changed_paths": [
+        "config/formats.ts",
+        "data/formats-data.ts"
+      ]
+    },
+    {
+      "sha": "be5057c9e819f5e9085e6417e50bbd245bb0931e",
+      "parent": "6f9b1e62136d31aa80009c3323496a81b38544f3",
+      "committed_at": "2025-12-12T00:10:06-07:00",
+      "subject": "NatDex RU: Ban Slowbro-Mega (#11612)",
+      "changed_paths": [
+        "config/formats.ts",
+        "data/formats-data.ts"
+      ]
+    },
+    {
+      "sha": "56a4b2a7471d4e343f56fa091c8536ec6c74e616",
+      "parent": "e13942b7219ecd4428a567f31c53ba465f146fbf",
+      "committed_at": "2025-12-12T00:18:19-07:00",
+      "subject": "Voltturn Mayhem + Convergence Bans (#11605)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "9df07a958d0c9ad3e81f417c752fac0be54eadb6",
+      "parent": "56a4b2a7471d4e343f56fa091c8536ec6c74e616",
+      "committed_at": "2025-12-12T00:59:18-07:00",
+      "subject": "Z-A OU: Ban Shed Tail",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "ce3cff6168ebcdf220fac8848bb1b264b67843d8",
+      "parent": "236833b92f6aa4b03d41d287bb1fce66da41cf0c",
+      "committed_at": "2025-12-12T12:39:15-07:00",
+      "subject": "Legends Z-A: Multiple fixes (#11617)",
+      "changed_paths": [
+        "data/formats-data.ts"
+      ]
+    },
+    {
+      "sha": "27ecc9e7d1e3a65e7ee766cf06aecc2ff13c26df",
+      "parent": "ce3cff6168ebcdf220fac8848bb1b264b67843d8",
+      "committed_at": "2025-12-12T12:48:24-07:00",
+      "subject": "Legends Z-A: Update legality",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "f245f28c83635eb83ad008130112bddffad24b47",
+      "parent": "cd95a13a78a0854823ed66ed673e4ff17c54812f",
+      "committed_at": "2025-12-14T09:56:10-07:00",
+      "subject": "Ubers UU: Ban Arceus-Electric (#11621)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "8e999f3c5108a83b936175712f149df0399d2dd4",
+      "parent": "f245f28c83635eb83ad008130112bddffad24b47",
+      "committed_at": "2025-12-14T09:56:24-07:00",
+      "subject": "National Dex UU: Ban Iron Moth (#11618)",
+      "changed_paths": [
+        "data/formats-data.ts"
+      ]
+    },
+    {
+      "sha": "3498499a7f24819f2483a406032e986d2b3d4596",
+      "parent": "8e999f3c5108a83b936175712f149df0399d2dd4",
+      "committed_at": "2025-12-14T09:56:38-07:00",
+      "subject": "NatDex RU: Ban Slowbronite (#11616)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "fa3b107c9536c957149a40922c5ebe7aaf931d55",
+      "parent": "11458b1bd31d43fc1ab5cf8431a5b3ef3041ecd7",
+      "committed_at": "2025-12-14T21:12:41-07:00",
+      "subject": "Metronome Battle: Ban Tatsugiri-Mega (#11623)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "2c58b396cb6eb7e1df54468047ef26b9a6bdd626",
+      "parent": "5a02f593391235a39bd9ee6f955eccaedbdf8caf",
+      "committed_at": "2025-12-15T19:53:21-07:00",
+      "subject": "Mix and Mega: Release Z-A stones",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "66a6eec955fc2ede4c57eed87535cbdccce6d1b2",
+      "parent": "5b88ce0556f20cda76bc36763caa4e23445f2567",
+      "committed_at": "2025-12-17T15:15:14-07:00",
+      "subject": "Z-A OU: Update bans",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "29627552e8af28cd3711216d6cdeecd5f44bb950",
+      "parent": "66a6eec955fc2ede4c57eed87535cbdccce6d1b2",
+      "committed_at": "2025-12-17T15:16:01-07:00",
+      "subject": "Fix build",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "d99280a578321a013ff86037c4accbeb5909440c",
+      "parent": "29627552e8af28cd3711216d6cdeecd5f44bb950",
+      "committed_at": "2025-12-19T13:41:45-07:00",
+      "subject": "Z-A OU: Ban Light Clay + Implement Missing Items (#11634)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "03f76488f42f1d3cb507df28ca90e882fce33648",
+      "parent": "d99280a578321a013ff86037c4accbeb5909440c",
+      "committed_at": "2025-12-19T21:21:23-07:00",
+      "subject": "Mix and Mega and Convergence: Update bans (#11637)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "40efc83fa00356ce28551c8ef7459f690faefd7f",
+      "parent": "0abc64a1a6fe847cdcff135634a0ba72efae7393",
+      "committed_at": "2025-12-28T11:51:52-07:00",
+      "subject": "ADV LC: Ban Diglett",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "e54906fe2c6c8a593aa6db81ccfc92d3b81f288f",
+      "parent": "40efc83fa00356ce28551c8ef7459f690faefd7f",
+      "committed_at": "2026-01-01T00:46:06-07:00",
+      "subject": "Add Likeshop ladders",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "021acd4c4c0e7fd94da8a26ea38f3e67c7beaf2a",
+      "parent": "156ef647003b141c913206484c3a9325c88253f3",
+      "committed_at": "2026-01-01T02:17:09-07:00",
+      "subject": "Add banners advertising RBTT player signups to Random Battles formats (#11658)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "ee8568588a96d99c4969ee43c84bef9981a70641",
+      "parent": "b6368142790e3c60636650f3cd5906679021fcec",
+      "committed_at": "2026-01-01T02:22:09-07:00",
+      "subject": "Gen 3: Add ADV 200 Doubles format (#11657)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "63bdcb392b83cb71f36c5130e24404ded0d98292",
+      "parent": "cacd9a80bbff037d1806023447b6c22fc1dbb20f",
+      "committed_at": "2026-01-01T02:25:37-07:00",
+      "subject": "Add January 2026 Randomized Format Spotlight (#11659)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "61a7a3a67511f30a8870367c23b0df1990357ca3",
+      "parent": "6a2b1ad82ef3270275532c5fc6eba78910e85afb",
+      "committed_at": "2026-01-01T02:47:40-07:00",
+      "subject": "Add January 2026 rotational formats",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "b7d8dee1139a31401130e233ea581a6693d25ffe",
+      "parent": "b7e25e9a09c7178a09b5502bba0e7f3fe8ca14fc",
+      "committed_at": "2026-01-01T10:05:51-07:00",
+      "subject": "Add Bio Mech Mons (#11656)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "f2f5bb97863d8885a6a67fda778882cd3918c10d",
+      "parent": "0cf3933f8a0b3490a4e8754586a4de2eeb272843",
+      "committed_at": "2026-01-01T11:09:32-07:00",
+      "subject": "Camove Chaos: Fix Deoxys/Landorus Legality (#11660)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "a77084b6d500748084c59667ffca74c4416556ef",
+      "parent": "02828be7b6a21236b26486dfe0817e664435d893",
+      "committed_at": "2026-01-01T13:37:08-07:00",
+      "subject": "Implement January 2026 tier shifts (#11662)",
+      "changed_paths": [
+        "config/formats.ts",
+        "data/formats-data.ts"
+      ]
+    },
+    {
+      "sha": "df32a5f5bb7c2212386600bffebe5383b5bd711d",
+      "parent": "a77084b6d500748084c59667ffca74c4416556ef",
+      "committed_at": "2026-01-01T18:20:47-07:00",
+      "subject": "Bio Mech Mons: Fix validator (#11665)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "51eae1b871aa970b81fedf58e07e1d926cbd62ed",
+      "parent": "df32a5f5bb7c2212386600bffebe5383b5bd711d",
+      "committed_at": "2026-01-01T19:06:40-07:00",
+      "subject": "Bio Mech Mons: Fix desc (#11667)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "cec47727674d167ba0b16568b69297150c32a5bd",
+      "parent": "51eae1b871aa970b81fedf58e07e1d926cbd62ed",
+      "committed_at": "2026-01-01T19:07:27-07:00",
+      "subject": "National Dex Ubers UU: Implement tier shifts (#11664)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "d71eae4fc31bbe99f2458f1a07ea068c008e7e5f",
+      "parent": "cec47727674d167ba0b16568b69297150c32a5bd",
+      "committed_at": "2026-01-01T19:08:17-07:00",
+      "subject": "Remove banner advertising RBTT player signups (#11663)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "7fabf3ab4bf898c34400595429eedee8adacce66",
+      "parent": "190940fc58efb875c7d7e2677e8f422b8c6826b4",
+      "committed_at": "2026-01-01T19:30:50-07:00",
+      "subject": "Add New Pet Mod of the Month, Scootopia Random Battle, and Remove Previous PMOTM (#11651)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "cb910c69738e5a3f6ad7ce44a5da523551b2f255",
+      "parent": "7fabf3ab4bf898c34400595429eedee8adacce66",
+      "committed_at": "2026-01-02T09:40:01-07:00",
+      "subject": "Bio Mech Mons: Fix bugs (#11668)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "cf82bac342df347bdeb614e613482c522790fb94",
+      "parent": "6304bec9dcf436857d0fe3e8fe6fdf23b86b2982",
+      "committed_at": "2026-01-02T09:42:40-07:00",
+      "subject": "NatDex: Fix Salamence and Gardevoir-Mega's Tiers (#11671)",
+      "changed_paths": [
+        "data/formats-data.ts"
+      ]
+    },
+    {
+      "sha": "de0358b76300d733ef3a28703313fd786a2181a1",
+      "parent": "c735c99724c27bc79cdaa92c472647ed4463bb9e",
+      "committed_at": "2026-01-02T09:44:11-07:00",
+      "subject": "35 Pokes: Add January 26 Pokemon (#11670)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "1b3275a22f52d901e2985180001f32b5f8fe7df9",
+      "parent": "de0358b76300d733ef3a28703313fd786a2181a1",
+      "committed_at": "2026-01-02T16:16:58-07:00",
+      "subject": "Bio Mech Mons: Fix Deoxys ban (#11675)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "f5483a18d0257f97248759cc4069ff6ac3d8248c",
+      "parent": "1b3275a22f52d901e2985180001f32b5f8fe7df9",
+      "committed_at": "2026-01-03T18:12:53-05:00",
+      "subject": "BioMechMons: Fix bug with aliases (#11679)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "acdbd55ee5be591add84ab2d0a6f96b4eafee230",
+      "parent": "1a18b3dd556e268c75aaf6ec218f741bdf43dcd9",
+      "committed_at": "2026-01-05T16:11:51-07:00",
+      "subject": "Bio Mech Mons: Fix duped item exploit",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "7a3f4dbbe27366cef77faf8b751ad6ff986ed088",
+      "parent": "c671f43d50b22bd91fa70b355fd1870e95292a4c",
+      "committed_at": "2026-01-05T20:40:27-06:00",
+      "subject": "Update Official Formats to Regulation I (#11686)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "537afeea760e903dbf3f1f6659bbb53705de93c2",
+      "parent": "7a3f4dbbe27366cef77faf8b751ad6ff986ed088",
+      "committed_at": "2026-01-08T12:49:48-06:00",
+      "subject": "DPP: Sleep Moves Clause (#11687)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "6d9a1cd20f8ce5e7f990d94a3f8e7d1241ccbd01",
+      "parent": "537afeea760e903dbf3f1f6659bbb53705de93c2",
+      "committed_at": "2026-01-08T14:20:36-07:00",
+      "subject": "Ubers UU: Drop Regieleki and ban Giratina (#11678)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "ee77cf98ae753411d9a95a6b9123b45e066d8b7a",
+      "parent": "020da8412f4e6de6e35d68fd1c5246d6e7f19414",
+      "committed_at": "2026-01-08T14:35:48-07:00",
+      "subject": "Bio Mech Mons: Bugfixes (#11692)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "684150d9d7a08726bc79ead9f4a6385529f3808c",
+      "parent": "ee77cf98ae753411d9a95a6b9123b45e066d8b7a",
+      "committed_at": "2026-01-08T14:59:22-07:00",
+      "subject": "Implement Mega Stones as {key: value} pairs (#11684)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "dd421f7466b44fd821c53d53058c2413a246cab4",
+      "parent": "684150d9d7a08726bc79ead9f4a6385529f3808c",
+      "committed_at": "2026-01-08T21:43:25-07:00",
+      "subject": "Add old gens of Mix and Mega for MnMPL",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "275fc6385119b31588fefc6207af653444cbbbbf",
+      "parent": "d547152057a099e56fe1dd875f59b46b8cb3f997",
+      "committed_at": "2026-01-09T18:58:45-07:00",
+      "subject": "BMM: Fix validation",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "6bcb0f7f32c4fe317351b5cd0638ce75e64204a9",
+      "parent": "275fc6385119b31588fefc6207af653444cbbbbf",
+      "committed_at": "2026-01-09T19:04:38-07:00",
+      "subject": "Fix typo",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "8ac23313bb72eac0d34fb374410e55a6f742a52d",
+      "parent": "5dfa67e2482d4baf06a562bd3f31568bd0c532ea",
+      "committed_at": "2026-01-14T19:31:32-07:00",
+      "subject": "Camove Chaos: Ban Roserade",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "0e435f988734c983fe7226015d76183fce2f507c",
+      "parent": "7e557b7cf5bb70a80d36177c4f5657a8d776f36d",
+      "committed_at": "2026-01-14T19:38:31-07:00",
+      "subject": "Partners in Crime: Ban Oricorio over Dancer (#11703)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "3619ad8eefea16540b810c1c8099b053ccdce9f0",
+      "parent": "cc37f4c7249284f89605719bf9f458848408b581",
+      "committed_at": "2026-01-17T12:47:54-07:00",
+      "subject": "1v1: Ban Custap Berry (#11710)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "ea160e10595ca822fc02cc4045911d737d645e37",
+      "parent": "3619ad8eefea16540b810c1c8099b053ccdce9f0",
+      "committed_at": "2026-01-19T01:30:59-07:00",
+      "subject": "LC Mix and Mega: Ban Absolite Z (#11712)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "973e1e0b9690763aae3ad31191f660cbf65b9573",
+      "parent": "daddd5793a52df53fb5b88d6d0dc35f93f4de1a6",
+      "committed_at": "2026-01-23T14:43:25-07:00",
+      "subject": "Gen 6/7 Mix and Mega: Fix validation",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "7a560fae3f77e28824308624d8717dc0426bb27f",
+      "parent": "973e1e0b9690763aae3ad31191f660cbf65b9573",
+      "committed_at": "2026-01-23T23:14:12-07:00",
+      "subject": "1v1 Factory: Update set generation logic",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "fc70a34fd3fee57e6eebb366ee96638a426ea83d",
+      "parent": "faa549e02fe7fa7b4dd8157686997f01c51de570",
+      "committed_at": "2026-01-25T14:26:32-07:00",
+      "subject": "ORAS Mix and Mega: Restrict Deoxys-Speed",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "117cb69c891fb7f116160e1ae0e88b417b407d76",
+      "parent": "fc70a34fd3fee57e6eebb366ee96638a426ea83d",
+      "committed_at": "2026-01-26T09:24:43-06:00",
+      "subject": "Expand Arceus EV Limit to all level 100 events (#11724)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "12bb66810e36f80d36cefd14d8ef5162506d351d",
+      "parent": "42ceec9a6be55487c760eb0d14ec33f47807c6f2",
+      "committed_at": "2026-01-26T12:23:48-07:00",
+      "subject": "GSC PU: Ban Baton Pass (#11722)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "4cb7ecf998b2d47f1db4cfe9748b8214de44be05",
+      "parent": "2180a5c998b9c930863c5734ab7500bbd301952a",
+      "committed_at": "2026-02-01T11:44:53-07:00",
+      "subject": "Add February 2026 spotlight ladders",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "aa592f27424f17fa45e911e51637dd60bf924880",
+      "parent": "4cb7ecf998b2d47f1db4cfe9748b8214de44be05",
+      "committed_at": "2026-02-01T12:06:51-07:00",
+      "subject": "35 Pokes: Update list of allowed Pokemon for February 2026 (#11738)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "d6cae3648717247998b9a3f2de2a9d7f84cd2289",
+      "parent": "aa592f27424f17fa45e911e51637dd60bf924880",
+      "committed_at": "2026-02-01T12:15:36-07:00",
+      "subject": "Fortemons: Allow validator to work with unlearnable moves when prompted (#11736)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "5f1667c2f4ee4a8d06888c13bb9b282b7421d437",
+      "parent": "d6cae3648717247998b9a3f2de2a9d7f84cd2289",
+      "committed_at": "2026-02-01T12:26:39-07:00",
+      "subject": "ADV 200 Doubles: Ban Wobbuffet and Wynaut (#11732)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "fcd41c87a108000b6ade7b2b4a8129375f9aa298",
+      "parent": "d3f68854352bb97a4a05a2432e7e05a6bb4854c1",
+      "committed_at": "2026-02-01T12:49:08-07:00",
+      "subject": "Add New Pet Mod of the Season, Six by Six Random Battle, and Remove Previous PMOTM (#11737)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "95416b29dc0bb8043deeba0e77f9a26e7cc41a10",
+      "parent": "fcd41c87a108000b6ade7b2b4a8129375f9aa298",
+      "committed_at": "2026-02-01T12:50:14-07:00",
+      "subject": "Move Pet Mod spotlight ladders",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "d7697566392007ff2c57c3db77a3c6bcfed42000",
+      "parent": "ccdc32dd7cde25fd9e4bed64820e885f66e78a4e",
+      "committed_at": "2026-02-01T14:12:56-07:00",
+      "subject": "SV Flipped: Fix bans (#11739)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "2ca5d0f3caf176a370ce450002a0f591c615c04b",
+      "parent": "0fd2b67850b5d637f65b3cff9ecd298fdd61e90a",
+      "committed_at": "2026-02-06T01:16:16-07:00",
+      "subject": "Mix and Mega formats: Fix banlists (#11743)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "f75c7e4ef8e4c0ecd16482d33dcc126ca1a8858c",
+      "parent": "df367633bce4d5d20516da8a98e648c508b3767f",
+      "committed_at": "2026-02-08T10:22:33-07:00",
+      "subject": "GSC ZU: Fix bans",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "8f8c96915d985ae75a18783f099dbecf028fd406",
+      "parent": "f75c7e4ef8e4c0ecd16482d33dcc126ca1a8858c",
+      "committed_at": "2026-02-08T10:23:17-07:00",
+      "subject": "SV Flipped: Update bans (#11751)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "b9caaaa9278ae0b347fed4d7b1c0170c13ee8985",
+      "parent": "8f8c96915d985ae75a18783f099dbecf028fd406",
+      "committed_at": "2026-02-08T10:23:34-07:00",
+      "subject": "LC UU: Ban Light Clay (#11745)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "32f8ffecaa2e78bf0f8a4066a122bffdcd37c6b2",
+      "parent": "c55e84f7cbc4fbcebaff604f58323e164073af47",
+      "committed_at": "2026-02-13T09:53:14-07:00",
+      "subject": "Flipped: Fix ruleset (#11758)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "2ad682ce28a743fc6c5510272f6438142c6abace",
+      "parent": "84df91ed1007d12377f2acb7f3af7658ea4547e3",
+      "committed_at": "2026-02-13T09:53:48-07:00",
+      "subject": "NatDex RU: Ban Sharpedo-Mega (#11763)",
+      "changed_paths": [
+        "data/formats-data.ts"
+      ]
+    },
+    {
+      "sha": "6b5cf272d62e0c572ede0c339f979bc614077e7f",
+      "parent": "a7f286ee0d12eee35702b4e8ce6c373b9609653c",
+      "committed_at": "2026-02-14T20:10:18-07:00",
+      "subject": "Sleep Moves Clause (#11766)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "686819e5e19f8a7fd2345cfc5a08a5085efa2cc3",
+      "parent": "6b5cf272d62e0c572ede0c339f979bc614077e7f",
+      "committed_at": "2026-02-14T20:10:47-07:00",
+      "subject": "Flipped: Ban Annihilape (#11765)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "9cfe6c1333e1cc17d5e5015468e0e8d58ff89297",
+      "parent": "686819e5e19f8a7fd2345cfc5a08a5085efa2cc3",
+      "committed_at": "2026-02-17T17:11:39-07:00",
+      "subject": "NatDex: Move Zamazenta-C to OU for suspect",
+      "changed_paths": [
+        "data/formats-data.ts"
+      ]
+    },
+    {
+      "sha": "95aad7df02abd58dd737e0acdac22e5d049d360e",
+      "parent": "1091524b94f4fe8797750e3aa0e5f94a357874c9",
+      "committed_at": "2026-02-21T17:50:31-07:00",
+      "subject": "Gen 6 Mix and Mega: Ban Gengarite and restrict Entei",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "3ad40b4a5cb20bd653014e871c5bdd743ab1e037",
+      "parent": "95aad7df02abd58dd737e0acdac22e5d049d360e",
+      "committed_at": "2026-02-22T19:27:12-07:00",
+      "subject": "Gen 1 LC: Add Accuracy and Sleep Moves Clause (#11776)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "c30261be77fee5186273046416e626a5e7d75f77",
+      "parent": "3ad40b4a5cb20bd653014e871c5bdd743ab1e037",
+      "committed_at": "2026-02-27T18:21:20-07:00",
+      "subject": "Ban Okidogi from National Dex UU (#11779)",
+      "changed_paths": [
+        "data/formats-data.ts"
+      ]
+    },
+    {
+      "sha": "be25932afff89949f9bcda3eecb1df445f0beaeb",
+      "parent": "8a0685b03f94ae8d8308b4f037f86244040af71a",
+      "committed_at": "2026-03-01T03:19:22-07:00",
+      "subject": "Update rotational ladders (#11785)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "261dcddca6a0f76b114a13206a5313ac9305462d",
+      "parent": "be25932afff89949f9bcda3eecb1df445f0beaeb",
+      "committed_at": "2026-03-01T03:19:50-07:00",
+      "subject": "35 Pokes: Update list of allowed Pokemon for March 2026 (#11784)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "376da145ff1465dd0e5032b93f78e220c894b4f9",
+      "parent": "1d8968acdf011351c454021965561f851fe3dcc2",
+      "committed_at": "2026-03-01T03:37:04-07:00",
+      "subject": "Add [Gen 6] Megas Revisited Random Battle (#11778)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "eaff3cf2a8845c5e42e1cee8d9bf4e7cd09e4a4d",
+      "parent": "376da145ff1465dd0e5032b93f78e220c894b4f9",
+      "committed_at": "2026-03-01T03:40:36-07:00",
+      "subject": "Reimplement ORAS Pure Hackmons ladder",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "16675b07bcd99376208c2e021971f7e1c66313a4",
+      "parent": "eaff3cf2a8845c5e42e1cee8d9bf4e7cd09e4a4d",
+      "committed_at": "2026-03-01T10:26:15-07:00",
+      "subject": "Make 4v4 Doubles UU actually doubles",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "c8ed448422a55863c5984c6fe821db726269ea1a",
+      "parent": "16675b07bcd99376208c2e021971f7e1c66313a4",
+      "committed_at": "2026-03-01T10:27:21-07:00",
+      "subject": "BH: Update bans",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "3a3c6739f20e424e49f04f81972f8f43a34344aa",
+      "parent": "c8ed448422a55863c5984c6fe821db726269ea1a",
+      "committed_at": "2026-03-01T10:28:13-07:00",
+      "subject": "Implement March 2026 tier shifts",
+      "changed_paths": [
+        "config/formats.ts",
+        "data/formats-data.ts"
+      ]
+    },
+    {
+      "sha": "746d3ddf6287eb6694e21df187a5e28e77e83e31",
+      "parent": "3a3c6739f20e424e49f04f81972f8f43a34344aa",
+      "committed_at": "2026-03-01T10:52:06-07:00",
+      "subject": "PokeAAA: Update bans",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "e8bd7a59055c0f495b9f058113f69bedb0c3e4d7",
+      "parent": "746d3ddf6287eb6694e21df187a5e28e77e83e31",
+      "committed_at": "2026-03-01T14:22:08-07:00",
+      "subject": "Linked and PokeAAA: Update bans",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "65e046529c47e1cc28bfe4bf9497b778a5318fde",
+      "parent": "8ce95e4a2c961573bfa728006ca40406de6d0572",
+      "committed_at": "2026-03-02T19:55:47-07:00",
+      "subject": "4v4 Doubles UU: Add Best of checkbox for challenges",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "dd60398eac24ffb9baad9dbb7e6346c0f59ec53b",
+      "parent": "50ad403c5c9a72fa6b0af4393b178610bdde7e25",
+      "committed_at": "2026-03-03T14:31:40-07:00",
+      "subject": "SV Linked: Update bans (#11793)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "cf8cbd8f5d6616113d4938bb2cb3be6b21b59b22",
+      "parent": "dd60398eac24ffb9baad9dbb7e6346c0f59ec53b",
+      "committed_at": "2026-03-03T14:32:06-07:00",
+      "subject": "DPP UU: Ban Sleep moves (#11794)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "4415c0ffbe99e7087ab7ab9239f266918cbbe756",
+      "parent": "f494d48434b0f809f026d5d6ae4a275eeb481da1",
+      "committed_at": "2026-03-03T14:34:32-07:00",
+      "subject": "Pokebilities AAA: Ban Dragapult",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "b36a3ea036d9329db20b071d1733e0a31fa67092",
+      "parent": "cb47056b1b75edc2f40e839f6849d268da2c7872",
+      "committed_at": "2026-03-08T11:39:32-06:00",
+      "subject": "Linked: Ban Chlorophyll and restrict Sunny Day, ETerrain (#11806)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "802c1c1d99ce6373c3c2509244ced31f13fe3982",
+      "parent": "d57d100065787dc705f4aa3964c147cc09f175f6",
+      "committed_at": "2026-03-08T12:41:18-06:00",
+      "subject": "Add March 2026 Randomized Format Spotlight (#11792)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "8539330f7ed426b63e436459d6b2c14081ddd75d",
+      "parent": "802c1c1d99ce6373c3c2509244ced31f13fe3982",
+      "committed_at": "2026-03-08T12:41:35-06:00",
+      "subject": "National Dex: Re-ban Zamazenta after suspect test (#11795)",
+      "changed_paths": [
+        "data/formats-data.ts"
+      ]
+    },
+    {
+      "sha": "3f071d4b8ac9b56d98b49ece80b49cda254b5a1b",
+      "parent": "8539330f7ed426b63e436459d6b2c14081ddd75d",
+      "committed_at": "2026-03-08T12:42:16-06:00",
+      "subject": "Add and use the Standard AG ruleset in previous generations (#11796)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "7af1d0e48f6205d35c0f2066a6612fd97cd1a04d",
+      "parent": "3f071d4b8ac9b56d98b49ece80b49cda254b5a1b",
+      "committed_at": "2026-03-08T12:46:22-06:00",
+      "subject": "Simplify Gen 3 Colosseum implementation (#11799)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "03fc6de00ee547d4053688edfd8700c8fe41cdcf",
+      "parent": "c6504627ecacb39b5888498c1639440a09dc868b",
+      "committed_at": "2026-03-13T12:44:38-05:00",
+      "subject": "VGC: Update Regulation I ladders",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "834cca8b8ea2068e0a7543ada77eee7389baeb05",
+      "parent": "4a736e5af1b9a955357602c1c533cbd5fc7b034a",
+      "committed_at": "2026-03-13T12:57:30-06:00",
+      "subject": "Pokebilities AAA: Update bans",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "400a7c54bcaf50c424bcab7ebd260722c9c20d42",
+      "parent": "834cca8b8ea2068e0a7543ada77eee7389baeb05",
+      "committed_at": "2026-03-13T12:57:59-06:00",
+      "subject": "Shared Power: Ban Sturdy",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "c4d659391a409b75f6d7e51c4916308d1ab83369",
+      "parent": "400a7c54bcaf50c424bcab7ebd260722c9c20d42",
+      "committed_at": "2026-03-13T12:59:42-06:00",
+      "subject": "STABmons: Update bans",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "3b326cfa83c83ccf8fb9d06216bc22f500747045",
+      "parent": "2742d9dd47ac098dcf956986f66bac74ccec1488",
+      "committed_at": "2026-03-13T19:32:36-06:00",
+      "subject": "Adding Gen 3 Hoenn Stadium format (#11797)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "bf6e6efbe7bc93d882cec3c816e1c0aa768cd35d",
+      "parent": "3b326cfa83c83ccf8fb9d06216bc22f500747045",
+      "committed_at": "2026-03-13T22:31:59-06:00",
+      "subject": "Add [Gen 1] Stadium Rentals",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "be33fc1ee6e2e15aa457416be12c3f0b95ec3dbd",
+      "parent": "bf6e6efbe7bc93d882cec3c816e1c0aa768cd35d",
+      "committed_at": "2026-03-15T15:12:23-06:00",
+      "subject": "LC: Ban Shellder (#11819)",
+      "changed_paths": [
+        "config/formats.ts",
+        "data/formats-data.ts"
+      ]
+    },
+    {
+      "sha": "6bd082af475b0e402dcae299f5af4e960ff939b2",
+      "parent": "be33fc1ee6e2e15aa457416be12c3f0b95ec3dbd",
+      "committed_at": "2026-03-15T15:12:43-06:00",
+      "subject": "35 Pokes: Ban Tyranitar, unban Wo-Chien (#11814)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "4ceb02536c5bb81914f136f28e13456ba0b81c5f",
+      "parent": "6bd082af475b0e402dcae299f5af4e960ff939b2",
+      "committed_at": "2026-03-15T19:31:23-06:00",
+      "subject": "Linked: Update bans",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "0c78853bc6987951e009115929e889635765e760",
+      "parent": "4ceb02536c5bb81914f136f28e13456ba0b81c5f",
+      "committed_at": "2026-03-15T19:32:28-06:00",
+      "subject": "350 Cup: Update bans",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "c0c337ec45b98c35fbac2a611a2a6102990f7d3c",
+      "parent": "0c78853bc6987951e009115929e889635765e760",
+      "committed_at": "2026-03-15T19:33:10-06:00",
+      "subject": "Pokebilities AAA: Fix bans",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "84f6e93478e47072e360ea4bc4e382a75b0d26ce",
+      "parent": "2b55cb90fc740b37092028c6f5e5e223e341a23b",
+      "committed_at": "2026-03-16T19:54:59-07:00",
+      "subject": "Remove single-ban clauses (#11822)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "c7717be292d186bc248fec384ef11b7cc6df6786",
+      "parent": "79483f6616731b7947a7093aee87b29f1af26d1f",
+      "committed_at": "2026-03-17T15:58:19-06:00",
+      "subject": "Gen 1 Stadium Rentals: Fix implementation (#11824)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "307b84fe4cc993001095c2c253fa87cdb06d621e",
+      "parent": "9e270bebe4c39966371f75dd050d8c6aaa1e6443",
+      "committed_at": "2026-03-17T16:30:54-07:00",
+      "subject": "Make Beat Up info withholding a rule: Beat Up Nicknames Mod (#11825)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "e7b13b7df362fb50c4612ae9f3f19ab7a6d1ead4",
+      "parent": "307b84fe4cc993001095c2c253fa87cdb06d621e",
+      "committed_at": "2026-03-17T16:37:23-07:00",
+      "subject": "Implement Pomeg Glitch Clause (#11800)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "e813cf649cf5757e0877be8cf5cdddf3c991e8d1",
+      "parent": "2d66d56524a1fc569e17bb002ad65832d29afcd9",
+      "committed_at": "2026-03-22T16:42:12-04:00",
+      "subject": "CAP: Implement Flox (#11807)",
+      "changed_paths": [
+        "data/formats-data.ts"
+      ]
+    },
+    {
+      "sha": "441e6677d3a86e434ea8d33a47e21c6f09a2c952",
+      "parent": "7ae9bc6d4cb17fd4dd5fa160aa62e7f28b1a14cb",
+      "committed_at": "2026-04-01T03:14:10-06:00",
+      "subject": "Add April 2026 rotational ladders",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "202ecc8e48aa418db119129bb201e77b01bd4c53",
+      "parent": "441e6677d3a86e434ea8d33a47e21c6f09a2c952",
+      "committed_at": "2026-04-01T03:16:14-06:00",
+      "subject": "[Gen 3] FRLG OU (#11875)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "da0643cd4616ae01d3c924e6d27c58acc0695c88",
+      "parent": "202ecc8e48aa418db119129bb201e77b01bd4c53",
+      "committed_at": "2026-04-01T03:32:19-06:00",
+      "subject": "Add AFD 2026 formats (#11876)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "ca6228da030922d88f14dfc78beaaebabd41d359",
+      "parent": "da0643cd4616ae01d3c924e6d27c58acc0695c88",
+      "committed_at": "2026-04-01T03:34:35-06:00",
+      "subject": "Add URL for Champoins OU",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "03fcdad5c0cbf38732a4511876ef736a2bd0c591",
+      "parent": "ca6228da030922d88f14dfc78beaaebabd41d359",
+      "committed_at": "2026-04-01T03:34:48-06:00",
+      "subject": "Fix typo",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "60f74aa00c9b8c37aaac8141d0b28e65bbff3ed5",
+      "parent": "03fcdad5c0cbf38732a4511876ef736a2bd0c591",
+      "committed_at": "2026-04-01T03:38:45-06:00",
+      "subject": "Fix another typo",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "bfc061eb44701eb8dfac0ad35587ca854a3cd300",
+      "parent": "32a2a397411f163147a7877b957f65b2b5ea2689",
+      "committed_at": "2026-04-01T21:18:38-05:00",
+      "subject": "VGC: Remove Regulation F ladders",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "f94a826fea0bc4926fba31febb7dd0b56e5fddbc",
+      "parent": "bfc061eb44701eb8dfac0ad35587ca854a3cd300",
+      "committed_at": "2026-04-02T00:43:20-06:00",
+      "subject": "April 2026 Tier Shifts (#11879)",
+      "changed_paths": [
+        "config/formats.ts",
+        "data/formats-data.ts"
+      ]
+    },
+    {
+      "sha": "db808096eb55a54f523dba6a4e98d782d2f31953",
+      "parent": "ba3ed7bce2466d2528cfea73484fb6c76311f66d",
+      "committed_at": "2026-04-02T00:47:47-06:00",
+      "subject": "National Dex Ubers UU: Tier Shifts (#11881)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "9e14d688c47e573d9e322a78a3b854a7e895a81c",
+      "parent": "db808096eb55a54f523dba6a4e98d782d2f31953",
+      "committed_at": "2026-04-02T00:48:09-06:00",
+      "subject": "Add New Pet Mod of the Season, ReGeneration Random Battle, and Remove Previous PMOTM (#11870)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "d63de4f826676d9f2aed77f414fd2c5ef28453af",
+      "parent": "0045ef67329fe1f965667fd14a685dec4dc21e50",
+      "committed_at": "2026-04-02T00:51:24-06:00",
+      "subject": "PU: Unban Heracross",
+      "changed_paths": [
+        "data/formats-data.ts"
+      ]
+    },
+    {
+      "sha": "d596c03d62bf31255f249db1ef6dffb2ffd79ea6",
+      "parent": "d63de4f826676d9f2aed77f414fd2c5ef28453af",
+      "committed_at": "2026-04-02T00:52:17-06:00",
+      "subject": "National Dex UU: Ban Pecharunt (#11853)",
+      "changed_paths": [
+        "data/formats-data.ts"
+      ]
+    },
+    {
+      "sha": "3006a64f405640c8409f41012b68efc4fc4404d0",
+      "parent": "d596c03d62bf31255f249db1ef6dffb2ffd79ea6",
+      "committed_at": "2026-04-02T00:52:39-06:00",
+      "subject": "Ban \"Nonexistent\" from NatDex BH (#11857)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "3278858017435f2f0f913382fea755c8022b47a2",
+      "parent": "3006a64f405640c8409f41012b68efc4fc4404d0",
+      "committed_at": "2026-04-02T16:43:33-06:00",
+      "subject": "Remove AFD ladders",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "1cb9d96b1f41303baca991149c6f5395b2f716fc",
+      "parent": "3278858017435f2f0f913382fea755c8022b47a2",
+      "committed_at": "2026-04-02T16:53:13-06:00",
+      "subject": "Give Pokebilities AAA a normal ladder",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "9fa739c1e602be23a1f5d023b6a6572093cc9e2b",
+      "parent": "1cb9d96b1f41303baca991149c6f5395b2f716fc",
+      "committed_at": "2026-04-02T16:56:34-06:00",
+      "subject": "Fix build",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "61d354e7f4e97803bf135f0aca14a30d94131edb",
+      "parent": "9fa739c1e602be23a1f5d023b6a6572093cc9e2b",
+      "committed_at": "2026-04-03T12:33:56-06:00",
+      "subject": "STAAABmons: Fix bans",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "0a1029243caff52a4e83f34846a3381f1fb224a4",
+      "parent": "61d354e7f4e97803bf135f0aca14a30d94131edb",
+      "committed_at": "2026-04-03T12:34:29-06:00",
+      "subject": "Linked: Restrict Fake Out",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "dae827f7c758b2b0ecec796609594a15a2015a36",
+      "parent": "0a1029243caff52a4e83f34846a3381f1fb224a4",
+      "committed_at": "2026-04-04T22:34:49-06:00",
+      "subject": "NatDex RU: Ban Iron Boulder & Ursaluna (#11891)",
+      "changed_paths": [
+        "data/formats-data.ts"
+      ]
+    },
+    {
+      "sha": "200aa0d944ae1deee50d7bdca9996c57e20371c0",
+      "parent": "dae827f7c758b2b0ecec796609594a15a2015a36",
+      "committed_at": "2026-04-04T22:38:14-06:00",
+      "subject": "ZU: Ban Oricorio-Baile and Oricorio-Pa'u (#11884)",
+      "changed_paths": [
+        "data/formats-data.ts"
+      ]
+    },
+    {
+      "sha": "fed5bee42d6d7c402a11232288e898beabac00d9",
+      "parent": "200aa0d944ae1deee50d7bdca9996c57e20371c0",
+      "committed_at": "2026-04-04T22:38:54-06:00",
+      "subject": "Ubers UU: April 2026 Tier Shifts (#11894)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "efe5a687783bb4b3661267784ae71d423096ac3a",
+      "parent": "fed5bee42d6d7c402a11232288e898beabac00d9",
+      "committed_at": "2026-04-04T22:39:37-06:00",
+      "subject": "[Gen 3] FRLG OU: Ban Sand Veil (#11892)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "78cdce345ae8e7822114c647dfd16a7bb62f0e6f",
+      "parent": "856002f191fbab9bded1ffda540d2da9b48b5737",
+      "committed_at": "2026-04-04T22:41:59-06:00",
+      "subject": "Update ZU-by-usage NFEs (#11896)",
+      "changed_paths": [
+        "data/formats-data.ts"
+      ]
+    },
+    {
+      "sha": "6c1aeba4b2cef11309485c62d740c4467dd688c9",
+      "parent": "479c4c5162547e85ec8b467804e8cfd8ee5d75ca",
+      "committed_at": "2026-04-04T22:44:44-06:00",
+      "subject": "STAAABmons: Update bans (#11893)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "f2ebeac6c3a9951e6f4bf43e0e3f9906dbf5305c",
+      "parent": "68df315d2791d9bc6460455e7579b9b24776dd6d",
+      "committed_at": "2026-04-05T22:15:48-06:00",
+      "subject": "NFE: Ban Dusclops",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "f53616001ac44afed0511aa720d059d6d1335959",
+      "parent": "94639756a6f7a1edd1e2f7a425070374d1f0a60b",
+      "committed_at": "2026-04-08T12:44:10-06:00",
+      "subject": "Fix Max PP for copied moves (#11844)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "b555f4d8ce7250e72939fe0c12cc5b303741d203",
+      "parent": "f53616001ac44afed0511aa720d059d6d1335959",
+      "committed_at": "2026-04-10T20:29:01-06:00",
+      "subject": "Implement Champions (#11910)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "cbd8d39cd9af61fce32e66075b9328356102c48b",
+      "parent": "cd0c18a14e36ca7f3a3150c4726a5e0d9b12da43",
+      "committed_at": "2026-04-10T21:09:06-06:00",
+      "subject": "MnM: Ban Starminite",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "fdb08bf19f33cb39dae596a07eaec9703465341d",
+      "parent": "e3a67c9789ee667343db2b9349ea616f7b1378a7",
+      "committed_at": "2026-04-11T02:29:37-06:00",
+      "subject": "Fix ZU by usage NFEs (#11906)",
+      "changed_paths": [
+        "data/formats-data.ts"
+      ]
+    },
+    {
+      "sha": "420def6e1b87ea0a8569d83ebd4d361ee371fda3",
+      "parent": "fdb08bf19f33cb39dae596a07eaec9703465341d",
+      "committed_at": "2026-04-11T02:29:59-06:00",
+      "subject": "35 Pokes: Fix ruleset (#11902)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "03d7ac6bcf88e9d86b18757938a108642cf7f093",
+      "parent": "d509ca32303073c2d3e399b0e9d3b63854dbe26a",
+      "committed_at": "2026-04-11T02:37:34-06:00",
+      "subject": "FFA: Remove Species Clause",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "00d8fc0afd3c589043cff60878989b2c892f05f7",
+      "parent": "26f8b4ecce11b8949b7be5fa27a31542adaec079",
+      "committed_at": "2026-04-11T02:40:23-06:00",
+      "subject": "Unban Sea Incense/Ban King's Rock (FRLG OU) (#11904)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "871e13646cbdecc19275ea0437eed954d629a9f5",
+      "parent": "322a3161a0f9cb1f7a7762acd4d54caad2be4ae5",
+      "committed_at": "2026-04-11T10:30:51-06:00",
+      "subject": "Champions OU: Ban Moody, Shed Tail, and evasion moves",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "51e701b21202f95b9983b7afb9d9abdbae141b24",
+      "parent": "0855a8028730f949c188bdeccf0e9b58599a8459",
+      "committed_at": "2026-04-11T23:55:02-06:00",
+      "subject": "Champions: Fix Piercing Drill and Unseen Fist (#11917)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "7fc9597193fddb706e4d949a78edd0e2b62f8099",
+      "parent": "5ec8a0311f901f3b4bcd3f2861e6df57f16949ac",
+      "committed_at": "2026-04-14T13:27:50-06:00",
+      "subject": "SSBU: Turn off debug mode (#11928)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "72b341ec5e0fed91c8702e00e355223365486b68",
+      "parent": "7fc9597193fddb706e4d949a78edd0e2b62f8099",
+      "committed_at": "2026-04-14T15:49:50-06:00",
+      "subject": "Add OMMPL tournament formats",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "6e71625b9e6cffeda268b548ae7f43a7643fc3f0",
+      "parent": "f5bbea09f6ea47d48f73d9c68d52d6ddd48128f5",
+      "committed_at": "2026-04-14T16:52:27-06:00",
+      "subject": "RU: Ban Mienshao",
+      "changed_paths": [
+        "data/formats-data.ts"
+      ]
+    },
+    {
+      "sha": "40f614db6a0d3065232a4b1949cc40695dd02d2e",
+      "parent": "6e71625b9e6cffeda268b548ae7f43a7643fc3f0",
+      "committed_at": "2026-04-15T11:53:38-06:00",
+      "subject": "Gen 4/5: Update tiers",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "7580f76d71b3fc9dd1c035900b02c1ba2e5ca940",
+      "parent": "2f66b8495560d5f786db1914173c981fa85f2ff8",
+      "committed_at": "2026-04-15T13:16:21-06:00",
+      "subject": "Fix Pelipper's doubles tier (#11944)",
+      "changed_paths": [
+        "data/formats-data.ts"
+      ]
+    },
+    {
+      "sha": "c46fc5b7df9d4570100cbc3129a507fdc9bc4b09",
+      "parent": "7580f76d71b3fc9dd1c035900b02c1ba2e5ca940",
+      "committed_at": "2026-04-15T13:16:44-06:00",
+      "subject": "Doubles OU: Ban Espathra (#11945)",
+      "changed_paths": [
+        "data/formats-data.ts"
+      ]
+    },
+    {
+      "sha": "27e4ef0af2f63909577e8b013ddf3b765ab982a7",
+      "parent": "c46fc5b7df9d4570100cbc3129a507fdc9bc4b09",
+      "committed_at": "2026-04-15T13:22:55-06:00",
+      "subject": "Add new Pet Mod Leader's Choice (#11925)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "f6796331e4365be32845c7b7cb0ead122eae6bde",
+      "parent": "e888dbb2c832ca562ff500a0c8f12d30605a4d29",
+      "committed_at": "2026-04-15T13:45:41-06:00",
+      "subject": "Add Data Preview to CCAPM (#11948)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "a520011ce71ff1564d6e2c1be40dca52d27427c7",
+      "parent": "64800d8e2da67ec96fd63456cd1b6d6593f503d6",
+      "committed_at": "2026-04-16T12:00:05-06:00",
+      "subject": "NU: Ban Thwackey",
+      "changed_paths": [
+        "data/formats-data.ts"
+      ]
+    },
+    {
+      "sha": "00da5788d8075e64952d523d2ad38e9da0a83154",
+      "parent": "af7bc6b6f24ae99cca618bb3ae85af793d4ec184",
+      "committed_at": "2026-04-16T12:03:53-06:00",
+      "subject": "Pokebilities AAA: Update bans",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "f0ad97f35f4367c3e6347313f0b53ed727ac5a1d",
+      "parent": "00da5788d8075e64952d523d2ad38e9da0a83154",
+      "committed_at": "2026-04-16T12:05:46-06:00",
+      "subject": "OMM Tour Metas: Update bans",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "3a485e8a68f60fca6fcf3ab9e0fd416e118cfeea",
+      "parent": "29cafd520d08f681fc7bc85c18fb7d7647540e50",
+      "committed_at": "2026-04-16T12:09:09-06:00",
+      "subject": "SV Alphabet Cup: Update bans (#11949)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "664c3012bfe2c2dfd24d23ad1f0606c7df20a940",
+      "parent": "6e4ef513f52be2a16968913b1d164c83411ace33",
+      "committed_at": "2026-04-17T21:55:48-06:00",
+      "subject": "MnM: Ban Scovillainite",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "94ade49e0eabe7679e1c45a5ffc8554635ef325a",
+      "parent": "664c3012bfe2c2dfd24d23ad1f0606c7df20a940",
+      "committed_at": "2026-04-17T22:08:26-06:00",
+      "subject": "OMM tour metagames: correct banlists (#11961)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "bae84aa65b81b309d663d1eb2e49a414771d0341",
+      "parent": "2abcf80e6d22bd2b38657294e99c085f7e872a5d",
+      "committed_at": "2026-04-18T12:10:10-06:00",
+      "subject": "[Gen 8 BDSP] Doubles OU: Add Evasion Abilities Clause and Evasion Items Clause (#11964)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "2d1bd7ad2fb2c4c41851dc9dc6f4563a2f620602",
+      "parent": "39526ae29bda54b92e49f92d8064cda292cb01c4",
+      "committed_at": "2026-04-18T15:51:05-06:00",
+      "subject": "Camove Chaos: Fix clauses",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "472faf49622d3bc327eb17e0f7011a1750f69b4c",
+      "parent": "d4ba2e66ae10295e4fbaaa35985d5760d687ef81",
+      "committed_at": "2026-04-20T02:21:51-06:00",
+      "subject": "National Dex 1v1: Ban Custap Berry (#11973)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "f8cfbda668315e56a6d33e587b7dd1421a5bb1c4",
+      "parent": "d2a2beec429e97252e2d994b202ab21ea6de3cdf",
+      "committed_at": "2026-04-20T02:26:14-06:00",
+      "subject": "NatDex BH: Fix ban category (#11974)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "f4c2c03d75d2802ea6e2b2e75c723aecd95bf6c8",
+      "parent": "4f12cc3daab993a2380d0ea0660233b9205e1ab0",
+      "committed_at": "2026-04-21T21:02:26-06:00",
+      "subject": "35 Pokes: Ban Arena Trap (#11976)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "1d2258d0875e7b5f303f94ec0936a98535c37602",
+      "parent": "f4c2c03d75d2802ea6e2b2e75c723aecd95bf6c8",
+      "committed_at": "2026-04-21T21:03:13-06:00",
+      "subject": "[Gen 3] UUBL: Allow Regice, Raikou, and Porygon2 (#11980)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "f9e37e22c8679da72fe8ffd120e5e9e80e20ce08",
+      "parent": "6ddd3e5cea78f605eff3a75b70c54339ba5a77a9",
+      "committed_at": "2026-04-24T03:07:59-06:00",
+      "subject": "STAAABmons and PokeAAA: update banlists (#11984)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "82f476388b54ea4ad5aed726beeb5b1a20ba8d75",
+      "parent": "f9e37e22c8679da72fe8ffd120e5e9e80e20ce08",
+      "committed_at": "2026-04-25T14:19:56-06:00",
+      "subject": "CCAPM2025: Rebalance Session 1 (#11978)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "ae1214631785a4a4a25cd749ee9050becdc9b7d0",
+      "parent": "a53ce5ebfcc3e17aa08313f919ffdad562df5e32",
+      "committed_at": "2026-04-25T16:33:54-06:00",
+      "subject": "Champions: Implement HP percentages and bar colors (#11920)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "46d5fda2ba77018b3afe5e07968930bfec83acf9",
+      "parent": "ae1214631785a4a4a25cd749ee9050becdc9b7d0",
+      "committed_at": "2026-04-26T21:11:43-06:00",
+      "subject": "SV OU: Ban Tera Blast, update tiers of various Pokemon (#11989)",
+      "changed_paths": [
+        "config/formats.ts",
+        "data/formats-data.ts"
+      ]
+    },
+    {
+      "sha": "808f8584298878b2eb5d8dd3638d660877b5d4cf",
+      "parent": "46d5fda2ba77018b3afe5e07968930bfec83acf9",
+      "committed_at": "2026-04-26T21:12:21-06:00",
+      "subject": "RU: Ban Armarouge",
+      "changed_paths": [
+        "data/formats-data.ts"
+      ]
+    },
+    {
+      "sha": "8c5b50acf1f7d9c6eba20016bdba2c5cb90b665d",
+      "parent": "808f8584298878b2eb5d8dd3638d660877b5d4cf",
+      "committed_at": "2026-04-28T11:30:25-06:00",
+      "subject": "Monocolor: Unban Tera Blast",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "cbe2e8bc8c48d6c858113de44a7761c7017531fa",
+      "parent": "8c5b50acf1f7d9c6eba20016bdba2c5cb90b665d",
+      "committed_at": "2026-04-28T13:25:29-06:00",
+      "subject": "Monocolor: Ban Regieleki",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "c51925366f7e698b466c771531a225ae131581c2",
+      "parent": "ea4ae024dccb3d7e29d706a662af9fed21e96b38",
+      "committed_at": "2026-05-01T11:46:42-06:00",
+      "subject": "Champions: Add May 2026 tier changes",
+      "changed_paths": [
+        "data/formats-data.ts"
+      ]
+    },
+    {
+      "sha": "18d9b4d96f119e4bbfe764f3e8dc951a9cadef08",
+      "parent": "c51925366f7e698b466c771531a225ae131581c2",
+      "committed_at": "2026-05-01T12:19:44-06:00",
+      "subject": "Add May 2026 rotational formats",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "d8fa58d8d0dc35b450d2ac2858c7cb4e8f57b2e1",
+      "parent": "2f563dca3be4fbefbe7a7e604884dd1fbb9147a1",
+      "committed_at": "2026-05-01T12:28:02-06:00",
+      "subject": "ORAS Ubers: Ban Baton Pass (#11990)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "2d8becc572fd590fa8162bc721a36a173d232f01",
+      "parent": "d8fa58d8d0dc35b450d2ac2858c7cb4e8f57b2e1",
+      "committed_at": "2026-05-03T19:52:01-06:00",
+      "subject": "Add May 2026 PMotM (#12004)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "bc120fcf150e938c9b22f2b5f4158f7f4d63245a",
+      "parent": "2d8becc572fd590fa8162bc721a36a173d232f01",
+      "committed_at": "2026-05-04T03:16:08-06:00",
+      "subject": "Ultra Mix and Mega: Ban Victreebelite, Breloom, and Sudowoodo (#12008)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "e5e53298d97fa6f69611640914764d00531787f7",
+      "parent": "631a82cfa049b29eb8d911c6f2b3cd333b312ae8",
+      "committed_at": "2026-05-04T03:16:34-06:00",
+      "subject": "Add May 2026 Randomized Format Spotlight (#12003)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "1d13a28aa2bed99a79c76c87354d03e798710911",
+      "parent": "e5e53298d97fa6f69611640914764d00531787f7",
+      "committed_at": "2026-05-04T03:17:00-06:00",
+      "subject": "PU: Update bans",
+      "changed_paths": [
+        "data/formats-data.ts"
+      ]
+    },
+    {
+      "sha": "6df49b74319a4efc84d30675aa4e56005cc8ebe4",
+      "parent": "dfa70a7abc8a3b788d391c0e3832bfa2ec363c89",
+      "committed_at": "2026-05-04T14:38:53-06:00",
+      "subject": "Gen 3 LC: Ban Abra (#12010)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "1eb60867ccfe613a816a3427db38375a0fe30d5d",
+      "parent": "645bca826c00321d62eb92de8eed901b15194b0f",
+      "committed_at": "2026-05-04T21:29:55-06:00",
+      "subject": "SV PokeAAA: Ban Keldeo and Meowscarada (#12013)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "d3c0b4cf388ee6ae107ccf7216674edd176762ce",
+      "parent": "1eb60867ccfe613a816a3427db38375a0fe30d5d",
+      "committed_at": "2026-05-04T21:30:39-06:00",
+      "subject": "OU: Unban Volcarona for suspect",
+      "changed_paths": [
+        "data/formats-data.ts"
+      ]
+    },
+    {
+      "sha": "04b61f08bca913a6ecca8452fc6b9b5eca6e99aa",
+      "parent": "cb6b2e281ec734103d4ec13c075b1e2620435d40",
+      "committed_at": "2026-05-09T10:13:54-06:00",
+      "subject": "Champions OU: Update bans",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "2858f237ea20b18ad1c133534cdc8fb2fabbdc3c",
+      "parent": "04b61f08bca913a6ecca8452fc6b9b5eca6e99aa",
+      "committed_at": "2026-05-09T10:17:12-06:00",
+      "subject": "Add Champions UU challenge-only format",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "3c29117d41c094995ade1e38fa9c06374ca7dc05",
+      "parent": "c509e676c406e6630693655c12de4af2248e5ce6",
+      "committed_at": "2026-05-09T10:21:20-06:00",
+      "subject": "PokeAAA: Unban Keldeo and Meowscarada (#12015)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "41b34ac35a5d224fa08a0c7b6e2572edb4d4e46a",
+      "parent": "3c29117d41c094995ade1e38fa9c06374ca7dc05",
+      "committed_at": "2026-05-09T11:17:15-06:00",
+      "subject": "Bugfixes for CCAPM2025 and woomod (#12016)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "e0551883ff8c676937a39ae8f4d6c0caf9de1613",
+      "parent": "41b34ac35a5d224fa08a0c7b6e2572edb4d4e46a",
+      "committed_at": "2026-05-09T16:23:40-06:00",
+      "subject": "Add Slowbro-Base + Slowbronite to NatDex UU banlist (#12025)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "082949d88dd2b358b43409362ce8c3b811ad424f",
+      "parent": "7d92a7e14edd03afb9788cef9170f72ff777c58c",
+      "committed_at": "2026-05-13T10:41:44-06:00",
+      "subject": "Ultra Mix and Mega: Ban Belly Drum, Clangorous Soul, and Weepinbell (#12027)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "e1290bb1fc267e70d474c6a56e2f4d860bb86cf9",
+      "parent": "537ee47903e9e3d89c855fdad1dc18fc64524e68",
+      "committed_at": "2026-05-13T10:43:39-06:00",
+      "subject": "Implement Mega Sol and Spicy Spray in the base mod (#12017)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "fa78bddd53f802a9056920c68220e158e55ae557",
+      "parent": "10f9a5c0d27578c9aed8672494fb2571a3a106e2",
+      "committed_at": "2026-05-16T10:48:28-06:00",
+      "subject": "Move Volcarona back to Uber",
+      "changed_paths": [
+        "data/formats-data.ts"
+      ]
+    },
+    {
+      "sha": "b422fd3682ec10aa1d172ceff17f173c85cadcba",
+      "parent": "fa78bddd53f802a9056920c68220e158e55ae557",
+      "committed_at": "2026-05-16T10:50:30-06:00",
+      "subject": "Ultra Mix and Mega: Enforce 2 Ability Clause for suspect",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "f1f61867d6b6815fed15e414d3cd0be2bc65cbc1",
+      "parent": "b422fd3682ec10aa1d172ceff17f173c85cadcba",
+      "committed_at": "2026-05-17T12:50:04-06:00",
+      "subject": "Add client support for type changing OMPL tiers (#12038)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "4219ad31bf9198323c1ee25517fbb713ca247208",
+      "parent": "d62d3a39878f7ef1c6e1cfbd84e8feb2ce7a9fdd",
+      "committed_at": "2026-05-24T02:19:52-06:00",
+      "subject": "Implement CAP 37: Obliteryx (#12059)",
+      "changed_paths": [
+        "data/formats-data.ts"
+      ]
+    },
+    {
+      "sha": "b47ec9fece574cff5e118fefb334cfcda6746498",
+      "parent": "4219ad31bf9198323c1ee25517fbb713ca247208",
+      "committed_at": "2026-05-24T02:31:15-06:00",
+      "subject": "Update Gen 8 National Dex Doubles OU bans (#12045)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "46e2933ea71194e448456aa3a88902c8e9bbc919",
+      "parent": "15f6f5bc6b992a10ac37ac27a6796e1381441f71",
+      "committed_at": "2026-05-24T02:33:10-06:00",
+      "subject": "Metronome Battle: Ban Spicy Spray, Scovillainite (#12047)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "6a2865914ef8d52870d7778d4a4f8174298d8535",
+      "parent": "c386c076973ebcf90cf1f14d10544804efbd54f9",
+      "committed_at": "2026-05-25T03:10:12-06:00",
+      "subject": "NU: Ban Reuniclus (#12068)",
+      "changed_paths": [
+        "data/formats-data.ts"
+      ]
+    },
+    {
+      "sha": "aeeb3875c54eed59c8cb6dc7f7c42926ef6f018c",
+      "parent": "f53dc766aae8639aa0083f8148d58b6553f11530",
+      "committed_at": "2026-05-29T19:27:32-06:00",
+      "subject": "Remove smartTarget in Foresighters (#12077)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "87c915f4f33b9303bb66ef6ff060cca1d8f4a09d",
+      "parent": "9c988d09b19b572d6164e6bd0c92e8f89e323899",
+      "committed_at": "2026-06-01T02:36:05-06:00",
+      "subject": "NU: Ban Grassy Surge, unban Thwackey",
+      "changed_paths": [
+        "config/formats.ts",
+        "data/formats-data.ts"
+      ]
+    },
+    {
+      "sha": "833989854cb8931c36adcc715bbae66fad0131ec",
+      "parent": "87c915f4f33b9303bb66ef6ff060cca1d8f4a09d",
+      "committed_at": "2026-06-01T15:19:04-06:00",
+      "subject": "Add June 2026 spotlight ladders",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "84df9d58aad7e0a891aec928d4ce410582d97cbb",
+      "parent": "833989854cb8931c36adcc715bbae66fad0131ec",
+      "committed_at": "2026-06-01T15:41:32-06:00",
+      "subject": "4v4 Doubles UU: Fix mod",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "965e18cbaf5bfb003edd95b90d07fd9f9a6df9f2",
+      "parent": "84df9d58aad7e0a891aec928d4ce410582d97cbb",
+      "committed_at": "2026-06-01T15:42:09-06:00",
+      "subject": "Remove Inheritance and Camomons ladders",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "456693c8a52d0569389a2c0fa6aef0fa3250e961",
+      "parent": "965e18cbaf5bfb003edd95b90d07fd9f9a6df9f2",
+      "committed_at": "2026-06-01T15:56:26-06:00",
+      "subject": "Remove Legends Z-A OU",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "3f1798ee9032eaa68448ca8637aed591edf55b0e",
+      "parent": "456693c8a52d0569389a2c0fa6aef0fa3250e961",
+      "committed_at": "2026-06-01T16:10:36-06:00",
+      "subject": "Add June 2026 tier changes (#12083)",
+      "changed_paths": [
+        "data/formats-data.ts"
+      ]
+    },
+    {
+      "sha": "2bc4418c8baf105d90d7c8c5872a90d92a15b3d0",
+      "parent": "3f1798ee9032eaa68448ca8637aed591edf55b0e",
+      "committed_at": "2026-06-01T16:21:02-06:00",
+      "subject": "GSC PU: Unban Baton Pass (#12084)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "f73fa9ad049edaa2c0d80017d5b1a15a5e33f40c",
+      "parent": "2bc4418c8baf105d90d7c8c5872a90d92a15b3d0",
+      "committed_at": "2026-06-01T18:47:24-06:00",
+      "subject": "National Dex RU: Ban Primarina and Polteageist (#12081)",
+      "changed_paths": [
+        "data/formats-data.ts"
+      ]
+    },
+    {
+      "sha": "8574209042aebc0b32e42850ac3ae7bd9c914fd1",
+      "parent": "2079c747dfe15f7a0a3e0f0b14e52b99a0dd27fc",
+      "committed_at": "2026-06-01T18:49:19-06:00",
+      "subject": "35 Pokes: Update list of allowed Pokemon for June 2026 (#12082)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "6765d8422d285e24b4ff98e34e03181ef33f9aad",
+      "parent": "8574209042aebc0b32e42850ac3ae7bd9c914fd1",
+      "committed_at": "2026-06-02T01:38:59-06:00",
+      "subject": "Move Glastrier to ZUBL (#12085)",
+      "changed_paths": [
+        "data/formats-data.ts"
+      ]
+    },
+    {
+      "sha": "ac2fd0875481486e8f5b43a4520e1df7fa777e11",
+      "parent": "3d25154b0489523a2f5515ba9489292257b27666",
+      "committed_at": "2026-06-02T22:20:11-05:00",
+      "subject": "Remove older SV VGC and BSS formats",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "02d1a443216c957cde077067ed901e8868092c44",
+      "parent": "b9dc987d344635789116ae46c48f8e2480e0ddc2",
+      "committed_at": "2026-06-04T01:54:12-06:00",
+      "subject": "OMotM formats: Update bans (#12087)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "a9caa4cabe89459b00e717a47148d0f67b4451ae",
+      "parent": "cb469314cdcbd33bfb54a325f55e02066701ea70",
+      "committed_at": "2026-06-04T20:23:09-04:00",
+      "subject": "Update LCUU",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "1a02cd1d3a239549f7cb508e3138e773c02aa48a",
+      "parent": "a9caa4cabe89459b00e717a47148d0f67b4451ae",
+      "committed_at": "2026-06-07T18:39:03-06:00",
+      "subject": "Sketchmons: Update banlist (#12092)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "1771d575bb81a4b58babca89253bf11889418039",
+      "parent": "3b7b7f99a37a42755d313a59585ee64de57c3c60",
+      "committed_at": "2026-06-12T16:35:02-06:00",
+      "subject": "Metronome: Ban Starminite (#12109)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "8f0364fa410151252e9ead4312bdc571ce9b63bf",
+      "parent": "f7db7e2cfbec975928a096a19ce8113a0a452b2f",
+      "committed_at": "2026-06-12T16:37:14-06:00",
+      "subject": "Implement Champions Random Battle (#12089)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "80a26ec25099f5778a6e2fe635f264a503ac9bf8",
+      "parent": "8f0364fa410151252e9ead4312bdc571ce9b63bf",
+      "committed_at": "2026-06-12T16:38:09-06:00",
+      "subject": "ADV OU: Ban Quick Claw (#12086)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "a8376a258c1d4662feba110a92103f3664a72141",
+      "parent": "80a26ec25099f5778a6e2fe635f264a503ac9bf8",
+      "committed_at": "2026-06-12T16:39:00-06:00",
+      "subject": "Mix and Mega: Ban Raichunite Y",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "67fc59785b224e2a2a7640b347a10bb68924153b",
+      "parent": "a8376a258c1d4662feba110a92103f3664a72141",
+      "committed_at": "2026-06-14T13:49:32-04:00",
+      "subject": "DPP PU: Baton Pass should be Banned",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "665f507b482364296086b8558b1454522d8341e8",
+      "parent": "9e03ca09633b5348007b3f82ac44fc7fb303efb1",
+      "committed_at": "2026-06-17T17:10:22-06:00",
+      "subject": "Champions: Implement 1.1.0 changes (#12114)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "3a89d266cf2227dbecfc3dbf8430136c09832a9e",
+      "parent": "665f507b482364296086b8558b1454522d8341e8",
+      "committed_at": "2026-06-17T17:14:25-06:00",
+      "subject": "MnM: Update bans",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "755f4665a341e3a9533baf1e1a3802fd233b0d69",
+      "parent": "3a89d266cf2227dbecfc3dbf8430136c09832a9e",
+      "committed_at": "2026-06-17T17:14:54-06:00",
+      "subject": "4v4 Doubles UU: Fix mod",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "9297f24aa8e3d31e78db35cd0ee23edaa24a0a2a",
+      "parent": "6f42080b9d4e0b92622ee6e42aa50a6923483c04",
+      "committed_at": "2026-06-21T13:26:40-06:00",
+      "subject": "Add Champions NatDex Draft challenge format",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "427cbf2c7eaec829c9f42ad85f67ddcdea79a216",
+      "parent": "9297f24aa8e3d31e78db35cd0ee23edaa24a0a2a",
+      "committed_at": "2026-06-21T21:15:17-06:00",
+      "subject": "STABmons: Update bans (#12118)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "7fb9fe8c40dc05285b938f49cf8cde5b110d8407",
+      "parent": "3f8ef8cf60cebd2b18892af2794d10415e14a302",
+      "committed_at": "2026-06-23T23:20:45-07:00",
+      "subject": "Overhaul tags and tag banning (#10941)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "3dcb366ca6bdad4a57a32e41e691cc0d9e03edb8",
+      "parent": "21c6dbc2c42131bbd224597756957ad15a7eca37",
+      "committed_at": "2026-06-24T16:43:55-06:00",
+      "subject": "Champions: Ban Mega Blaziken and Light Clay (#12130)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "9de5c9eb8eee2c23d4064a4ec9eb50c09a6864de",
+      "parent": "eb6b7d865d920e10a2a43c4994a45e79745ac90f",
+      "committed_at": "2026-06-27T13:18:22-06:00",
+      "subject": "NDAAA and PokeBH: Update bans (#12133)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "98eab60722ef32321836cd09b3c19b40bc96cb0c",
+      "parent": "9de5c9eb8eee2c23d4064a4ec9eb50c09a6864de",
+      "committed_at": "2026-06-27T13:18:56-06:00",
+      "subject": "Sketchmons: Update bans (#12131)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "9feeb2a314b0ed3be401c5451446ea1d1859210e",
+      "parent": "f8ac14003a5f27e1bdc8d8c59608a773c1cb96e5",
+      "committed_at": "2026-07-01T09:36:54-06:00",
+      "subject": "Implement July 2026 tier shifts",
+      "changed_paths": [
+        "config/formats.ts",
+        "data/formats-data.ts"
+      ]
+    },
+    {
+      "sha": "28977a4bb3ecf60b728fe7d7d0f3c3056f1d10c8",
+      "parent": "9feeb2a314b0ed3be401c5451446ea1d1859210e",
+      "committed_at": "2026-07-01T09:52:02-06:00",
+      "subject": "Add July 2026 rotational ladders",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "749523105bb960612fd69583ab4be272775a22f7",
+      "parent": "28977a4bb3ecf60b728fe7d7d0f3c3056f1d10c8",
+      "committed_at": "2026-07-01T09:52:25-06:00",
+      "subject": "SV NU: Ban Articuno-Galar (#12141)",
+      "changed_paths": [
+        "data/formats-data.ts"
+      ]
+    },
+    {
+      "sha": "0159e4ea13a2e47b90dbd8832ad4097f7c865f73",
+      "parent": "749523105bb960612fd69583ab4be272775a22f7",
+      "committed_at": "2026-07-01T09:53:07-06:00",
+      "subject": "35 Pokes: Update list of allowed Pokemon for July 2026 (#12140)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "f6f3e73973f3e45c1de713e64c38c3fe74234058",
+      "parent": "3ca9da44890610d588764621d731482a27f401ba",
+      "committed_at": "2026-07-01T10:07:24-06:00",
+      "subject": "Create [Gen 4] Platinum OU (#12137)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "40e40ca1fe435c4c274ebedd3f3f09d0ae944ebb",
+      "parent": "6aebb8cb6f2f78c39a6754e3befffd1b1cf4d249",
+      "committed_at": "2026-07-01T10:10:49-06:00",
+      "subject": "DPP ZU: Unban Baton Pass and add Baton Pass Clause",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "714147f87445d1157804f2903ee781efe7224d88",
+      "parent": "b170134c25c079b60f4255d07a2e6aaadf4e4cd1",
+      "committed_at": "2026-07-01T15:13:33-06:00",
+      "subject": "National Dex Ubers UU: Tier Shifts (#12144)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "7c8bd622d31ba37f0eaebe25916e2d7cf29ff33d",
+      "parent": "714147f87445d1157804f2903ee781efe7224d88",
+      "committed_at": "2026-07-02T00:49:39-06:00",
+      "subject": "Add missed tier shifts",
+      "changed_paths": [
+        "data/formats-data.ts"
+      ]
+    },
+    {
+      "sha": "83010e76b091bf238873739c81c78539d1f31827",
+      "parent": "7c8bd622d31ba37f0eaebe25916e2d7cf29ff33d",
+      "committed_at": "2026-07-02T11:59:59-04:00",
+      "subject": "Update LCUU",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "d369b8a61ab8550573b1ca620bebf118136829f5",
+      "parent": "83010e76b091bf238873739c81c78539d1f31827",
+      "committed_at": "2026-07-02T10:02:22-06:00",
+      "subject": "Fix Thwackey's tier (#12146)",
+      "changed_paths": [
+        "data/formats-data.ts"
+      ]
+    },
+    {
+      "sha": "a32d80f068068a88f642e163a6474b85fca5d6d9",
+      "parent": "e440c4a18385274f10c405d0b158b6a962ce6d94",
+      "committed_at": "2026-07-05T17:05:05-06:00",
+      "subject": "PU: Unban Inteleon for suspect",
+      "changed_paths": [
+        "data/formats-data.ts"
+      ]
+    },
+    {
+      "sha": "077fb45276d94898797645ea633e7b408068df39",
+      "parent": "a32d80f068068a88f642e163a6474b85fca5d6d9",
+      "committed_at": "2026-07-05T17:05:40-06:00",
+      "subject": "UU: Ban Iron Crown (#12153)",
+      "changed_paths": [
+        "data/formats-data.ts"
+      ]
+    },
+    {
+      "sha": "88dfb04d7f7bff540e685acde0ec636bd8b27ceb",
+      "parent": "077fb45276d94898797645ea633e7b408068df39",
+      "committed_at": "2026-07-05T17:05:58-06:00",
+      "subject": "[Gen 5] BW1 OU: Add desc (#12152)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "ffc6268388a4c92354841b0433cc5ce0b72ddb7f",
+      "parent": "d16a1768213cd096d3742b4a175003c80ae98fba",
+      "committed_at": "2026-07-05T17:06:39-06:00",
+      "subject": "Pokebilities AAA: Update ruleset (#12148)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "2ea18ee2bb270f217cc03f9d0aa3c59e21ddf716",
+      "parent": "636de89dd23cae71267f4a4a81bca833324926b0",
+      "committed_at": "2026-07-05T17:08:17-06:00",
+      "subject": "Add July 2026 Randomized Format Spotlight (#12147)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "014624daee83bc1e7ebea73a1090a2319877acf6",
+      "parent": "2ea18ee2bb270f217cc03f9d0aa3c59e21ddf716",
+      "committed_at": "2026-07-05T17:08:32-06:00",
+      "subject": "[Gen 4] Platinum OU: Add desc and unban redundant items (#12151)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "c9f12e16183043ce5eb9a3a1148a7da84e796e98",
+      "parent": "286dfb5c3f912e33ea6805dc232e4e6e0bcd21bf",
+      "committed_at": "2026-07-07T14:32:50-06:00",
+      "subject": "RU: Unban Volcanion for suspect",
+      "changed_paths": [
+        "data/formats-data.ts"
+      ]
+    },
+    {
+      "sha": "aab2e0feaee8fffcc5b43174b8dcef5620978896",
+      "parent": "c9f12e16183043ce5eb9a3a1148a7da84e796e98",
+      "committed_at": "2026-07-07T14:47:10-06:00",
+      "subject": "Champions NatDex Draft: Fix validation crash",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "0654ad74928fc7640a6e644439e125eadcd024df",
+      "parent": "aab2e0feaee8fffcc5b43174b8dcef5620978896",
+      "committed_at": "2026-07-07T14:53:48-06:00",
+      "subject": "National Dex STAB: Ban Thundurus-Therian (#12158)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "9f925bce2f7566c1d96c8ee1ecfc99d15aba26af",
+      "parent": "0654ad74928fc7640a6e644439e125eadcd024df",
+      "committed_at": "2026-07-07T14:54:24-06:00",
+      "subject": "SV ZU: Ban Charizard (#12157)",
+      "changed_paths": [
+        "data/formats-data.ts"
+      ]
+    },
+    {
+      "sha": "9fb26da18e269c7b3e76cac911bc9631cb61881a",
+      "parent": "9f925bce2f7566c1d96c8ee1ecfc99d15aba26af",
+      "committed_at": "2026-07-07T14:55:15-06:00",
+      "subject": "Remove Unown from Gens 4-7 Random Battle and remove Gen 8 Random Doubles Battle (#12154)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "8282e63102fa824fd2f7472778ec09793ceb7cac",
+      "parent": "a1c653edbcb458a63c3cc6e6ae692007fc966fc1",
+      "committed_at": "2026-07-07T14:56:06-06:00",
+      "subject": "35 Pokes: Ban Cloyster, Unban Nidoqueen (#12156)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "d119b6d7103f40a5291f5a0beac9047f8a811fa4",
+      "parent": "53dc65f50cc1e616ad8a224f164e5080a2e5f40b",
+      "committed_at": "2026-07-09T17:55:47-06:00",
+      "subject": "Fix Stadium rulesets (#12163)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "ae7641b13f291ee1ebf3f67680fe45775cec384a",
+      "parent": "3597493f51aa774995594904c0b763992e4939ff",
+      "committed_at": "2026-07-12T12:11:42-06:00",
+      "subject": "SV NU: Ban Drednaw (#12170)",
+      "changed_paths": [
+        "data/formats-data.ts"
+      ]
+    },
+    {
+      "sha": "1627bd6f9ac77e14f92e77a761c4197e2806bb0c",
+      "parent": "79c04dcc4c055d190a7aba724ec83733ee3f7b38",
+      "committed_at": "2026-07-15T01:31:52-06:00",
+      "subject": "Give Champions UU a ladder",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "1058f2d31cbbe5e339a5757cf3caca2f28914b3d",
+      "parent": "80b94bd90562620fda4d1fe4ce843e20402b534b",
+      "committed_at": "2026-07-15T10:30:29-07:00",
+      "subject": "Fix interaction between Rock Head and Mind Blown (#12178)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "dbf9ccf33b47d64daefc4d5634d93eb969cc1ae4",
+      "parent": "1058f2d31cbbe5e339a5757cf3caca2f28914b3d",
+      "committed_at": "2026-07-16T18:09:08-06:00",
+      "subject": "Add temporary tour metas",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "7b842b6e963bb65cb2ee551db844e74cb420c367",
+      "parent": "dbf9ccf33b47d64daefc4d5634d93eb969cc1ae4",
+      "committed_at": "2026-07-16T19:53:12-06:00",
+      "subject": "Fix MnM LC and MnM Doubles",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "393d5c8675f28cacceea1fb1a4d976205c3540b1",
+      "parent": "00c061991c64240ffc939f1e450316182f8764f6",
+      "committed_at": "2026-07-19T15:13:27-06:00",
+      "subject": "MnM: Unban Gengar for suspect",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "f2fe71c8754edf140b2ca95fb3f41222404f2936",
+      "parent": "393d5c8675f28cacceea1fb1a4d976205c3540b1",
+      "committed_at": "2026-07-20T22:10:00-06:00",
+      "subject": "Gen 3 UUBL: Raikou is OU again (#12184)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "a97d40a3e71746c92ac238d9bd15ce550bf30617",
+      "parent": "20ad99ffc9a5a4a4e8fb56ab04ad8e4255b3f2b4",
+      "committed_at": "2026-07-25T14:21:04-06:00",
+      "subject": "Draft: Add Champions 4v4 Doubles",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "9d8e5c22a8741473d63fe328c1b4962f1a052ce9",
+      "parent": "a97d40a3e71746c92ac238d9bd15ce550bf30617",
+      "committed_at": "2026-07-25T22:44:14-06:00",
+      "subject": "Update RU and PU for suspect test results (#12193)",
+      "changed_paths": [
+        "data/formats-data.ts"
+      ]
+    },
+    {
+      "sha": "b7cb1e856eaf30fbdade317971f40c6e2ada5597",
+      "parent": "e93774d0eada3fb8e19ae6fb864ed704bcce5d02",
+      "committed_at": "2026-07-27T18:43:07-07:00",
+      "subject": "Fix crash in Bio Mech Mons",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "2e97120d81ac23e8a83628aa1d6fa5cfb3fefcad",
+      "parent": "d4e0b81e3ea0d5b2d82a86f8193e73dd8d7f5a71",
+      "committed_at": "2026-07-27T20:10:14-06:00",
+      "subject": "ZU: Unban Unburden (#12192)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "cea51963cf28c9171cbb5e27d18ea17ec558630c",
+      "parent": "2e97120d81ac23e8a83628aa1d6fa5cfb3fefcad",
+      "committed_at": "2026-07-27T20:10:42-06:00",
+      "subject": "Ban Frosmoth from ZU (#12191)",
+      "changed_paths": [
+        "data/formats-data.ts"
+      ]
+    },
+    {
+      "sha": "167d54e56139fb9add0117aa6b61a1062f81f102",
+      "parent": "034c241873e20f43664486f2f86ef189766f3605",
+      "committed_at": "2026-07-28T01:56:36-07:00",
+      "subject": "Metronome Battle: Ban Chandelure-Mega (#12185)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "0fc02442632a47a43b01a21a98a334ca48ecf7ae",
+      "parent": "167d54e56139fb9add0117aa6b61a1062f81f102",
+      "committed_at": "2026-07-29T12:03:21-06:00",
+      "subject": "Champions OU: Ban Damp Rock",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "537952d7d00f67d0e197b4daf3ae24f7cc44213f",
+      "parent": "84f57ae0863d443ac848c7b9b04f09a002252698",
+      "committed_at": "2026-07-29T12:04:44-06:00",
+      "subject": "MnM Doubles: Ban Staraptite and Sleep + Fix Legalities (#12187)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "53ace1da71d578957dddf6a7286bcdeaca9c64f1",
+      "parent": "537952d7d00f67d0e197b4daf3ae24f7cc44213f",
+      "committed_at": "2026-07-29T12:05:10-06:00",
+      "subject": "Mix and Mega LC: Fix legalities + ban Staraptite (#12186)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "f27f04656f2ea65584ebc55751f62885954825e4",
+      "parent": "53ace1da71d578957dddf6a7286bcdeaca9c64f1",
+      "committed_at": "2026-07-29T12:11:45-06:00",
+      "subject": "Add August Pet Mod of the Month: Mix and Mega: Limited Supply Random Battle (#12199)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "59da482eabc87245eb62313593e468e81ca537d9",
+      "parent": "f27f04656f2ea65584ebc55751f62885954825e4",
+      "committed_at": "2026-07-29T12:40:41-06:00",
+      "subject": "Implement Champions Random Doubles Battle (#12190)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "fde32a382f95d1dda50e82de9c9d6bc4208067c1",
+      "parent": "db93869dcc216c0be39e7f86e9a64edcc7496d89",
+      "committed_at": "2026-08-01T15:37:49-06:00",
+      "subject": "35 Pokes: Update list of allowed Pokemon for August 2026 (#12210)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "d527e750e7f18780f0eef4467bec2f3969eeda42",
+      "parent": "fde32a382f95d1dda50e82de9c9d6bc4208067c1",
+      "committed_at": "2026-08-01T15:38:39-06:00",
+      "subject": "Formats: Add temporary formats for AAAPL (#12209)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "0835d9dcdea70a9e7fbbfbec1f4cb3c342e89e47",
+      "parent": "d527e750e7f18780f0eef4467bec2f3969eeda42",
+      "committed_at": "2026-08-01T16:08:54-06:00",
+      "subject": "Update rotational ladders",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "a374f2c29fb1a41293fadf1af4abeb186ffebd5d",
+      "parent": "0835d9dcdea70a9e7fbbfbec1f4cb3c342e89e47",
+      "committed_at": "2026-08-01T16:09:23-06:00",
+      "subject": "NDUU: Ban Blacephalon",
+      "changed_paths": [
+        "data/formats-data.ts"
+      ]
+    },
+    {
+      "sha": "8e8a6fdf952e10be73255227ad4b3d2e55e19b03",
+      "parent": "9736f75eb2a6dc9136ebff5679cc25e196289ffc",
+      "committed_at": "2026-08-03T00:50:01-06:00",
+      "subject": "Update banlists for STABmons and Camove Chaos (#12216)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "6a1836dd71c0718e923206f3d089e61074410868",
+      "parent": "8e8a6fdf952e10be73255227ad4b3d2e55e19b03",
+      "committed_at": "2026-08-03T02:45:19-06:00",
+      "subject": "Champions UU: Update bans",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "d1b1193faa8685f1f546c71dca41d25aae048b7c",
+      "parent": "f0039f571384310ef99f64a0fb2a80d82eb60ac6",
+      "committed_at": "2026-08-09T20:55:02-04:00",
+      "subject": "SV UU: Ban Manaphy (#12229)",
+      "changed_paths": [
+        "data/formats-data.ts"
+      ]
+    },
+    {
+      "sha": "a7e9baf2732a1044f380d693673c6f1585933a23",
+      "parent": "d1b1193faa8685f1f546c71dca41d25aae048b7c",
+      "committed_at": "2026-08-09T20:58:59-04:00",
+      "subject": "Monotype: Ban Gliscor (#12224)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "54069be35a89f103e06aabcfbe624382179308af",
+      "parent": "a7e9baf2732a1044f380d693673c6f1585933a23",
+      "committed_at": "2026-08-09T21:27:28-06:00",
+      "subject": "Formats: Add temporary formats for HPL (#12227)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "da0483cb841e7c1b404b876bd6ad7e3bdb0daa06",
+      "parent": "54069be35a89f103e06aabcfbe624382179308af",
+      "committed_at": "2026-08-10T22:51:13-06:00",
+      "subject": "35 Pokes: Ban Crawdaunt, unban Bibarel (#12218)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "1842177b221df4a8cbfdb68ad846271ddd2ded9b",
+      "parent": "da0483cb841e7c1b404b876bd6ad7e3bdb0daa06",
+      "committed_at": "2026-08-10T22:51:38-06:00",
+      "subject": "SV Trademarked: Update bans (#12217)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "8ba55fc6d94d778bb83707fec9b8f1f9ab17e097",
+      "parent": "de81022c44d745a8120ee9049841761719ad3727",
+      "committed_at": "2026-08-10T22:52:28-06:00",
+      "subject": "SV PU: Ban Rotom-H (#12232)",
+      "changed_paths": [
+        "data/formats-data.ts"
+      ]
+    },
+    {
+      "sha": "6af847c7f15e76ed436c3c2b0d298d8e184fd105",
+      "parent": "02f217a35078200751b08540ff154e084d7dcb53",
+      "committed_at": "2026-08-10T22:55:40-06:00",
+      "subject": "Trademarked: Properly unban Zacian-Crowned",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "332ada7bf969d4d17b6b1268b64214d0e8bd382c",
+      "parent": "48767e44dafc54fa830338a63ac5463e0c1554b2",
+      "committed_at": "2026-08-12T02:44:51-06:00",
+      "subject": "AAA Doubles: Ban Speed Boost (#12238)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "ca3cba8f4fa0db8f441d798c670ca04b7170344f",
+      "parent": "86505f664f13d9ac85f0935c15aa0093e152bce1",
+      "committed_at": "2026-08-12T02:46:04-06:00",
+      "subject": "Mix and Mega: Limited Supply Rebalancing and New Additions (#12236)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "2707d66cc03db2a9725a4b3d848fadda0d94a4f0",
+      "parent": "ca3cba8f4fa0db8f441d798c670ca04b7170344f",
+      "committed_at": "2026-08-12T15:40:55-06:00",
+      "subject": "Trademarked: Unban Zacian",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "4f3615ac579cb72fa59919bc34d77ae6542c1c94",
+      "parent": "2707d66cc03db2a9725a4b3d848fadda0d94a4f0",
+      "committed_at": "2026-08-12T15:48:21-06:00",
+      "subject": "Trademarked: Restrict Spikes (#12239)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "27c24687bd0bc74449541b574ecbf82b76c9266e",
+      "parent": "b22742debfdce6e640193384f5731b9030f9cb6e",
+      "committed_at": "2026-08-14T13:05:53-06:00",
+      "subject": "LC: Unban Aipom for suspect",
+      "changed_paths": [
+        "config/formats.ts",
+        "data/formats-data.ts"
+      ]
+    },
+    {
+      "sha": "5f789990cec1b8c2eab21f5fe8fab4ac85bfbf07",
+      "parent": "27c24687bd0bc74449541b574ecbf82b76c9266e",
+      "committed_at": "2026-08-14T13:06:15-06:00",
+      "subject": "1v1: Unban Snorlax for suspect",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "66a739535211498dc0668468f5f6be159d2e942d",
+      "parent": "8ff48edc09e4aed6011c966258a5f95899128443",
+      "committed_at": "2026-08-17T14:41:39-06:00",
+      "subject": "NatDex Monoletter: Free Kommo-o",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "69d47c6b34d901d5b2a32ab5f7d3c6d9c99584fc",
+      "parent": "66a739535211498dc0668468f5f6be159d2e942d",
+      "committed_at": "2026-08-17T14:42:52-06:00",
+      "subject": "LC UU: Ban Wingull (#12246)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "9cbae0c8619a3a7a55064355bbdc4e5ad6121267",
+      "parent": "69d47c6b34d901d5b2a32ab5f7d3c6d9c99584fc",
+      "committed_at": "2026-08-17T14:43:08-06:00",
+      "subject": "Champions UU: Ban King's Rock (#12244)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "d3744f711d58f96066adb805da6d1921422314b5",
+      "parent": "bb179fbf8449e3c31632bd56f671ffb4404fa6e7",
+      "committed_at": "2026-08-30T12:11:39-06:00",
+      "subject": "MnMLC: Fix Diglett-Alola legality (#12269)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "b637930bc8246e8f35b03dfb698bd023e6e30d58",
+      "parent": "6ce33826441609e9550c831343281cff0ac945ba",
+      "committed_at": "2026-08-30T12:12:30-06:00",
+      "subject": "Update bans for tiers in AAA and HPL (#12257)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "ecac20e0d174d00467e7604cf09b0316eb74c4d7",
+      "parent": "b637930bc8246e8f35b03dfb698bd023e6e30d58",
+      "committed_at": "2026-08-30T12:13:22-06:00",
+      "subject": "Champions OU: Ban King's Rock (#12250)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "f83b4c15967e9eeab386240629e475157c365921",
+      "parent": "833d0da4431cb58bda485ba2204d6066a87e773c",
+      "committed_at": "2026-09-01T13:16:27-06:00",
+      "subject": "Add OM No Holds Barred! (#12251)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "80e750bfb94dd5d53e987ec65ab38a5ac231ceb9",
+      "parent": "f83b4c15967e9eeab386240629e475157c365921",
+      "committed_at": "2026-09-01T14:09:24-06:00",
+      "subject": "Add September 2026 rotational formats",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "e0ecfdb2ec83db04841f82331897fea6f8fed6de",
+      "parent": "841c1d1be06faf0353a92010799ebfd3ce82bc4f",
+      "committed_at": "2026-09-01T14:12:30-06:00",
+      "subject": "Add September 2026 Randomized Format Spotlight (#12277)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "c7de532dd059241ce3ac267dad6a145192805943",
+      "parent": "de6734efe125cea22bc47c2416ad8c04c8e5a0c2",
+      "committed_at": "2026-09-01T14:16:44-06:00",
+      "subject": "35 Pokes: Update list of allowed Pokemon for September 2026 (#12279)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "4890ca464fb2aecc060e2c472b626e9582b217d8",
+      "parent": "c7de532dd059241ce3ac267dad6a145192805943",
+      "committed_at": "2026-09-01T14:24:28-06:00",
+      "subject": "Mix and Mega Limited Supply Patch 3 (#12267)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "2cf5a6889bf422803724e4d077078e0c7c722664",
+      "parent": "7340ea497118a6752336d735e193cdf89a1adb5f",
+      "committed_at": "2026-09-01T15:05:23-06:00",
+      "subject": "Scraptor (CAP37 Prevo) implementation (#12256)",
+      "changed_paths": [
+        "data/formats-data.ts"
+      ]
+    },
+    {
+      "sha": "eea85e7de3cb00fc8b4b988cc0cc9d63b4b6a23c",
+      "parent": "7cfda58d5999680662278b37224e07c9e388d53a",
+      "committed_at": "2026-09-01T15:17:33-06:00",
+      "subject": "Implement September 2026 tier shifts (#12280)",
+      "changed_paths": [
+        "data/formats-data.ts"
+      ]
+    },
+    {
+      "sha": "4621e72dcfa86ae33d86dc2bd5bc57423a81548d",
+      "parent": "50408e6f959e7c1f9eea08eb9cb2e764641c4849",
+      "committed_at": "2026-09-02T01:05:44-06:00",
+      "subject": "No Holds Barred: Rewrite OM mechanics (#12282)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "660a545fe15ea69a7fee0ce69fa263c6d39de84b",
+      "parent": "4621e72dcfa86ae33d86dc2bd5bc57423a81548d",
+      "committed_at": "2026-09-02T01:06:02-06:00",
+      "subject": "Camove Chaos: Add Power Shift (#12281)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "9639545e400f71495db32cfd537e603964521271",
+      "parent": "660a545fe15ea69a7fee0ce69fa263c6d39de84b",
+      "committed_at": "2026-09-02T01:07:18-06:00",
+      "subject": "NFE should be the UM Spotlight, not Statmons",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "f09fc21f9d0c1e4c193326bb2d2bb3699f2eeabf",
+      "parent": "9639545e400f71495db32cfd537e603964521271",
+      "committed_at": "2026-09-02T03:47:28-06:00",
+      "subject": "TSAAA: Ban Neutralizing Gas (#12283)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "2f5b273925862ac242b419086c1e7a8868b51da1",
+      "parent": "f09fc21f9d0c1e4c193326bb2d2bb3699f2eeabf",
+      "committed_at": "2026-09-02T03:47:49-06:00",
+      "subject": "National Dex UU: Ban Gardevoir-Mega (#12254)",
+      "changed_paths": [
+        "data/formats-data.ts"
+      ]
+    },
+    {
+      "sha": "49e1c9d6934643633f0337e2463abe6dd4164e01",
+      "parent": "6b4bc34e44cc2541929cc4b8fff96e756ab3f268",
+      "committed_at": "2026-09-08T22:01:19-06:00",
+      "subject": "MnM Doubles: Ban Magearnite and Zygardite (#12300)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "2c8e56d3e8adf0832adb78a2b0d769aa58fb7762",
+      "parent": "7c032fc8fd544fe0e22e7246593dbc07245e4d6c",
+      "committed_at": "2026-09-08T22:05:57-06:00",
+      "subject": "NFE: Ban Scraggy (#12295)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "0c509f680652d5c3abf92b6aa1de8a53837d88a6",
+      "parent": "40eed4238c7e00759e89d9bb4be0d1d452bf8d25",
+      "committed_at": "2026-09-08T22:07:48-06:00",
+      "subject": "35 Pokes: Ban Arcanine-Hisui, unban Fezandipiti (#12292)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "38aba5aec8a999e4a0f0ff4834bb326ffe83d207",
+      "parent": "0c509f680652d5c3abf92b6aa1de8a53837d88a6",
+      "committed_at": "2026-09-08T22:19:13-06:00",
+      "subject": "No Holds Barred: Properly include crit logic and ban Dondozo (#12285)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "35cba27b073e7d58945dfcebea4628ba39452c25",
+      "parent": "38aba5aec8a999e4a0f0ff4834bb326ffe83d207",
+      "committed_at": "2026-09-08T22:19:31-06:00",
+      "subject": "Remove Slowbro + Slowbronite clause from Gen 9 National Dex UU (#12284)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "81c39fb3facd0c82bc6753295b2b079190fa3e6f",
+      "parent": "35cba27b073e7d58945dfcebea4628ba39452c25",
+      "committed_at": "2026-09-08T22:44:02-06:00",
+      "subject": "Deltamon and MNMLS fixes (#12288)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "812501ede865eea397cd6e9a6f040d73ff57cc84",
+      "parent": "81c39fb3facd0c82bc6753295b2b079190fa3e6f",
+      "committed_at": "2026-09-09T01:32:43-06:00",
+      "subject": "Add Champions Regulation M-C",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "7e34f637fdc2620a7c6e71ffad0a76e3be17a12d",
+      "parent": "cc089d36b7717dec78ce8ab5d1745c03ad5c97e4",
+      "committed_at": "2026-09-09T09:46:35-05:00",
+      "subject": "Update aliases for Reg M-C formats, and add BSS's ladder (#12302)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "5a896b3e80885f8dbea8736db338c097b9982a72",
+      "parent": "d5fb7ea62aa827ece10c59b5d5f4a597868eae10",
+      "committed_at": "2026-09-13T14:12:45-06:00",
+      "subject": "TSAAA: Update Ability Clause and ban Weavile (#12310)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "a21fdb77ce43429c585c46b050837f2d59711717",
+      "parent": "2ddfa0476f8207e12e204b1c69f7c7683b17633c",
+      "committed_at": "2026-09-19T17:02:08-07:00",
+      "subject": "Support banning types and Tera types (#12207)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "08108af4a0415a331f936de74bfd4c5d672f2d22",
+      "parent": "9e317a666d9fd250f36f494778e843141f09bdba",
+      "committed_at": "2026-09-20T15:06:38-06:00",
+      "subject": "Mix and Mega: Fix Primals + Native Megas display issue (#12317)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "882b0654af265b1cddea51ff7f8128b364f61ecd",
+      "parent": "57ecb348b8ffa9594e5c2429b47b98672629cbb8",
+      "committed_at": "2026-09-20T15:07:22-06:00",
+      "subject": "SV Fortemons: Update bans (#12312)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "5ff1f96e331fdc1f7660fa90587e863ce5cf50f0",
+      "parent": "fbafa72517e9234e33acea7afb6c95c11e8af840",
+      "committed_at": "2026-09-30T11:42:50-06:00",
+      "subject": "NFE: Ban Toxic Spikes and Toxic Debris (#12324)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "6a0848812c06d73fe73c85bfe0b707e3f453612a",
+      "parent": "5ff1f96e331fdc1f7660fa90587e863ce5cf50f0",
+      "committed_at": "2026-09-30T11:43:09-06:00",
+      "subject": "Update Champions Random Doubles Battle for Regulation M-C (#12323)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "b2cb775b0616115b775534eaeff50300e1fc81fc",
+      "parent": "6a0848812c06d73fe73c85bfe0b707e3f453612a",
+      "committed_at": "2026-09-30T12:00:40-06:00",
+      "subject": "National Dex Doubles OU: Ban Marshadow (#12335)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "5a36d442ad3f8de91077f34c5c3cd7f00db7ff8e",
+      "parent": "b2cb775b0616115b775534eaeff50300e1fc81fc",
+      "committed_at": "2026-09-30T15:53:48-06:00",
+      "subject": "[Gen 3] UUBL: Unlink from OU; ban confusion/accuracy/QC/King's Rock (#12326)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    },
+    {
+      "sha": "bebf328c69f5d065b4c0f738197e146cab699771",
+      "parent": "89905975ec62269aa2cbcd738d994b3c6cfa6bb5",
+      "committed_at": "2026-09-30T17:55:11-06:00",
+      "subject": "Statmon format changes and redefinition (#12339)",
+      "changed_paths": [
+        "config/formats.ts"
+      ]
+    }
+  ]
+}

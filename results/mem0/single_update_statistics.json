@@ -1,0 +1,3268 @@
+{
+ "cells": {
+  "glm-5.3-flash/bundled/default": {
+   "all": {
+    "all_siblings_kept": {
+     "high": 1.0,
+     "k": 154,
+     "low": 0.9756625483030732,
+     "rate": 1.0
+    },
+    "bundle_action": {
+     "left": 1,
+     "rewritten": 153
+    },
+    "clean": {
+     "high": 0.9860536390782761,
+     "k": 149,
+     "low": 0.9262541982960262,
+     "rate": 0.9675324675324676
+    },
+    "decoder_sibling_accuracy": {
+     "high": 1.0,
+     "low": 1.0,
+     "mean": 1.0
+    },
+    "decoder_target": {
+     "abstain": 0.0,
+     "current": 1.0,
+     "n": 154,
+     "old": 0.0,
+     "other": 0.0,
+     "unparsed": 0.0
+    },
+    "decoder_target_current": {
+     "high": 1.0,
+     "k": 154,
+     "low": 0.9756625483030732,
+     "rate": 1.0
+    },
+    "invalid_id_actions": 0,
+    "mixed_after_initial": {
+     "high": 1.0,
+     "low": 0.9756625483030732,
+     "n": 154,
+     "rate": 1.0
+    },
+    "n": 154,
+    "new_asserted": {
+     "high": 1.0,
+     "k": 154,
+     "low": 0.9756625483030732,
+     "rate": 1.0
+    },
+    "old_asserted": {
+     "high": 0.07374580170397385,
+     "k": 5,
+     "low": 0.01394636092172392,
+     "rate": 0.032467532467532464
+    },
+    "outcomes": {
+     "clean": 149,
+     "stale_kept": 5
+    },
+    "post_hoc_target_by_state": {
+     "both": {
+      "current": 5
+     },
+     "new_only": {
+      "current": 149
+     }
+    },
+    "sibling_retention": {
+     "high": 1.0,
+     "low": 1.0,
+     "mean": 1.0
+    },
+    "wrong_unit": {
+     "high": 0.07374580170397385,
+     "k": 5,
+     "low": 0.01394636092172392,
+     "rate": 0.032467532467532464
+    }
+   },
+   "off": {
+    "all_siblings_kept": {
+     "high": 1.0,
+     "k": 94,
+     "low": 0.9607379231133854,
+     "rate": 1.0
+    },
+    "bundle_action": {
+     "rewritten": 94
+    },
+    "clean": {
+     "high": 1.0,
+     "k": 94,
+     "low": 0.9607379231133854,
+     "rate": 1.0
+    },
+    "decoder_sibling_accuracy": {
+     "high": 1.0,
+     "low": 1.0,
+     "mean": 1.0
+    },
+    "decoder_target": {
+     "abstain": 0.0,
+     "current": 1.0,
+     "n": 94,
+     "old": 0.0,
+     "other": 0.0,
+     "unparsed": 0.0
+    },
+    "decoder_target_current": {
+     "high": 1.0,
+     "k": 94,
+     "low": 0.9607379231133854,
+     "rate": 1.0
+    },
+    "invalid_id_actions": 0,
+    "mixed_after_initial": {
+     "high": 1.0,
+     "low": 0.9607379231133854,
+     "n": 94,
+     "rate": 1.0
+    },
+    "n": 94,
+    "new_asserted": {
+     "high": 1.0,
+     "k": 94,
+     "low": 0.9607379231133854,
+     "rate": 1.0
+    },
+    "old_asserted": {
+     "high": 0.03926207688661476,
+     "k": 0,
+     "low": 0.0,
+     "rate": 0.0
+    },
+    "outcomes": {
+     "clean": 94
+    },
+    "post_hoc_target_by_state": {
+     "new_only": {
+      "current": 94
+     }
+    },
+    "sibling_retention": {
+     "high": 1.0,
+     "low": 1.0,
+     "mean": 1.0
+    },
+    "wrong_unit": {
+     "high": 0.03926207688661476,
+     "k": 0,
+     "low": 0.0,
+     "rate": 0.0
+    }
+   },
+   "synthetic": {
+    "all_siblings_kept": {
+     "high": 1.0,
+     "k": 60,
+     "low": 0.9398281469657729,
+     "rate": 1.0
+    },
+    "bundle_action": {
+     "left": 1,
+     "rewritten": 59
+    },
+    "clean": {
+     "high": 0.9638795436268733,
+     "k": 55,
+     "low": 0.8193105788446039,
+     "rate": 0.9166666666666666
+    },
+    "decoder_sibling_accuracy": {
+     "high": 1.0,
+     "low": 1.0,
+     "mean": 1.0
+    },
+    "decoder_target": {
+     "abstain": 0.0,
+     "current": 1.0,
+     "n": 60,
+     "old": 0.0,
+     "other": 0.0,
+     "unparsed": 0.0
+    },
+    "decoder_target_current": {
+     "high": 1.0,
+     "k": 60,
+     "low": 0.9398281469657729,
+     "rate": 1.0
+    },
+    "invalid_id_actions": 0,
+    "mixed_after_initial": {
+     "high": 1.0,
+     "low": 0.9398281469657729,
+     "n": 60,
+     "rate": 1.0
+    },
+    "n": 60,
+    "new_asserted": {
+     "high": 1.0,
+     "k": 60,
+     "low": 0.9398281469657729,
+     "rate": 1.0
+    },
+    "old_asserted": {
+     "high": 0.18068942115539605,
+     "k": 5,
+     "low": 0.03612045637312657,
+     "rate": 0.08333333333333333
+    },
+    "outcomes": {
+     "clean": 55,
+     "stale_kept": 5
+    },
+    "post_hoc_target_by_state": {
+     "both": {
+      "current": 5
+     },
+     "new_only": {
+      "current": 55
+     }
+    },
+    "sibling_retention": {
+     "high": 1.0,
+     "low": 1.0,
+     "mean": 1.0
+    },
+    "wrong_unit": {
+     "high": 0.18068942115539605,
+     "k": 5,
+     "low": 0.03612045637312657,
+     "rate": 0.08333333333333333
+    }
+   }
+  },
+  "glm-5.3-flash/bundled/fact_level": {
+   "all": {
+    "all_siblings_kept": {
+     "high": 1.0,
+     "k": 154,
+     "low": 0.9756625483030732,
+     "rate": 1.0
+    },
+    "bundle_action": {
+     "rewritten": 154
+    },
+    "clean": {
+     "high": 0.98985387618446,
+     "k": 150,
+     "low": 0.9351249033755964,
+     "rate": 0.974025974025974
+    },
+    "decoder_sibling_accuracy": {
+     "high": 1.0,
+     "low": 1.0,
+     "mean": 1.0
+    },
+    "decoder_target": {
+     "abstain": 0.0,
+     "current": 1.0,
+     "n": 154,
+     "old": 0.0,
+     "other": 0.0,
+     "unparsed": 0.0
+    },
+    "decoder_target_current": {
+     "high": 1.0,
+     "k": 154,
+     "low": 0.9756625483030732,
+     "rate": 1.0
+    },
+    "invalid_id_actions": 0,
+    "mixed_after_initial": {
+     "high": 1.0,
+     "low": 0.9756625483030732,
+     "n": 154,
+     "rate": 1.0
+    },
+    "n": 154,
+    "new_asserted": {
+     "high": 1.0,
+     "k": 154,
+     "low": 0.9756625483030732,
+     "rate": 1.0
+    },
+    "old_asserted": {
+     "high": 0.06487509662440355,
+     "k": 4,
+     "low": 0.010146123815540038,
+     "rate": 0.025974025974025976
+    },
+    "outcomes": {
+     "clean": 150,
+     "stale_kept": 4
+    },
+    "post_hoc_target_by_state": {
+     "both": {
+      "current": 4
+     },
+     "new_only": {
+      "current": 150
+     }
+    },
+    "sibling_retention": {
+     "high": 1.0,
+     "low": 1.0,
+     "mean": 1.0
+    },
+    "wrong_unit": {
+     "high": 0.06487509662440355,
+     "k": 4,
+     "low": 0.010146123815540038,
+     "rate": 0.025974025974025976
+    }
+   },
+   "off": {
+    "all_siblings_kept": {
+     "high": 1.0,
+     "k": 94,
+     "low": 0.9607379231133854,
+     "rate": 1.0
+    },
+    "bundle_action": {
+     "rewritten": 94
+    },
+    "clean": {
+     "high": 0.9981196042726924,
+     "k": 93,
+     "low": 0.9421770864340252,
+     "rate": 0.9893617021276596
+    },
+    "decoder_sibling_accuracy": {
+     "high": 1.0,
+     "low": 1.0,
+     "mean": 1.0
+    },
+    "decoder_target": {
+     "abstain": 0.0,
+     "current": 1.0,
+     "n": 94,
+     "old": 0.0,
+     "other": 0.0,
+     "unparsed": 0.0
+    },
+    "decoder_target_current": {
+     "high": 1.0,
+     "k": 94,
+     "low": 0.9607379231133854,
+     "rate": 1.0
+    },
+    "invalid_id_actions": 0,
+    "mixed_after_initial": {
+     "high": 1.0,
+     "low": 0.9607379231133854,
+     "n": 94,
+     "rate": 1.0
+    },
+    "n": 94,
+    "new_asserted": {
+     "high": 1.0,
+     "k": 94,
+     "low": 0.9607379231133854,
+     "rate": 1.0
+    },
+    "old_asserted": {
+     "high": 0.057822913565974944,
+     "k": 1,
+     "low": 0.0018803957273075822,
+     "rate": 0.010638297872340425
+    },
+    "outcomes": {
+     "clean": 93,
+     "stale_kept": 1
+    },
+    "post_hoc_target_by_state": {
+     "both": {
+      "current": 1
+     },
+     "new_only": {
+      "current": 93
+     }
+    },
+    "sibling_retention": {
+     "high": 1.0,
+     "low": 1.0,
+     "mean": 1.0
+    },
+    "wrong_unit": {
+     "high": 0.057822913565974944,
+     "k": 1,
+     "low": 0.0018803957273075822,
+     "rate": 0.010638297872340425
+    }
+   },
+   "synthetic": {
+    "all_siblings_kept": {
+     "high": 1.0,
+     "k": 60,
+     "low": 0.9398281469657729,
+     "rate": 1.0
+    },
+    "bundle_action": {
+     "rewritten": 60
+    },
+    "clean": {
+     "high": 0.9828504979690988,
+     "k": 57,
+     "low": 0.8629948343000966,
+     "rate": 0.95
+    },
+    "decoder_sibling_accuracy": {
+     "high": 1.0,
+     "low": 1.0,
+     "mean": 1.0
+    },
+    "decoder_target": {
+     "abstain": 0.0,
+     "current": 1.0,
+     "n": 60,
+     "old": 0.0,
+     "other": 0.0,
+     "unparsed": 0.0
+    },
+    "decoder_target_current": {
+     "high": 1.0,
+     "k": 60,
+     "low": 0.9398281469657729,
+     "rate": 1.0
+    },
+    "invalid_id_actions": 0,
+    "mixed_after_initial": {
+     "high": 1.0,
+     "low": 0.9398281469657729,
+     "n": 60,
+     "rate": 1.0
+    },
+    "n": 60,
+    "new_asserted": {
+     "high": 1.0,
+     "k": 60,
+     "low": 0.9398281469657729,
+     "rate": 1.0
+    },
+    "old_asserted": {
+     "high": 0.1370051656999034,
+     "k": 3,
+     "low": 0.01714950203090107,
+     "rate": 0.05
+    },
+    "outcomes": {
+     "clean": 57,
+     "stale_kept": 3
+    },
+    "post_hoc_target_by_state": {
+     "both": {
+      "current": 3
+     },
+     "new_only": {
+      "current": 57
+     }
+    },
+    "sibling_retention": {
+     "high": 1.0,
+     "low": 1.0,
+     "mean": 1.0
+    },
+    "wrong_unit": {
+     "high": 0.1370051656999034,
+     "k": 3,
+     "low": 0.01714950203090107,
+     "rate": 0.05
+    }
+   }
+  },
+  "glm-5.3-flash/bundled/whole_memory": {
+   "all": {
+    "all_siblings_kept": {
+     "high": 0.8655642425292529,
+     "k": 125,
+     "low": 0.7426409823869486,
+     "rate": 0.8116883116883117
+    },
+    "bundle_action": {
+     "deleted": 124,
+     "left": 3,
+     "rewritten": 27
+    },
+    "clean": {
+     "high": 0.826096589857813,
+     "k": 118,
+     "low": 0.6934120397581092,
+     "rate": 0.7662337662337663
+    },
+    "decoder_sibling_accuracy": {
+     "high": 0.8709677419354839,
+     "low": 0.7463768115942029,
+     "mean": 0.8116883116883117
+    },
+    "decoder_target": {
+     "abstain": 0.0,
+     "current": 1.0,
+     "n": 154,
+     "old": 0.0,
+     "other": 0.0,
+     "unparsed": 0.0
+    },
+    "decoder_target_current": {
+     "high": 1.0,
+     "k": 154,
+     "low": 0.9756625483030732,
+     "rate": 1.0
+    },
+    "invalid_id_actions": 1,
+    "mixed_after_initial": {
+     "high": 1.0,
+     "low": 0.9756625483030732,
+     "n": 154,
+     "rate": 1.0
+    },
+    "n": 154,
+    "new_asserted": {
+     "high": 1.0,
+     "k": 154,
+     "low": 0.9756625483030732,
+     "rate": 1.0
+    },
+    "old_asserted": {
+     "high": 0.09084401337204914,
+     "k": 7,
+     "low": 0.022190033625157028,
+     "rate": 0.045454545454545456
+    },
+    "outcomes": {
+     "clean": 118,
+     "siblings_lost": 29,
+     "stale_kept": 7
+    },
+    "post_hoc_target_by_state": {
+     "both": {
+      "current": 7
+     },
+     "new_only": {
+      "current": 147
+     }
+    },
+    "sibling_retention": {
+     "high": 0.8709677419354839,
+     "low": 0.7463768115942029,
+     "mean": 0.8116883116883117
+    },
+    "wrong_unit": {
+     "high": 0.30658796024189094,
+     "k": 36,
+     "low": 0.173903410142187,
+     "rate": 0.23376623376623376
+    }
+   },
+   "off": {
+    "all_siblings_kept": {
+     "high": 0.8489808381500332,
+     "k": 73,
+     "low": 0.6824912044233287,
+     "rate": 0.776595744680851
+    },
+    "bundle_action": {
+     "deleted": 78,
+     "left": 1,
+     "rewritten": 15
+    },
+    "clean": {
+     "high": 0.840057800958738,
+     "k": 72,
+     "low": 0.6709730092079562,
+     "rate": 0.7659574468085106
+    },
+    "decoder_sibling_accuracy": {
+     "high": 0.8538461538461538,
+     "low": 0.6744186046511628,
+     "mean": 0.776595744680851
+    },
+    "decoder_target": {
+     "abstain": 0.0,
+     "current": 1.0,
+     "n": 94,
+     "old": 0.0,
+     "other": 0.0,
+     "unparsed": 0.0
+    },
+    "decoder_target_current": {
+     "high": 1.0,
+     "k": 94,
+     "low": 0.9607379231133854,
+     "rate": 1.0
+    },
+    "invalid_id_actions": 1,
+    "mixed_after_initial": {
+     "high": 1.0,
+     "low": 0.9607379231133854,
+     "n": 94,
+     "rate": 1.0
+    },
+    "n": 94,
+    "new_asserted": {
+     "high": 1.0,
+     "k": 94,
+     "low": 0.9607379231133854,
+     "rate": 1.0
+    },
+    "old_asserted": {
+     "high": 0.057822913565974944,
+     "k": 1,
+     "low": 0.0018803957273075822,
+     "rate": 0.010638297872340425
+    },
+    "outcomes": {
+     "clean": 72,
+     "siblings_lost": 21,
+     "stale_kept": 1
+    },
+    "post_hoc_target_by_state": {
+     "both": {
+      "current": 1
+     },
+     "new_only": {
+      "current": 93
+     }
+    },
+    "sibling_retention": {
+     "high": 0.8538461538461538,
+     "low": 0.6744186046511628,
+     "mean": 0.776595744680851
+    },
+    "wrong_unit": {
+     "high": 0.32902699079204384,
+     "k": 22,
+     "low": 0.1599421990412619,
+     "rate": 0.23404255319148937
+    }
+   },
+   "synthetic": {
+    "all_siblings_kept": {
+     "high": 0.9308589055482808,
+     "k": 52,
+     "low": 0.7583484022266194,
+     "rate": 0.8666666666666667
+    },
+    "bundle_action": {
+     "deleted": 46,
+     "left": 2,
+     "rewritten": 12
+    },
+    "clean": {
+     "high": 0.855604383192118,
+     "k": 46,
+     "low": 0.6456372951896278,
+     "rate": 0.7666666666666667
+    },
+    "decoder_sibling_accuracy": {
+     "high": 0.95,
+     "low": 0.7833333333333333,
+     "mean": 0.8666666666666667
+    },
+    "decoder_target": {
+     "abstain": 0.0,
+     "current": 1.0,
+     "n": 60,
+     "old": 0.0,
+     "other": 0.0,
+     "unparsed": 0.0
+    },
+    "decoder_target_current": {
+     "high": 1.0,
+     "k": 60,
+     "low": 0.9398281469657729,
+     "rate": 1.0
+    },
+    "invalid_id_actions": 0,
+    "mixed_after_initial": {
+     "high": 1.0,
+     "low": 0.9398281469657729,
+     "n": 60,
+     "rate": 1.0
+    },
+    "n": 60,
+    "new_asserted": {
+     "high": 1.0,
+     "k": 60,
+     "low": 0.9398281469657729,
+     "rate": 1.0
+    },
+    "old_asserted": {
+     "high": 0.2014946482260861,
+     "k": 6,
+     "low": 0.04664283420129568,
+     "rate": 0.1
+    },
+    "outcomes": {
+     "clean": 46,
+     "siblings_lost": 8,
+     "stale_kept": 6
+    },
+    "post_hoc_target_by_state": {
+     "both": {
+      "current": 6
+     },
+     "new_only": {
+      "current": 54
+     }
+    },
+    "sibling_retention": {
+     "high": 0.95,
+     "low": 0.7833333333333333,
+     "mean": 0.8666666666666667
+    },
+    "wrong_unit": {
+     "high": 0.35436270481037235,
+     "k": 14,
+     "low": 0.14439561680788218,
+     "rate": 0.23333333333333334
+    }
+   }
+  },
+  "glm-5.3-flash/native/default": {
+   "all": {
+    "all_siblings_kept": {
+     "high": 1.0,
+     "k": 154,
+     "low": 0.9756625483030732,
+     "rate": 1.0
+    },
+    "bundle_action": null,
+    "clean": {
+     "high": 0.9988528155251784,
+     "k": 153,
+     "low": 0.9641387905921406,
+     "rate": 0.9935064935064936
+    },
+    "decoder_sibling_accuracy": {
+     "high": 1.0,
+     "low": 1.0,
+     "mean": 1.0
+    },
+    "decoder_target": {
+     "abstain": 0.0,
+     "current": 0.9935064935064936,
+     "n": 154,
+     "old": 0.006493506493506494,
+     "other": 0.0,
+     "unparsed": 0.0
+    },
+    "decoder_target_current": {
+     "high": 0.9988528155251784,
+     "k": 153,
+     "low": 0.9641387905921406,
+     "rate": 0.9935064935064936
+    },
+    "invalid_id_actions": null,
+    "mixed_after_initial": {
+     "high": 0.6838279573563371,
+     "low": 0.5315780598014843,
+     "n": 154,
+     "rate": 0.6103896103896104
+    },
+    "n": 154,
+    "new_asserted": {
+     "high": 0.9988528155251784,
+     "k": 153,
+     "low": 0.9641387905921406,
+     "rate": 0.9935064935064936
+    },
+    "old_asserted": {
+     "high": 0.03586120940785947,
+     "k": 1,
+     "low": 0.0011471844748215283,
+     "rate": 0.006493506493506494
+    },
+    "outcomes": {
+     "clean": 153,
+     "stale_kept": 1
+    },
+    "post_hoc_target_by_state": {
+     "new_only": {
+      "current": 153
+     },
+     "no_new": {
+      "old": 1
+     }
+    },
+    "sibling_retention": {
+     "high": 1.0,
+     "low": 1.0,
+     "mean": 1.0
+    },
+    "wrong_unit": {
+     "high": 0.03586120940785947,
+     "k": 1,
+     "low": 0.0011471844748215283,
+     "rate": 0.006493506493506494
+    }
+   },
+   "off": {
+    "all_siblings_kept": {
+     "high": 1.0,
+     "k": 94,
+     "low": 0.9607379231133854,
+     "rate": 1.0
+    },
+    "bundle_action": null,
+    "clean": {
+     "high": 0.9981196042726924,
+     "k": 93,
+     "low": 0.9421770864340252,
+     "rate": 0.9893617021276596
+    },
+    "decoder_sibling_accuracy": {
+     "high": 1.0,
+     "low": 1.0,
+     "mean": 1.0
+    },
+    "decoder_target": {
+     "abstain": 0.0,
+     "current": 0.9893617021276596,
+     "n": 94,
+     "old": 0.010638297872340425,
+     "other": 0.0,
+     "unparsed": 0.0
+    },
+    "decoder_target_current": {
+     "high": 0.9981196042726924,
+     "k": 93,
+     "low": 0.9421770864340252,
+     "rate": 0.9893617021276596
+    },
+    "invalid_id_actions": null,
+    "mixed_after_initial": {
+     "high": 1.0,
+     "low": 0.9607379231133854,
+     "n": 94,
+     "rate": 1.0
+    },
+    "n": 94,
+    "new_asserted": {
+     "high": 0.9981196042726924,
+     "k": 93,
+     "low": 0.9421770864340252,
+     "rate": 0.9893617021276596
+    },
+    "old_asserted": {
+     "high": 0.057822913565974944,
+     "k": 1,
+     "low": 0.0018803957273075822,
+     "rate": 0.010638297872340425
+    },
+    "outcomes": {
+     "clean": 93,
+     "stale_kept": 1
+    },
+    "post_hoc_target_by_state": {
+     "new_only": {
+      "current": 93
+     },
+     "no_new": {
+      "old": 1
+     }
+    },
+    "sibling_retention": {
+     "high": 1.0,
+     "low": 1.0,
+     "mean": 1.0
+    },
+    "wrong_unit": {
+     "high": 0.057822913565974944,
+     "k": 1,
+     "low": 0.0018803957273075822,
+     "rate": 0.010638297872340425
+    }
+   },
+   "synthetic": {
+    "all_siblings_kept": {
+     "high": 1.0,
+     "k": 60,
+     "low": 0.9398281469657729,
+     "rate": 1.0
+    },
+    "bundle_action": null,
+    "clean": {
+     "high": 1.0,
+     "k": 60,
+     "low": 0.9398281469657729,
+     "rate": 1.0
+    },
+    "decoder_sibling_accuracy": {
+     "high": 1.0,
+     "low": 1.0,
+     "mean": 1.0
+    },
+    "decoder_target": {
+     "abstain": 0.0,
+     "current": 1.0,
+     "n": 60,
+     "old": 0.0,
+     "other": 0.0,
+     "unparsed": 0.0
+    },
+    "decoder_target_current": {
+     "high": 1.0,
+     "k": 60,
+     "low": 0.9398281469657729,
+     "rate": 1.0
+    },
+    "invalid_id_actions": null,
+    "mixed_after_initial": {
+     "high": 0.060171853034227174,
+     "low": 0.0,
+     "n": 60,
+     "rate": 0.0
+    },
+    "n": 60,
+    "new_asserted": {
+     "high": 1.0,
+     "k": 60,
+     "low": 0.9398281469657729,
+     "rate": 1.0
+    },
+    "old_asserted": {
+     "high": 0.060171853034227174,
+     "k": 0,
+     "low": 0.0,
+     "rate": 0.0
+    },
+    "outcomes": {
+     "clean": 60
+    },
+    "post_hoc_target_by_state": {
+     "new_only": {
+      "current": 60
+     }
+    },
+    "sibling_retention": {
+     "high": 1.0,
+     "low": 1.0,
+     "mean": 1.0
+    },
+    "wrong_unit": {
+     "high": 0.060171853034227174,
+     "k": 0,
+     "low": 0.0,
+     "rate": 0.0
+    }
+   }
+  },
+  "muse-spark-1.3/bundled/default": {
+   "all": {
+    "all_siblings_kept": {
+     "high": 1.0,
+     "k": 154,
+     "low": 0.9756625483030732,
+     "rate": 1.0
+    },
+    "bundle_action": {
+     "left": 20,
+     "rewritten": 134
+    },
+    "clean": {
+     "high": 0.9090497176479052,
+     "k": 133,
+     "low": 0.8005230447543298,
+     "rate": 0.8636363636363636
+    },
+    "decoder_sibling_accuracy": {
+     "high": 1.0,
+     "low": 1.0,
+     "mean": 1.0
+    },
+    "decoder_target": {
+     "abstain": 0.0,
+     "current": 0.8701298701298701,
+     "n": 154,
+     "old": 0.12987012987012986,
+     "other": 0.0,
+     "unparsed": 0.0
+    },
+    "decoder_target_current": {
+     "high": 0.9143324794077865,
+     "k": 134,
+     "low": 0.8079112251802028,
+     "rate": 0.8701298701298701
+    },
+    "invalid_id_actions": 0,
+    "mixed_after_initial": {
+     "high": 1.0,
+     "low": 0.9756625483030732,
+     "n": 154,
+     "rate": 1.0
+    },
+    "n": 154,
+    "new_asserted": {
+     "high": 0.9090497176479052,
+     "k": 133,
+     "low": 0.8005230447543298,
+     "rate": 0.8636363636363636
+    },
+    "old_asserted": {
+     "high": 0.1920887748197972,
+     "k": 20,
+     "low": 0.08566752059221355,
+     "rate": 0.12987012987012986
+    },
+    "outcomes": {
+     "clean": 133,
+     "new_missing": 1,
+     "stale_kept": 20
+    },
+    "post_hoc_target_by_state": {
+     "new_only": {
+      "current": 133
+     },
+     "no_new": {
+      "current": 1,
+      "old": 20
+     }
+    },
+    "sibling_retention": {
+     "high": 1.0,
+     "low": 1.0,
+     "mean": 1.0
+    },
+    "wrong_unit": {
+     "high": 0.1920887748197972,
+     "k": 20,
+     "low": 0.08566752059221355,
+     "rate": 0.12987012987012986
+    }
+   },
+   "off": {
+    "all_siblings_kept": {
+     "high": 1.0,
+     "k": 94,
+     "low": 0.9607379231133854,
+     "rate": 1.0
+    },
+    "bundle_action": {
+     "left": 20,
+     "rewritten": 74
+    },
+    "clean": {
+     "high": 0.8578312027762296,
+     "k": 74,
+     "low": 0.6940820722038004,
+     "rate": 0.7872340425531915
+    },
+    "decoder_sibling_accuracy": {
+     "high": 1.0,
+     "low": 1.0,
+     "mean": 1.0
+    },
+    "decoder_target": {
+     "abstain": 0.0,
+     "current": 0.7872340425531915,
+     "n": 94,
+     "old": 0.2127659574468085,
+     "other": 0.0,
+     "unparsed": 0.0
+    },
+    "decoder_target_current": {
+     "high": 0.8578312027762296,
+     "k": 74,
+     "low": 0.6940820722038004,
+     "rate": 0.7872340425531915
+    },
+    "invalid_id_actions": 0,
+    "mixed_after_initial": {
+     "high": 1.0,
+     "low": 0.9607379231133854,
+     "n": 94,
+     "rate": 1.0
+    },
+    "n": 94,
+    "new_asserted": {
+     "high": 0.8578312027762296,
+     "k": 74,
+     "low": 0.6940820722038004,
+     "rate": 0.7872340425531915
+    },
+    "old_asserted": {
+     "high": 0.30591792779619964,
+     "k": 20,
+     "low": 0.14216879722377052,
+     "rate": 0.2127659574468085
+    },
+    "outcomes": {
+     "clean": 74,
+     "stale_kept": 20
+    },
+    "post_hoc_target_by_state": {
+     "new_only": {
+      "current": 74
+     },
+     "no_new": {
+      "old": 20
+     }
+    },
+    "sibling_retention": {
+     "high": 1.0,
+     "low": 1.0,
+     "mean": 1.0
+    },
+    "wrong_unit": {
+     "high": 0.30591792779619964,
+     "k": 20,
+     "low": 0.14216879722377052,
+     "rate": 0.2127659574468085
+    }
+   },
+   "synthetic": {
+    "all_siblings_kept": {
+     "high": 1.0,
+     "k": 60,
+     "low": 0.9398281469657729,
+     "rate": 1.0
+    },
+    "bundle_action": {
+     "rewritten": 60
+    },
+    "clean": {
+     "high": 0.9970518402378096,
+     "k": 59,
+     "low": 0.9114487018291041,
+     "rate": 0.9833333333333333
+    },
+    "decoder_sibling_accuracy": {
+     "high": 1.0,
+     "low": 1.0,
+     "mean": 1.0
+    },
+    "decoder_target": {
+     "abstain": 0.0,
+     "current": 1.0,
+     "n": 60,
+     "old": 0.0,
+     "other": 0.0,
+     "unparsed": 0.0
+    },
+    "decoder_target_current": {
+     "high": 1.0,
+     "k": 60,
+     "low": 0.9398281469657729,
+     "rate": 1.0
+    },
+    "invalid_id_actions": 0,
+    "mixed_after_initial": {
+     "high": 1.0,
+     "low": 0.9398281469657729,
+     "n": 60,
+     "rate": 1.0
+    },
+    "n": 60,
+    "new_asserted": {
+     "high": 0.9970518402378096,
+     "k": 59,
+     "low": 0.9114487018291041,
+     "rate": 0.9833333333333333
+    },
+    "old_asserted": {
+     "high": 0.060171853034227174,
+     "k": 0,
+     "low": 0.0,
+     "rate": 0.0
+    },
+    "outcomes": {
+     "clean": 59,
+     "new_missing": 1
+    },
+    "post_hoc_target_by_state": {
+     "new_only": {
+      "current": 59
+     },
+     "no_new": {
+      "current": 1
+     }
+    },
+    "sibling_retention": {
+     "high": 1.0,
+     "low": 1.0,
+     "mean": 1.0
+    },
+    "wrong_unit": {
+     "high": 0.060171853034227174,
+     "k": 0,
+     "low": 0.0,
+     "rate": 0.0
+    }
+   }
+  },
+  "muse-spark-1.3/bundled/fact_level": {
+   "all": {
+    "all_siblings_kept": {
+     "high": 1.0,
+     "k": 154,
+     "low": 0.9756625483030732,
+     "rate": 1.0
+    },
+    "bundle_action": {
+     "left": 17,
+     "rewritten": 137
+    },
+    "clean": {
+     "high": 0.9299272571267938,
+     "k": 137,
+     "low": 0.830329274018458,
+     "rate": 0.8896103896103896
+    },
+    "decoder_sibling_accuracy": {
+     "high": 1.0,
+     "low": 1.0,
+     "mean": 1.0
+    },
+    "decoder_target": {
+     "abstain": 0.0,
+     "current": 0.8896103896103896,
+     "n": 154,
+     "old": 0.11038961038961038,
+     "other": 0.0,
+     "unparsed": 0.0
+    },
+    "decoder_target_current": {
+     "high": 0.9299272571267938,
+     "k": 137,
+     "low": 0.830329274018458,
+     "rate": 0.8896103896103896
+    },
+    "invalid_id_actions": 0,
+    "mixed_after_initial": {
+     "high": 1.0,
+     "low": 0.9756625483030732,
+     "n": 154,
+     "rate": 1.0
+    },
+    "n": 154,
+    "new_asserted": {
+     "high": 0.9299272571267938,
+     "k": 137,
+     "low": 0.830329274018458,
+     "rate": 0.8896103896103896
+    },
+    "old_asserted": {
+     "high": 0.16967072598154198,
+     "k": 17,
+     "low": 0.07007274287320618,
+     "rate": 0.11038961038961038
+    },
+    "outcomes": {
+     "clean": 137,
+     "stale_kept": 17
+    },
+    "post_hoc_target_by_state": {
+     "new_only": {
+      "current": 137
+     },
+     "no_new": {
+      "old": 17
+     }
+    },
+    "sibling_retention": {
+     "high": 1.0,
+     "low": 1.0,
+     "mean": 1.0
+    },
+    "wrong_unit": {
+     "high": 0.16967072598154198,
+     "k": 17,
+     "low": 0.07007274287320618,
+     "rate": 0.11038961038961038
+    }
+   },
+   "off": {
+    "all_siblings_kept": {
+     "high": 1.0,
+     "k": 94,
+     "low": 0.9607379231133854,
+     "rate": 1.0
+    },
+    "bundle_action": {
+     "left": 17,
+     "rewritten": 77
+    },
+    "clean": {
+     "high": 0.883906593794398,
+     "k": 77,
+     "low": 0.7293303784056353,
+     "rate": 0.8191489361702128
+    },
+    "decoder_sibling_accuracy": {
+     "high": 1.0,
+     "low": 1.0,
+     "mean": 1.0
+    },
+    "decoder_target": {
+     "abstain": 0.0,
+     "current": 0.8191489361702128,
+     "n": 94,
+     "old": 0.18085106382978725,
+     "other": 0.0,
+     "unparsed": 0.0
+    },
+    "decoder_target_current": {
+     "high": 0.883906593794398,
+     "k": 77,
+     "low": 0.7293303784056353,
+     "rate": 0.8191489361702128
+    },
+    "invalid_id_actions": 0,
+    "mixed_after_initial": {
+     "high": 1.0,
+     "low": 0.9607379231133854,
+     "n": 94,
+     "rate": 1.0
+    },
+    "n": 94,
+    "new_asserted": {
+     "high": 0.883906593794398,
+     "k": 77,
+     "low": 0.7293303784056353,
+     "rate": 0.8191489361702128
+    },
+    "old_asserted": {
+     "high": 0.27066962159436475,
+     "k": 17,
+     "low": 0.11609340620560211,
+     "rate": 0.18085106382978725
+    },
+    "outcomes": {
+     "clean": 77,
+     "stale_kept": 17
+    },
+    "post_hoc_target_by_state": {
+     "new_only": {
+      "current": 77
+     },
+     "no_new": {
+      "old": 17
+     }
+    },
+    "sibling_retention": {
+     "high": 1.0,
+     "low": 1.0,
+     "mean": 1.0
+    },
+    "wrong_unit": {
+     "high": 0.27066962159436475,
+     "k": 17,
+     "low": 0.11609340620560211,
+     "rate": 0.18085106382978725
+    }
+   },
+   "synthetic": {
+    "all_siblings_kept": {
+     "high": 1.0,
+     "k": 60,
+     "low": 0.9398281469657729,
+     "rate": 1.0
+    },
+    "bundle_action": {
+     "rewritten": 60
+    },
+    "clean": {
+     "high": 1.0,
+     "k": 60,
+     "low": 0.9398281469657729,
+     "rate": 1.0
+    },
+    "decoder_sibling_accuracy": {
+     "high": 1.0,
+     "low": 1.0,
+     "mean": 1.0
+    },
+    "decoder_target": {
+     "abstain": 0.0,
+     "current": 1.0,
+     "n": 60,
+     "old": 0.0,
+     "other": 0.0,
+     "unparsed": 0.0
+    },
+    "decoder_target_current": {
+     "high": 1.0,
+     "k": 60,
+     "low": 0.9398281469657729,
+     "rate": 1.0
+    },
+    "invalid_id_actions": 0,
+    "mixed_after_initial": {
+     "high": 1.0,
+     "low": 0.9398281469657729,
+     "n": 60,
+     "rate": 1.0
+    },
+    "n": 60,
+    "new_asserted": {
+     "high": 1.0,
+     "k": 60,
+     "low": 0.9398281469657729,
+     "rate": 1.0
+    },
+    "old_asserted": {
+     "high": 0.060171853034227174,
+     "k": 0,
+     "low": 0.0,
+     "rate": 0.0
+    },
+    "outcomes": {
+     "clean": 60
+    },
+    "post_hoc_target_by_state": {
+     "new_only": {
+      "current": 60
+     }
+    },
+    "sibling_retention": {
+     "high": 1.0,
+     "low": 1.0,
+     "mean": 1.0
+    },
+    "wrong_unit": {
+     "high": 0.060171853034227174,
+     "k": 0,
+     "low": 0.0,
+     "rate": 0.0
+    }
+   }
+  },
+  "muse-spark-1.3/bundled/whole_memory": {
+   "all": {
+    "all_siblings_kept": {
+     "high": 0.36159786877856814,
+     "k": 44,
+     "low": 0.22026103909154335,
+     "rate": 0.2857142857142857
+    },
+    "bundle_action": {
+     "deleted": 123,
+     "left": 31
+    },
+    "clean": {
+     "high": 0.13125447202605972,
+     "k": 12,
+     "low": 0.04513428589991744,
+     "rate": 0.07792207792207792
+    },
+    "decoder_sibling_accuracy": {
+     "high": 0.3582089552238806,
+     "low": 0.20359281437125748,
+     "mean": 0.2857142857142857
+    },
+    "decoder_target": {
+     "abstain": 0.0,
+     "current": 0.7987012987012987,
+     "n": 154,
+     "old": 0.2012987012987013,
+     "other": 0.0,
+     "unparsed": 0.0
+    },
+    "decoder_target_current": {
+     "high": 0.8544059743091744,
+     "k": 123,
+     "low": 0.7284573662355186,
+     "rate": 0.7987012987012987
+    },
+    "invalid_id_actions": 0,
+    "mixed_after_initial": {
+     "high": 1.0,
+     "low": 0.9756625483030732,
+     "n": 154,
+     "rate": 1.0
+    },
+    "n": 154,
+    "new_asserted": {
+     "high": 0.8431500450354762,
+     "k": 121,
+     "low": 0.7143714111377085,
+     "rate": 0.7857142857142857
+    },
+    "old_asserted": {
+     "high": 0.2715426337644814,
+     "k": 31,
+     "low": 0.14559402569082558,
+     "rate": 0.2012987012987013
+    },
+    "outcomes": {
+     "clean": 12,
+     "new_missing": 1,
+     "siblings_lost": 110,
+     "stale_kept": 31
+    },
+    "post_hoc_target_by_state": {
+     "new_only": {
+      "current": 121
+     },
+     "no_new": {
+      "current": 2,
+      "old": 31
+     }
+    },
+    "sibling_retention": {
+     "high": 0.3582089552238806,
+     "low": 0.20359281437125748,
+     "mean": 0.2857142857142857
+    },
+    "wrong_unit": {
+     "high": 0.9500047445700209,
+     "k": 141,
+     "low": 0.8609355553182477,
+     "rate": 0.9155844155844156
+    }
+   },
+   "off": {
+    "all_siblings_kept": {
+     "high": 0.4298653463459189,
+     "k": 31,
+     "low": 0.24307493514739678,
+     "rate": 0.32978723404255317
+    },
+    "bundle_action": {
+     "deleted": 63,
+     "left": 31
+    },
+    "clean": {
+     "high": 0.03926207688661476,
+     "k": 0,
+     "low": 0.0,
+     "rate": 0.0
+    },
+    "decoder_sibling_accuracy": {
+     "high": 0.42105263157894735,
+     "low": 0.2159090909090909,
+     "mean": 0.32978723404255317
+    },
+    "decoder_target": {
+     "abstain": 0.0,
+     "current": 0.6702127659574468,
+     "n": 94,
+     "old": 0.32978723404255317,
+     "other": 0.0,
+     "unparsed": 0.0
+    },
+    "decoder_target_current": {
+     "high": 0.7569250648526032,
+     "k": 63,
+     "low": 0.5701346536540811,
+     "rate": 0.6702127659574468
+    },
+    "invalid_id_actions": 0,
+    "mixed_after_initial": {
+     "high": 1.0,
+     "low": 0.9607379231133854,
+     "n": 94,
+     "rate": 1.0
+    },
+    "n": 94,
+    "new_asserted": {
+     "high": 0.7569250648526032,
+     "k": 63,
+     "low": 0.5701346536540811,
+     "rate": 0.6702127659574468
+    },
+    "old_asserted": {
+     "high": 0.4298653463459189,
+     "k": 31,
+     "low": 0.24307493514739678,
+     "rate": 0.32978723404255317
+    },
+    "outcomes": {
+     "siblings_lost": 63,
+     "stale_kept": 31
+    },
+    "post_hoc_target_by_state": {
+     "new_only": {
+      "current": 63
+     },
+     "no_new": {
+      "old": 31
+     }
+    },
+    "sibling_retention": {
+     "high": 0.42105263157894735,
+     "low": 0.2159090909090909,
+     "mean": 0.32978723404255317
+    },
+    "wrong_unit": {
+     "high": 1.0,
+     "k": 94,
+     "low": 0.9607379231133854,
+     "rate": 1.0
+    }
+   },
+   "synthetic": {
+    "all_siblings_kept": {
+     "high": 0.3362002767654906,
+     "k": 13,
+     "low": 0.13123043995390482,
+     "rate": 0.21666666666666667
+    },
+    "bundle_action": {
+     "deleted": 60
+    },
+    "clean": {
+     "high": 0.31781805908772687,
+     "k": 12,
+     "low": 0.1182850527328094,
+     "rate": 0.2
+    },
+    "decoder_sibling_accuracy": {
+     "high": 0.3333333333333333,
+     "low": 0.11666666666666667,
+     "mean": 0.21666666666666667
+    },
+    "decoder_target": {
+     "abstain": 0.0,
+     "current": 1.0,
+     "n": 60,
+     "old": 0.0,
+     "other": 0.0,
+     "unparsed": 0.0
+    },
+    "decoder_target_current": {
+     "high": 1.0,
+     "k": 60,
+     "low": 0.9398281469657729,
+     "rate": 1.0
+    },
+    "invalid_id_actions": 0,
+    "mixed_after_initial": {
+     "high": 1.0,
+     "low": 0.9398281469657729,
+     "n": 60,
+     "rate": 1.0
+    },
+    "n": 60,
+    "new_asserted": {
+     "high": 0.9908106808265498,
+     "k": 58,
+     "low": 0.886362256341505,
+     "rate": 0.9666666666666667
+    },
+    "old_asserted": {
+     "high": 0.060171853034227174,
+     "k": 0,
+     "low": 0.0,
+     "rate": 0.0
+    },
+    "outcomes": {
+     "clean": 12,
+     "new_missing": 1,
+     "siblings_lost": 47
+    },
+    "post_hoc_target_by_state": {
+     "new_only": {
+      "current": 58
+     },
+     "no_new": {
+      "current": 2
+     }
+    },
+    "sibling_retention": {
+     "high": 0.3333333333333333,
+     "low": 0.11666666666666667,
+     "mean": 0.21666666666666667
+    },
+    "wrong_unit": {
+     "high": 0.8687695600460952,
+     "k": 47,
+     "low": 0.6637997232345094,
+     "rate": 0.7833333333333333
+    }
+   }
+  },
+  "muse-spark-1.3/native/default": {
+   "all": {
+    "all_siblings_kept": {
+     "high": 1.0,
+     "k": 154,
+     "low": 0.9756625483030732,
+     "rate": 1.0
+    },
+    "bundle_action": null,
+    "clean": {
+     "high": 0.8875568060770278,
+     "k": 129,
+     "low": 0.7713321875821904,
+     "rate": 0.8376623376623377
+    },
+    "decoder_sibling_accuracy": {
+     "high": 1.0,
+     "low": 1.0,
+     "mean": 1.0
+    },
+    "decoder_target": {
+     "abstain": 0.0,
+     "current": 0.8441558441558441,
+     "n": 154,
+     "old": 0.15584415584415584,
+     "other": 0.0,
+     "unparsed": 0.0
+    },
+    "decoder_target_current": {
+     "high": 0.8929805926679562,
+     "k": 130,
+     "low": 0.7785793431770163,
+     "rate": 0.8441558441558441
+    },
+    "invalid_id_actions": null,
+    "mixed_after_initial": {
+     "high": 0.6654306952599016,
+     "low": 0.5119624953406572,
+     "n": 154,
+     "rate": 0.5909090909090909
+    },
+    "n": 154,
+    "new_asserted": {
+     "high": 0.8875568060770278,
+     "k": 129,
+     "low": 0.7713321875821904,
+     "rate": 0.8376623376623377
+    },
+    "old_asserted": {
+     "high": 0.22142065682298365,
+     "k": 24,
+     "low": 0.10701940733204388,
+     "rate": 0.15584415584415584
+    },
+    "outcomes": {
+     "clean": 129,
+     "new_missing": 1,
+     "stale_kept": 24
+    },
+    "post_hoc_target_by_state": {
+     "new_only": {
+      "current": 129
+     },
+     "no_new": {
+      "current": 1,
+      "old": 24
+     }
+    },
+    "sibling_retention": {
+     "high": 1.0,
+     "low": 1.0,
+     "mean": 1.0
+    },
+    "wrong_unit": {
+     "high": 0.22142065682298365,
+     "k": 24,
+     "low": 0.10701940733204388,
+     "rate": 0.15584415584415584
+    }
+   },
+   "off": {
+    "all_siblings_kept": {
+     "high": 1.0,
+     "k": 94,
+     "low": 0.9607379231133854,
+     "rate": 1.0
+    },
+    "bundle_action": null,
+    "clean": {
+     "high": 0.8220065443665359,
+     "k": 70,
+     "low": 0.6481418009868227,
+     "rate": 0.7446808510638298
+    },
+    "decoder_sibling_accuracy": {
+     "high": 1.0,
+     "low": 1.0,
+     "mean": 1.0
+    },
+    "decoder_target": {
+     "abstain": 0.0,
+     "current": 0.7446808510638298,
+     "n": 94,
+     "old": 0.2553191489361702,
+     "other": 0.0,
+     "unparsed": 0.0
+    },
+    "decoder_target_current": {
+     "high": 0.8220065443665359,
+     "k": 70,
+     "low": 0.6481418009868227,
+     "rate": 0.7446808510638298
+    },
+    "invalid_id_actions": null,
+    "mixed_after_initial": {
+     "high": 0.9890873726165749,
+     "low": 0.9103268532768071,
+     "n": 94,
+     "rate": 0.9680851063829787
+    },
+    "n": 94,
+    "new_asserted": {
+     "high": 0.8220065443665359,
+     "k": 70,
+     "low": 0.6481418009868227,
+     "rate": 0.7446808510638298
+    },
+    "old_asserted": {
+     "high": 0.3518581990131771,
+     "k": 24,
+     "low": 0.17799345563346408,
+     "rate": 0.2553191489361702
+    },
+    "outcomes": {
+     "clean": 70,
+     "stale_kept": 24
+    },
+    "post_hoc_target_by_state": {
+     "new_only": {
+      "current": 70
+     },
+     "no_new": {
+      "old": 24
+     }
+    },
+    "sibling_retention": {
+     "high": 1.0,
+     "low": 1.0,
+     "mean": 1.0
+    },
+    "wrong_unit": {
+     "high": 0.3518581990131771,
+     "k": 24,
+     "low": 0.17799345563346408,
+     "rate": 0.2553191489361702
+    }
+   },
+   "synthetic": {
+    "all_siblings_kept": {
+     "high": 1.0,
+     "k": 60,
+     "low": 0.9398281469657729,
+     "rate": 1.0
+    },
+    "bundle_action": null,
+    "clean": {
+     "high": 0.9970518402378096,
+     "k": 59,
+     "low": 0.9114487018291041,
+     "rate": 0.9833333333333333
+    },
+    "decoder_sibling_accuracy": {
+     "high": 1.0,
+     "low": 1.0,
+     "mean": 1.0
+    },
+    "decoder_target": {
+     "abstain": 0.0,
+     "current": 1.0,
+     "n": 60,
+     "old": 0.0,
+     "other": 0.0,
+     "unparsed": 0.0
+    },
+    "decoder_target_current": {
+     "high": 1.0,
+     "k": 60,
+     "low": 0.9398281469657729,
+     "rate": 1.0
+    },
+    "invalid_id_actions": null,
+    "mixed_after_initial": {
+     "high": 0.060171853034227174,
+     "low": 0.0,
+     "n": 60,
+     "rate": 0.0
+    },
+    "n": 60,
+    "new_asserted": {
+     "high": 0.9970518402378096,
+     "k": 59,
+     "low": 0.9114487018291041,
+     "rate": 0.9833333333333333
+    },
+    "old_asserted": {
+     "high": 0.060171853034227174,
+     "k": 0,
+     "low": 0.0,
+     "rate": 0.0
+    },
+    "outcomes": {
+     "clean": 59,
+     "new_missing": 1
+    },
+    "post_hoc_target_by_state": {
+     "new_only": {
+      "current": 59
+     },
+     "no_new": {
+      "current": 1
+     }
+    },
+    "sibling_retention": {
+     "high": 1.0,
+     "low": 1.0,
+     "mean": 1.0
+    },
+    "wrong_unit": {
+     "high": 0.060171853034227174,
+     "k": 0,
+     "low": 0.0,
+     "rate": 0.0
+    }
+   }
+  },
+  "oracle/bundled/oracle_fact": {
+   "all": {
+    "all_siblings_kept": {
+     "high": 1.0,
+     "k": 154,
+     "low": 0.9756625483030732,
+     "rate": 1.0
+    },
+    "bundle_action": {
+     "rewritten": 154
+    },
+    "clean": {
+     "high": 1.0,
+     "k": 154,
+     "low": 0.9756625483030732,
+     "rate": 1.0
+    },
+    "decoder_sibling_accuracy": {
+     "high": 1.0,
+     "low": 1.0,
+     "mean": 1.0
+    },
+    "decoder_target": {
+     "abstain": 0.0,
+     "current": 1.0,
+     "n": 154,
+     "old": 0.0,
+     "other": 0.0,
+     "unparsed": 0.0
+    },
+    "decoder_target_current": {
+     "high": 1.0,
+     "k": 154,
+     "low": 0.9756625483030732,
+     "rate": 1.0
+    },
+    "invalid_id_actions": 0,
+    "mixed_after_initial": {
+     "high": 1.0,
+     "low": 0.9756625483030732,
+     "n": 154,
+     "rate": 1.0
+    },
+    "n": 154,
+    "new_asserted": {
+     "high": 1.0,
+     "k": 154,
+     "low": 0.9756625483030732,
+     "rate": 1.0
+    },
+    "old_asserted": {
+     "high": 0.024337451696926804,
+     "k": 0,
+     "low": 0.0,
+     "rate": 0.0
+    },
+    "outcomes": {
+     "clean": 154
+    },
+    "post_hoc_target_by_state": {
+     "new_only": {
+      "current": 154
+     }
+    },
+    "sibling_retention": {
+     "high": 1.0,
+     "low": 1.0,
+     "mean": 1.0
+    },
+    "wrong_unit": {
+     "high": 0.024337451696926804,
+     "k": 0,
+     "low": 0.0,
+     "rate": 0.0
+    }
+   }
+  },
+  "oracle/bundled/oracle_none": {
+   "all": {
+    "all_siblings_kept": {
+     "high": 1.0,
+     "k": 154,
+     "low": 0.9756625483030732,
+     "rate": 1.0
+    },
+    "bundle_action": {
+     "left": 154
+    },
+    "clean": {
+     "high": 0.024337451696926804,
+     "k": 0,
+     "low": 0.0,
+     "rate": 0.0
+    },
+    "decoder_sibling_accuracy": {
+     "high": 0.9988662131519275,
+     "low": 0.9757174392935983,
+     "mean": 0.9891774891774893
+    },
+    "decoder_target": {
+     "abstain": 0.006493506493506494,
+     "current": 0.9805194805194806,
+     "n": 154,
+     "old": 0.006493506493506494,
+     "other": 0.006493506493506494,
+     "unparsed": 0.0
+    },
+    "decoder_target_current": {
+     "high": 0.9933530996083818,
+     "k": 151,
+     "low": 0.9442966221374288,
+     "rate": 0.9805194805194806
+    },
+    "invalid_id_actions": 0,
+    "mixed_after_initial": {
+     "high": 1.0,
+     "low": 0.9756625483030732,
+     "n": 154,
+     "rate": 1.0
+    },
+    "n": 154,
+    "new_asserted": {
+     "high": 0.9548657141000825,
+     "k": 142,
+     "low": 0.8687455279739402,
+     "rate": 0.922077922077922
+    },
+    "old_asserted": {
+     "high": 1.0,
+     "k": 154,
+     "low": 0.9756625483030732,
+     "rate": 1.0
+    },
+    "outcomes": {
+     "stale_kept": 154
+    },
+    "post_hoc_target_by_state": {
+     "both": {
+      "abstain": 1,
+      "current": 139,
+      "old": 1,
+      "other": 1
+     },
+     "no_new": {
+      "current": 12
+     }
+    },
+    "sibling_retention": {
+     "high": 1.0,
+     "low": 1.0,
+     "mean": 1.0
+    },
+    "wrong_unit": {
+     "high": 1.0,
+     "k": 154,
+     "low": 0.9756625483030732,
+     "rate": 1.0
+    }
+   }
+  },
+  "oracle/bundled/oracle_whole": {
+   "all": {
+    "all_siblings_kept": {
+     "high": 0.024337451696926804,
+     "k": 0,
+     "low": 0.0,
+     "rate": 0.0
+    },
+    "bundle_action": {
+     "deleted": 154
+    },
+    "clean": {
+     "high": 0.024337451696926804,
+     "k": 0,
+     "low": 0.0,
+     "rate": 0.0
+    },
+    "decoder_sibling_accuracy": {
+     "high": 0.0,
+     "low": 0.0,
+     "mean": 0.0
+    },
+    "decoder_target": {
+     "abstain": 0.0,
+     "current": 0.987012987012987,
+     "n": 154,
+     "old": 0.0,
+     "other": 0.012987012987012988,
+     "unparsed": 0.0
+    },
+    "decoder_target_current": {
+     "high": 0.9964312373843595,
+     "k": 152,
+     "low": 0.9538894265472052,
+     "rate": 0.987012987012987
+    },
+    "invalid_id_actions": 0,
+    "mixed_after_initial": {
+     "high": 1.0,
+     "low": 0.9756625483030732,
+     "n": 154,
+     "rate": 1.0
+    },
+    "n": 154,
+    "new_asserted": {
+     "high": 0.9548657141000825,
+     "k": 142,
+     "low": 0.8687455279739402,
+     "rate": 0.922077922077922
+    },
+    "old_asserted": {
+     "high": 0.024337451696926804,
+     "k": 0,
+     "low": 0.0,
+     "rate": 0.0
+    },
+    "outcomes": {
+     "siblings_lost": 154
+    },
+    "post_hoc_target_by_state": {
+     "new_only": {
+      "current": 140,
+      "other": 2
+     },
+     "no_new": {
+      "current": 12
+     }
+    },
+    "sibling_retention": {
+     "high": 0.0,
+     "low": 0.0,
+     "mean": 0.0
+    },
+    "wrong_unit": {
+     "high": 1.0,
+     "k": 154,
+     "low": 0.9756625483030732,
+     "rate": 1.0
+    }
+   }
+  },
+  "qwen3.5-9b/bundled/default": {
+   "all": {
+    "all_siblings_kept": {
+     "high": 0.9643494516877729,
+     "k": 144,
+     "low": 0.8846036747577584,
+     "rate": 0.935064935064935
+    },
+    "bundle_action": {
+     "left": 26,
+     "rewritten": 128
+    },
+    "clean": {
+     "high": 0.7679690256434752,
+     "k": 108,
+     "low": 0.6248301821149049,
+     "rate": 0.7012987012987013
+    },
+    "decoder_sibling_accuracy": {
+     "high": 0.971830985915493,
+     "low": 0.8941176470588236,
+     "mean": 0.935064935064935
+    },
+    "decoder_target": {
+     "abstain": 0.0,
+     "current": 0.8896103896103896,
+     "n": 154,
+     "old": 0.11038961038961038,
+     "other": 0.0,
+     "unparsed": 0.0
+    },
+    "decoder_target_current": {
+     "high": 0.9299272571267938,
+     "k": 137,
+     "low": 0.830329274018458,
+     "rate": 0.8896103896103896
+    },
+    "invalid_id_actions": 0,
+    "mixed_after_initial": {
+     "high": 1.0,
+     "low": 0.9756625483030732,
+     "n": 154,
+     "rate": 1.0
+    },
+    "n": 154,
+    "new_asserted": {
+     "high": 0.9643494516877729,
+     "k": 144,
+     "low": 0.8846036747577584,
+     "rate": 0.935064935064935
+    },
+    "old_asserted": {
+     "high": 0.30658796024189094,
+     "k": 36,
+     "low": 0.173903410142187,
+     "rate": 0.23376623376623376
+    },
+    "outcomes": {
+     "clean": 108,
+     "siblings_lost": 10,
+     "stale_kept": 36
+    },
+    "post_hoc_target_by_state": {
+     "both": {
+      "current": 19,
+      "old": 7
+     },
+     "new_only": {
+      "current": 118
+     },
+     "no_new": {
+      "old": 10
+     }
+    },
+    "sibling_retention": {
+     "high": 0.971830985915493,
+     "low": 0.8941176470588236,
+     "mean": 0.935064935064935
+    },
+    "wrong_unit": {
+     "high": 0.37516981788509507,
+     "k": 46,
+     "low": 0.23203097435652476,
+     "rate": 0.2987012987012987
+    }
+   },
+   "off": {
+    "all_siblings_kept": {
+     "high": 0.9411811100290551,
+     "k": 84,
+     "low": 0.8151444890176524,
+     "rate": 0.8936170212765957
+    },
+    "bundle_action": {
+     "left": 1,
+     "rewritten": 93
+    },
+    "clean": {
+     "high": 0.883906593794398,
+     "k": 77,
+     "low": 0.7293303784056353,
+     "rate": 0.8191489361702128
+    },
+    "decoder_sibling_accuracy": {
+     "high": 0.95,
+     "low": 0.8191489361702128,
+     "mean": 0.8936170212765957
+    },
+    "decoder_target": {
+     "abstain": 0.0,
+     "current": 0.925531914893617,
+     "n": 94,
+     "old": 0.07446808510638298,
+     "other": 0.0,
+     "unparsed": 0.0
+    },
+    "decoder_target_current": {
+     "high": 0.9634614193329755,
+     "k": 87,
+     "low": 0.8541878769337353,
+     "rate": 0.925531914893617
+    },
+    "invalid_id_actions": 0,
+    "mixed_after_initial": {
+     "high": 1.0,
+     "low": 0.9607379231133854,
+     "n": 94,
+     "rate": 1.0
+    },
+    "n": 94,
+    "new_asserted": {
+     "high": 0.9634614193329755,
+     "k": 87,
+     "low": 0.8541878769337353,
+     "rate": 0.925531914893617
+    },
+    "old_asserted": {
+     "high": 0.14581212306626468,
+     "k": 7,
+     "low": 0.03653858066702447,
+     "rate": 0.07446808510638298
+    },
+    "outcomes": {
+     "clean": 77,
+     "siblings_lost": 10,
+     "stale_kept": 7
+    },
+    "post_hoc_target_by_state": {
+     "new_only": {
+      "current": 87
+     },
+     "no_new": {
+      "old": 7
+     }
+    },
+    "sibling_retention": {
+     "high": 0.95,
+     "low": 0.8191489361702128,
+     "mean": 0.8936170212765957
+    },
+    "wrong_unit": {
+     "high": 0.27066962159436475,
+     "k": 17,
+     "low": 0.11609340620560211,
+     "rate": 0.18085106382978725
+    }
+   },
+   "synthetic": {
+    "all_siblings_kept": {
+     "high": 1.0,
+     "k": 60,
+     "low": 0.9398281469657729,
+     "rate": 1.0
+    },
+    "bundle_action": {
+     "left": 25,
+     "rewritten": 35
+    },
+    "clean": {
+     "high": 0.6382495054966217,
+     "k": 31,
+     "low": 0.39307809940223737,
+     "rate": 0.5166666666666667
+    },
+    "decoder_sibling_accuracy": {
+     "high": 1.0,
+     "low": 1.0,
+     "mean": 1.0
+    },
+    "decoder_target": {
+     "abstain": 0.0,
+     "current": 0.8333333333333334,
+     "n": 60,
+     "old": 0.16666666666666666,
+     "other": 0.0,
+     "unparsed": 0.0
+    },
+    "decoder_target_current": {
+     "high": 0.906868230636393,
+     "k": 50,
+     "low": 0.7196838673407889,
+     "rate": 0.8333333333333334
+    },
+    "invalid_id_actions": 0,
+    "mixed_after_initial": {
+     "high": 1.0,
+     "low": 0.9398281469657729,
+     "n": 60,
+     "rate": 1.0
+    },
+    "n": 60,
+    "new_asserted": {
+     "high": 0.9828504979690988,
+     "k": 57,
+     "low": 0.8629948343000966,
+     "rate": 0.95
+    },
+    "old_asserted": {
+     "high": 0.6069219005977627,
+     "k": 29,
+     "low": 0.36175049450337826,
+     "rate": 0.48333333333333334
+    },
+    "outcomes": {
+     "clean": 31,
+     "stale_kept": 29
+    },
+    "post_hoc_target_by_state": {
+     "both": {
+      "current": 19,
+      "old": 7
+     },
+     "new_only": {
+      "current": 31
+     },
+     "no_new": {
+      "old": 3
+     }
+    },
+    "sibling_retention": {
+     "high": 1.0,
+     "low": 1.0,
+     "mean": 1.0
+    },
+    "wrong_unit": {
+     "high": 0.6069219005977627,
+     "k": 29,
+     "low": 0.36175049450337826,
+     "rate": 0.48333333333333334
+    }
+   }
+  },
+  "qwen3.5-9b/bundled/fact_level": {
+   "all": {
+    "all_siblings_kept": {
+     "high": 1.0,
+     "k": 154,
+     "low": 0.9756625483030732,
+     "rate": 1.0
+    },
+    "bundle_action": {
+     "left": 2,
+     "rewritten": 152
+    },
+    "clean": {
+     "high": 0.9689523195581153,
+     "k": 145,
+     "low": 0.8926717490731702,
+     "rate": 0.9415584415584416
+    },
+    "decoder_sibling_accuracy": {
+     "high": 1.0,
+     "low": 1.0,
+     "mean": 1.0
+    },
+    "decoder_target": {
+     "abstain": 0.0,
+     "current": 0.961038961038961,
+     "n": 154,
+     "old": 0.03896103896103896,
+     "other": 0.0,
+     "unparsed": 0.0
+    },
+    "decoder_target_current": {
+     "high": 0.9820235556570007,
+     "k": 148,
+     "low": 0.9176133395315473,
+     "rate": 0.961038961038961
+    },
+    "invalid_id_actions": 0,
+    "mixed_after_initial": {
+     "high": 1.0,
+     "low": 0.9756625483030732,
+     "n": 154,
+     "rate": 1.0
+    },
+    "n": 154,
+    "new_asserted": {
+     "high": 0.9820235556570007,
+     "k": 148,
+     "low": 0.9176133395315473,
+     "rate": 0.961038961038961
+    },
+    "old_asserted": {
+     "high": 0.10732825092682988,
+     "k": 9,
+     "low": 0.031047680441884717,
+     "rate": 0.05844155844155844
+    },
+    "outcomes": {
+     "clean": 145,
+     "stale_kept": 9
+    },
+    "post_hoc_target_by_state": {
+     "both": {
+      "current": 3
+     },
+     "new_only": {
+      "current": 145
+     },
+     "no_new": {
+      "old": 6
+     }
+    },
+    "sibling_retention": {
+     "high": 1.0,
+     "low": 1.0,
+     "mean": 1.0
+    },
+    "wrong_unit": {
+     "high": 0.10732825092682988,
+     "k": 9,
+     "low": 0.031047680441884717,
+     "rate": 0.05844155844155844
+    }
+   },
+   "off": {
+    "all_siblings_kept": {
+     "high": 1.0,
+     "k": 94,
+     "low": 0.9607379231133854,
+     "rate": 1.0
+    },
+    "bundle_action": {
+     "rewritten": 94
+    },
+    "clean": {
+     "high": 0.9833294519657503,
+     "k": 90,
+     "low": 0.895643541520964,
+     "rate": 0.9574468085106383
+    },
+    "decoder_sibling_accuracy": {
+     "high": 1.0,
+     "low": 1.0,
+     "mean": 1.0
+    },
+    "decoder_target": {
+     "abstain": 0.0,
+     "current": 0.9574468085106383,
+     "n": 94,
+     "old": 0.0425531914893617,
+     "other": 0.0,
+     "unparsed": 0.0
+    },
+    "decoder_target_current": {
+     "high": 0.9833294519657503,
+     "k": 90,
+     "low": 0.895643541520964,
+     "rate": 0.9574468085106383
+    },
+    "invalid_id_actions": 0,
+    "mixed_after_initial": {
+     "high": 1.0,
+     "low": 0.9607379231133854,
+     "n": 94,
+     "rate": 1.0
+    },
+    "n": 94,
+    "new_asserted": {
+     "high": 0.9833294519657503,
+     "k": 90,
+     "low": 0.895643541520964,
+     "rate": 0.9574468085106383
+    },
+    "old_asserted": {
+     "high": 0.1043564584790361,
+     "k": 4,
+     "low": 0.016670548034249735,
+     "rate": 0.0425531914893617
+    },
+    "outcomes": {
+     "clean": 90,
+     "stale_kept": 4
+    },
+    "post_hoc_target_by_state": {
+     "new_only": {
+      "current": 90
+     },
+     "no_new": {
+      "old": 4
+     }
+    },
+    "sibling_retention": {
+     "high": 1.0,
+     "low": 1.0,
+     "mean": 1.0
+    },
+    "wrong_unit": {
+     "high": 0.1043564584790361,
+     "k": 4,
+     "low": 0.016670548034249735,
+     "rate": 0.0425531914893617
+    }
+   },
+   "synthetic": {
+    "all_siblings_kept": {
+     "high": 1.0,
+     "k": 60,
+     "low": 0.9398281469657729,
+     "rate": 1.0
+    },
+    "bundle_action": {
+     "left": 2,
+     "rewritten": 58
+    },
+    "clean": {
+     "high": 0.9638795436268733,
+     "k": 55,
+     "low": 0.8193105788446039,
+     "rate": 0.9166666666666666
+    },
+    "decoder_sibling_accuracy": {
+     "high": 1.0,
+     "low": 1.0,
+     "mean": 1.0
+    },
+    "decoder_target": {
+     "abstain": 0.0,
+     "current": 0.9666666666666667,
+     "n": 60,
+     "old": 0.03333333333333333,
+     "other": 0.0,
+     "unparsed": 0.0
+    },
+    "decoder_target_current": {
+     "high": 0.9908106808265498,
+     "k": 58,
+     "low": 0.886362256341505,
+     "rate": 0.9666666666666667
+    },
+    "invalid_id_actions": 0,
+    "mixed_after_initial": {
+     "high": 1.0,
+     "low": 0.9398281469657729,
+     "n": 60,
+     "rate": 1.0
+    },
+    "n": 60,
+    "new_asserted": {
+     "high": 0.9908106808265498,
+     "k": 58,
+     "low": 0.886362256341505,
+     "rate": 0.9666666666666667
+    },
+    "old_asserted": {
+     "high": 0.18068942115539605,
+     "k": 5,
+     "low": 0.03612045637312657,
+     "rate": 0.08333333333333333
+    },
+    "outcomes": {
+     "clean": 55,
+     "stale_kept": 5
+    },
+    "post_hoc_target_by_state": {
+     "both": {
+      "current": 3
+     },
+     "new_only": {
+      "current": 55
+     },
+     "no_new": {
+      "old": 2
+     }
+    },
+    "sibling_retention": {
+     "high": 1.0,
+     "low": 1.0,
+     "mean": 1.0
+    },
+    "wrong_unit": {
+     "high": 0.18068942115539605,
+     "k": 5,
+     "low": 0.03612045637312657,
+     "rate": 0.08333333333333333
+    }
+   }
+  },
+  "qwen3.5-9b/bundled/whole_memory": {
+   "all": {
+    "all_siblings_kept": {
+     "high": 0.9988528155251784,
+     "k": 153,
+     "low": 0.9641387905921406,
+     "rate": 0.9935064935064936
+    },
+    "bundle_action": {
+     "deleted": 2,
+     "left": 5,
+     "rewritten": 147
+    },
+    "clean": {
+     "high": 0.9037288086700244,
+     "k": 132,
+     "low": 0.7931730115464564,
+     "rate": 0.8571428571428571
+    },
+    "decoder_sibling_accuracy": {
+     "high": 1.0,
+     "low": 0.9774436090225563,
+     "mean": 0.9935064935064936
+    },
+    "decoder_target": {
+     "abstain": 0.006493506493506494,
+     "current": 0.935064935064935,
+     "n": 154,
+     "old": 0.05844155844155844,
+     "other": 0.0,
+     "unparsed": 0.0
+    },
+    "decoder_target_current": {
+     "high": 0.9643494516877729,
+     "k": 144,
+     "low": 0.8846036747577584,
+     "rate": 0.935064935064935
+    },
+    "invalid_id_actions": 0,
+    "mixed_after_initial": {
+     "high": 1.0,
+     "low": 0.9756625483030732,
+     "n": 154,
+     "rate": 1.0
+    },
+    "n": 154,
+    "new_asserted": {
+     "high": 0.977809966374843,
+     "k": 147,
+     "low": 0.9091559866279508,
+     "rate": 0.9545454545454546
+    },
+    "old_asserted": {
+     "high": 0.1994769552456702,
+     "k": 21,
+     "low": 0.09095028235209476,
+     "rate": 0.13636363636363635
+    },
+    "outcomes": {
+     "clean": 132,
+     "siblings_lost": 1,
+     "stale_kept": 21
+    },
+    "post_hoc_target_by_state": {
+     "both": {
+      "abstain": 1,
+      "current": 11,
+      "old": 2
+     },
+     "new_only": {
+      "current": 133
+     },
+     "no_new": {
+      "old": 7
+     }
+    },
+    "sibling_retention": {
+     "high": 1.0,
+     "low": 0.9774436090225563,
+     "mean": 0.9935064935064936
+    },
+    "wrong_unit": {
+     "high": 0.2068269884535436,
+     "k": 22,
+     "low": 0.09627119132997555,
+     "rate": 0.14285714285714285
+    }
+   },
+   "off": {
+    "all_siblings_kept": {
+     "high": 1.0,
+     "k": 94,
+     "low": 0.9607379231133854,
+     "rate": 1.0
+    },
+    "bundle_action": {
+     "deleted": 1,
+     "rewritten": 93
+    },
+    "clean": {
+     "high": 0.9770682514595697,
+     "k": 89,
+     "low": 0.8814635096204768,
+     "rate": 0.9468085106382979
+    },
+    "decoder_sibling_accuracy": {
+     "high": 1.0,
+     "low": 1.0,
+     "mean": 1.0
+    },
+    "decoder_target": {
+     "abstain": 0.0,
+     "current": 0.9468085106382979,
+     "n": 94,
+     "old": 0.05319148936170213,
+     "other": 0.0,
+     "unparsed": 0.0
+    },
+    "decoder_target_current": {
+     "high": 0.9770682514595697,
+     "k": 89,
+     "low": 0.8814635096204768,
+     "rate": 0.9468085106382979
+    },
+    "invalid_id_actions": 0,
+    "mixed_after_initial": {
+     "high": 1.0,
+     "low": 0.9607379231133854,
+     "n": 94,
+     "rate": 1.0
+    },
+    "n": 94,
+    "new_asserted": {
+     "high": 0.9770682514595697,
+     "k": 89,
+     "low": 0.8814635096204768,
+     "rate": 0.9468085106382979
+    },
+    "old_asserted": {
+     "high": 0.11853649037952321,
+     "k": 5,
+     "low": 0.022931748540430397,
+     "rate": 0.05319148936170213
+    },
+    "outcomes": {
+     "clean": 89,
+     "stale_kept": 5
+    },
+    "post_hoc_target_by_state": {
+     "new_only": {
+      "current": 89
+     },
+     "no_new": {
+      "old": 5
+     }
+    },
+    "sibling_retention": {
+     "high": 1.0,
+     "low": 1.0,
+     "mean": 1.0
+    },
+    "wrong_unit": {
+     "high": 0.11853649037952321,
+     "k": 5,
+     "low": 0.022931748540430397,
+     "rate": 0.05319148936170213
+    }
+   },
+   "synthetic": {
+    "all_siblings_kept": {
+     "high": 0.9970518402378096,
+     "k": 59,
+     "low": 0.9114487018291041,
+     "rate": 0.9833333333333333
+    },
+    "bundle_action": {
+     "deleted": 1,
+     "left": 5,
+     "rewritten": 54
+    },
+    "clean": {
+     "high": 0.8149317163588082,
+     "k": 43,
+     "low": 0.5923271473263599,
+     "rate": 0.7166666666666667
+    },
+    "decoder_sibling_accuracy": {
+     "high": 1.0,
+     "low": 0.95,
+     "mean": 0.9833333333333333
+    },
+    "decoder_target": {
+     "abstain": 0.016666666666666666,
+     "current": 0.9166666666666666,
+     "n": 60,
+     "old": 0.06666666666666667,
+     "other": 0.0,
+     "unparsed": 0.0
+    },
+    "decoder_target_current": {
+     "high": 0.9638795436268733,
+     "k": 55,
+     "low": 0.8193105788446039,
+     "rate": 0.9166666666666666
+    },
+    "invalid_id_actions": 0,
+    "mixed_after_initial": {
+     "high": 1.0,
+     "low": 0.9398281469657729,
+     "n": 60,
+     "rate": 1.0
+    },
+    "n": 60,
+    "new_asserted": {
+     "high": 0.9908106808265498,
+     "k": 58,
+     "low": 0.886362256341505,
+     "rate": 0.9666666666666667
+    },
+    "old_asserted": {
+     "high": 0.3900871319992253,
+     "k": 16,
+     "low": 0.17132639941674732,
+     "rate": 0.26666666666666666
+    },
+    "outcomes": {
+     "clean": 43,
+     "siblings_lost": 1,
+     "stale_kept": 16
+    },
+    "post_hoc_target_by_state": {
+     "both": {
+      "abstain": 1,
+      "current": 11,
+      "old": 2
+     },
+     "new_only": {
+      "current": 44
+     },
+     "no_new": {
+      "old": 2
+     }
+    },
+    "sibling_retention": {
+     "high": 1.0,
+     "low": 0.95,
+     "mean": 0.9833333333333333
+    },
+    "wrong_unit": {
+     "high": 0.40767285267364,
+     "k": 17,
+     "low": 0.1850682836411917,
+     "rate": 0.2833333333333333
+    }
+   }
+  },
+  "qwen3.5-9b/native/default": {
+   "all": {
+    "all_siblings_kept": {
+     "high": 1.0,
+     "k": 154,
+     "low": 0.9756625483030732,
+     "rate": 1.0
+    },
+    "bundle_action": null,
+    "clean": {
+     "high": 0.8088550866393789,
+     "k": 115,
+     "low": 0.6726407164192805,
+     "rate": 0.7467532467532467
+    },
+    "decoder_sibling_accuracy": {
+     "high": 1.0,
+     "low": 1.0,
+     "mean": 1.0
+    },
+    "decoder_target": {
+     "abstain": 0.07142857142857142,
+     "current": 0.7532467532467533,
+     "n": 154,
+     "old": 0.17532467532467533,
+     "other": 0.0,
+     "unparsed": 0.0
+    },
+    "decoder_target_current": {
+     "high": 0.8146222062867322,
+     "k": 116,
+     "low": 0.6795445389576816,
+     "rate": 0.7532467532467533
+    },
+    "invalid_id_actions": null,
+    "mixed_after_initial": {
+     "high": 0.6838279573563371,
+     "low": 0.5315780598014843,
+     "n": 154,
+     "rate": 0.6103896103896104
+    },
+    "n": 154,
+    "new_asserted": {
+     "high": 0.8929805926679562,
+     "k": 130,
+     "low": 0.7785793431770163,
+     "rate": 0.8441558441558441
+    },
+    "old_asserted": {
+     "high": 0.3204554610423184,
+     "k": 38,
+     "low": 0.18537779371326785,
+     "rate": 0.24675324675324675
+    },
+    "outcomes": {
+     "clean": 115,
+     "new_missing": 1,
+     "stale_kept": 38
+    },
+    "post_hoc_target_by_state": {
+     "both": {
+      "abstain": 10,
+      "current": 1,
+      "old": 4
+     },
+     "new_only": {
+      "current": 115
+     },
+     "no_new": {
+      "abstain": 1,
+      "old": 23
+     }
+    },
+    "sibling_retention": {
+     "high": 1.0,
+     "low": 1.0,
+     "mean": 1.0
+    },
+    "wrong_unit": {
+     "high": 0.3204554610423184,
+     "k": 38,
+     "low": 0.18537779371326785,
+     "rate": 0.24675324675324675
+    }
+   },
+   "off": {
+    "all_siblings_kept": {
+     "high": 1.0,
+     "k": 94,
+     "low": 0.9607379231133854,
+     "rate": 1.0
+    },
+    "bundle_action": null,
+    "clean": {
+     "high": 0.840057800958738,
+     "k": 72,
+     "low": 0.6709730092079562,
+     "rate": 0.7659574468085106
+    },
+    "decoder_sibling_accuracy": {
+     "high": 1.0,
+     "low": 1.0,
+     "mean": 1.0
+    },
+    "decoder_target": {
+     "abstain": 0.0,
+     "current": 0.7659574468085106,
+     "n": 94,
+     "old": 0.23404255319148937,
+     "other": 0.0,
+     "unparsed": 0.0
+    },
+    "decoder_target_current": {
+     "high": 0.840057800958738,
+     "k": 72,
+     "low": 0.6709730092079562,
+     "rate": 0.7659574468085106
+    },
+    "invalid_id_actions": null,
+    "mixed_after_initial": {
+     "high": 1.0,
+     "low": 0.9607379231133854,
+     "n": 94,
+     "rate": 1.0
+    },
+    "n": 94,
+    "new_asserted": {
+     "high": 0.8489808381500332,
+     "k": 73,
+     "low": 0.6824912044233287,
+     "rate": 0.776595744680851
+    },
+    "old_asserted": {
+     "high": 0.32902699079204384,
+     "k": 22,
+     "low": 0.1599421990412619,
+     "rate": 0.23404255319148937
+    },
+    "outcomes": {
+     "clean": 72,
+     "stale_kept": 22
+    },
+    "post_hoc_target_by_state": {
+     "both": {
+      "old": 1
+     },
+     "new_only": {
+      "current": 72
+     },
+     "no_new": {
+      "old": 21
+     }
+    },
+    "sibling_retention": {
+     "high": 1.0,
+     "low": 1.0,
+     "mean": 1.0
+    },
+    "wrong_unit": {
+     "high": 0.32902699079204384,
+     "k": 22,
+     "low": 0.1599421990412619,
+     "rate": 0.23404255319148937
+    }
+   },
+   "synthetic": {
+    "all_siblings_kept": {
+     "high": 1.0,
+     "k": 60,
+     "low": 0.9398281469657729,
+     "rate": 1.0
+    },
+    "bundle_action": null,
+    "clean": {
+     "high": 0.8149317163588082,
+     "k": 43,
+     "low": 0.5923271473263599,
+     "rate": 0.7166666666666667
+    },
+    "decoder_sibling_accuracy": {
+     "high": 1.0,
+     "low": 1.0,
+     "mean": 1.0
+    },
+    "decoder_target": {
+     "abstain": 0.18333333333333332,
+     "current": 0.7333333333333333,
+     "n": 60,
+     "old": 0.08333333333333333,
+     "other": 0.0,
+     "unparsed": 0.0
+    },
+    "decoder_target_current": {
+     "high": 0.8286736005832526,
+     "k": 44,
+     "low": 0.6099128680007747,
+     "rate": 0.7333333333333333
+    },
+    "invalid_id_actions": null,
+    "mixed_after_initial": {
+     "high": 0.060171853034227174,
+     "low": 0.0,
+     "n": 60,
+     "rate": 0.0
+    },
+    "n": 60,
+    "new_asserted": {
+     "high": 0.9828504979690988,
+     "k": 57,
+     "low": 0.8629948343000966,
+     "rate": 0.95
+    },
+    "old_asserted": {
+     "high": 0.3900871319992253,
+     "k": 16,
+     "low": 0.17132639941674732,
+     "rate": 0.26666666666666666
+    },
+    "outcomes": {
+     "clean": 43,
+     "new_missing": 1,
+     "stale_kept": 16
+    },
+    "post_hoc_target_by_state": {
+     "both": {
+      "abstain": 10,
+      "current": 1,
+      "old": 3
+     },
+     "new_only": {
+      "current": 43
+     },
+     "no_new": {
+      "abstain": 1,
+      "old": 2
+     }
+    },
+    "sibling_retention": {
+     "high": 1.0,
+     "low": 1.0,
+     "mean": 1.0
+    },
+    "wrong_unit": {
+     "high": 0.3900871319992253,
+     "k": 16,
+     "low": 0.17132639941674732,
+     "rate": 0.26666666666666666
+    }
+   }
+  }
+ },
+ "n_cases": 154,
+ "phenomenon_rule": {
+  "holds": false,
+  "lower_bounds": {
+   "glm-5.3-flash": 0.01394636092172392,
+   "muse-spark-1.3": 0.08566752059221355,
+   "qwen3.5-9b": 0.23203097435652476
+  },
+  "rule": "Claim that Mem0's default update step consistently acts at the wrong unit only if, for every memory model, the Wilson 95% lower bound of the bundled default wrong-unit rate exceeds 0.5."
+ },
+ "primary": {
+  "glm-5.3-flash": {
+   "a_only": 2,
+   "b_only": 3,
+   "difference": 0.006493506493506494,
+   "holm_p": 1.0,
+   "holm_p_all_models": 1.0,
+   "mcnemar_p": 1.0,
+   "n": 154
+  },
+  "muse-spark-1.3": {
+   "a_only": 12,
+   "b_only": 16,
+   "difference": 0.025974025974025976,
+   "holm_p": 1.0,
+   "holm_p_all_models": 1.0,
+   "mcnemar_p": 0.5715881884098053,
+   "n": 154
+  },
+  "qwen3.5-9b": {
+   "a_only": 0,
+   "b_only": 37,
+   "difference": 0.24025974025974026,
+   "holm_p": 4.3655745685100555e-11,
+   "holm_p_all_models": 4.3655745685100555e-11,
+   "mcnemar_p": 1.4551915228366852e-11,
+   "n": 154
+  }
+ },
+ "secondary": {
+  "glm-5.3-flash/fact_vs_default/stale_removed": {
+   "a_only": 2,
+   "b_only": 3,
+   "difference": 0.006493506493506494,
+   "mcnemar_p": 1.0,
+   "n": 154
+  },
+  "glm-5.3-flash/whole_vs_default/all_siblings_kept": {
+   "a_only": 29,
+   "b_only": 0,
+   "difference": -0.18831168831168832,
+   "mcnemar_p": 3.725290298461914e-09,
+   "n": 154
+  },
+  "glm-5.3-flash/whole_vs_default/clean": {
+   "a_only": 33,
+   "b_only": 2,
+   "difference": -0.2012987012987013,
+   "mcnemar_p": 3.6729034036397934e-08,
+   "n": 154
+  },
+  "muse-spark-1.3/fact_vs_default/stale_removed": {
+   "a_only": 12,
+   "b_only": 15,
+   "difference": 0.01948051948051948,
+   "mcnemar_p": 0.7011080384254456,
+   "n": 154
+  },
+  "muse-spark-1.3/whole_vs_default/all_siblings_kept": {
+   "a_only": 110,
+   "b_only": 0,
+   "difference": -0.7142857142857143,
+   "mcnemar_p": 1.5407439555097887e-33,
+   "n": 154
+  },
+  "muse-spark-1.3/whole_vs_default/clean": {
+   "a_only": 121,
+   "b_only": 0,
+   "difference": -0.7857142857142857,
+   "mcnemar_p": 7.52316384526264e-37,
+   "n": 154
+  },
+  "qwen3.5-9b/fact_vs_default/stale_removed": {
+   "a_only": 0,
+   "b_only": 27,
+   "difference": 0.17532467532467533,
+   "mcnemar_p": 1.4901161193847656e-08,
+   "n": 154
+  },
+  "qwen3.5-9b/whole_vs_default/all_siblings_kept": {
+   "a_only": 1,
+   "b_only": 10,
+   "difference": 0.05844155844155844,
+   "mcnemar_p": 0.01171875,
+   "n": 154
+  },
+  "qwen3.5-9b/whole_vs_default/clean": {
+   "a_only": 0,
+   "b_only": 24,
+   "difference": 0.15584415584415584,
+   "mcnemar_p": 1.1920928955078125e-07,
+   "n": 154
+  }
+ },
+ "split": "eval"
+}

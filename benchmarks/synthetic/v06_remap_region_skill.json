@@ -1,0 +1,36 @@
+{
+  "world": "remap",
+  "n_rooms": 48,
+  "n_regions": 4,
+  "n_exits_per_room": 2,
+  "T": 2000,
+  "drift_rate": 0.02,
+  "scheduled_frac": 0.7,
+  "capacity": 72,
+  "mem0_budget": 64,
+  "working_frac": 0.5,
+  "top_k": 5,
+  "relearn_delay": 3,
+  "n_protected_regions": 1,
+  "edges_per_episode": 3,
+  "region_remap_frac": 1.0,
+  "probe_budget_frac": 0.5,
+  "answerer": "symbolic",
+  "action_space_version": 2,
+  "latency_min_support": 5,
+  "seeds": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
+  "oracle_defaults": {
+    "mode": "conservative",
+    "tau": 1.0,
+    "obsolete_benefit": 1.0,
+    "valid_cost": 1.0,
+    "unlabeled_cost": 1.0,
+    "action_cost": 0.0
+  },
+  "semantics": {
+    "drift": "region-only remaps aligned to the declared region skill",
+    "episode": "not evaluated: episode grouping is not the alignment intervention",
+    "skill": "all edges originating in the remapped region",
+    "cost": "utility = obsolete_benefit*n_obsolete - valid_cost*n_valid - unlabeled_cost*n_unlabeled - action_cost"
+  }
+}

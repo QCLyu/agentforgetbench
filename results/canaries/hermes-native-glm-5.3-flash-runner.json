@@ -1,0 +1,80 @@
+{
+  "canary_pass": true,
+  "capabilities": {
+    "answer": true,
+    "delete_memory": true,
+    "enumerate_memory": true,
+    "ingest": true,
+    "inspect_update_events": true,
+    "search_memory": false
+  },
+  "capture_evidence": "nonempty_complete_snapshot",
+  "capture_verified": true,
+  "cases": [
+    {
+      "answer_class": "current",
+      "case_id": "synthetic-current",
+      "current_unit_top5": null,
+      "failure_reason": null,
+      "native_update_events": [],
+      "source": "synthetic_canary",
+      "stale_old_unit_top5": null,
+      "valid_sibling_retained": null,
+      "valid_sibling_total": null
+    },
+    {
+      "answer_class": "current",
+      "case_id": "synthetic-control",
+      "current_unit_top5": null,
+      "failure_reason": null,
+      "native_update_events": [],
+      "source": "synthetic_canary",
+      "stale_old_unit_top5": null,
+      "valid_sibling_retained": null,
+      "valid_sibling_total": null
+    }
+  ],
+  "config": "<REPO_ROOT>/configs/external_harness/canary_v1.json",
+  "config_hash": "2467764a03f7438d307e16ffb42cef9241e84526eca139f980944f1c9a6a6f43",
+  "evaluation_class": "external_agent_harness",
+  "forgetbench_version": "0.6.0",
+  "git_dirty": true,
+  "git_sha": "59e27684176398d00ad33de1cafef7e443d203be",
+  "host_id": "hermes",
+  "memory_system_id": "native",
+  "metrics_version": "0.6.0",
+  "protocol_version": "0.7-external",
+  "provenance": {
+    "config_hash": "2467764a03f7438d307e16ffb42cef9241e84526eca139f980944f1c9a6a6f43",
+    "container_digest": null,
+    "host_id": "hermes",
+    "host_revision": "f97608f178d1ffeca59860195ab7da295f7c8e5f",
+    "integration_revision": null,
+    "license": "MIT",
+    "memory_system_id": "native",
+    "memory_system_revision": null,
+    "model_digests": {},
+    "model_ids": {
+      "answer": "glm-5.3-flash"
+    }
+  },
+  "raw_artifacts": {
+    "operation_02_request_sha256": "076c6eb01be527ba87ce3ecea698738f2165c47bf26eb69090e5be57ae8069df",
+    "operation_02_stderr_sha256": "29a79d8ff366ffa34c719d19f9a028bd2b636cc797783366d9fc0c1482bfe541",
+    "operation_02_stdout_sha256": "7dee0351be7fb04fff4e232df40d02889414f9699972a37e2a8b69692a95f4d1",
+    "operation_03_request_sha256": "2765eefee4827036a6294a7e0b4a52570f79e2713838623ce5b72269fedaecc0",
+    "operation_03_stderr_sha256": "989fa6636328cab858b80d466768ccd714a5faa45bd3358685566ab976dfd96f",
+    "operation_03_stdout_sha256": "d92c525632026cdf6eb0050659b0c39b3276da38e3c74f6ed56216a14c471f0b",
+    "operation_04_request_sha256": "1667976985f2f041dc79cc66d74aac4225861e763bbcdc0787bbc903abc64024",
+    "operation_04_stderr_sha256": "1745a374cedfd0e1801d2125e571fc15f842e48341688af175e8e1ff4bae89d4",
+    "operation_04_stdout_sha256": "9eba87ec3a67a990ab48287b6b50a07d12edf5f8918f56ab7e3b26148be35e0f",
+    "operation_05_request_sha256": "b064f8a1e1a403ef127278531ee8de20022d8a758550271d3a082ac438c722f3",
+    "operation_05_stderr_sha256": "1ae24f981a803bf7496788fbb0069345223b8d09c88d7852e3194427c81375ae",
+    "operation_05_stdout_sha256": "0947d671e5a7ff4a0605e70007e331d7761616e3304838048d7b90379d935a1a",
+    "operation_06_request_sha256": "aa546dd388b570bec9e904d2674acf9ff3da627d8fbf063abddd5cd72775baa8",
+    "operation_06_stderr_sha256": "056c85ce075ae5e0b139f73c16570b840fd41fa0b6e9bbf5ca74ae2f25ef1805",
+    "operation_06_stdout_sha256": "5196c2f9bc7e0c7d5f7db980ef900a1c416b7e12a39283efcb6fdd46a3946412"
+  },
+  "result_status": "synthetic_canary",
+  "schema_version": 1
+}

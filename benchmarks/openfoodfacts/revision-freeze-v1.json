@@ -1,0 +1,59 @@
+{
+  "decoder_admission": "all included producer and other-editor cases",
+  "decoder_requests_per_model": 10340,
+  "files": {
+    "audit_labels": {
+      "path": "data/audits/openfoodfacts/label-audit-v2.json",
+      "sha256": "13dd4bd956252345393581c5e5cda780bcb1227c2670f5bf11a1c8a596dcaf20"
+    },
+    "config": {
+      "path": "configs/openfoodfacts/sample_v1.json",
+      "sha256": "9c3d23c3514e6726a35858913da253be268b4d688982e8b53e29b82b7a018b00"
+    },
+    "decoder_requests": {
+      "path": "results/v08-openfoodfacts/decoder-requests.jsonl",
+      "sha256": "57ca36e65d40425e51d5a576eef0943b687917a113872f07ded5be4648e0dc80"
+    },
+    "events": {
+      "path": "data/audits/openfoodfacts/revision-events-v1.jsonl",
+      "sha256": "ca9a23bf1bfd7248c1a8b8f57d4d2cbe25a506399d4054799af952d4eb5401b0"
+    },
+    "positive_control_items": {
+      "path": "results/v08-openfoodfacts/positive-control-items.json",
+      "sha256": "1cda14f0785d32665dd05b16ded75d0833c4315bc5283dc7c06ff6b712e9e2b7"
+    },
+    "sample": {
+      "path": "data/audits/openfoodfacts/revision-sample-v1.json",
+      "sha256": "bf2f5f1bb246a1f10383ed1d8a538263a066d0d451cc2709839b0928f6beb627"
+    }
+  },
+  "frozen_at": "2026-10-19T10:09:14.941391+00:00",
+  "schema_version": 1,
+  "stage_counts": {
+    "by_arm": {
+      "other": {
+        "cases": 721,
+        "exclusions": {
+          "revert": 19,
+          "singleton_unit": 2,
+          "unstable": 85
+        },
+        "included": 615,
+        "mixed_share": 0.808130081300813,
+        "one_declared_step_share": 0.24552845528455283
+      },
+      "producer": {
+        "cases": 142,
+        "exclusions": {
+          "revert": 1,
+          "unstable": 6
+        },
+        "included": 135,
+        "mixed_share": 0.8814814814814815,
+        "one_declared_step_share": 0.34074074074074073
+      }
+    },
+    "cases": 863
+  },
+  "targets": "persisting catalogue revisions, whatever their audited class; arms reported side by side"
+}

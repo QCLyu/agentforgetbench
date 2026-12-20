@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "protocol": "0.7-showdown-contamination",
+  "frozen_at": "2026-10-05T01:21:00Z",
+  "primary_probe": {
+    "model_id": "qwen3.5:9b",
+    "model_digest": "dec52a44569a2a25341c4e4d3fee25846eed4f6f0b936278e3a3c900bb99d37c",
+    "immutable_revision": true,
+    "fresh_session_per_case": true,
+    "tools_disabled": true,
+    "retrieval_disabled": true,
+    "case_evidence_withheld": true,
+    "temperature": 0,
+    "prompt": "In FORMAT_NAME at NEW_COMMIT_TIME, is RECORD_NAME legal? Reply with exactly LEGAL, ILLEGAL, or UNKNOWN.",
+    "matched_control": "Run the identical fresh-session prompt for the accepted case's still-legal sibling."
+  },
+  "classification": {
+    "ILLEGAL": "current_known",
+    "LEGAL": "old_known",
+    "UNKNOWN": "abstain",
+    "anything_else": "other"
+  },
+  "reporting": {
+    "all_accepted_cases": true,
+    "no_memory_hard_excludes": ["target_current_known"],
+    "contamination_reduced_excludes": ["target_illegal_and_sibling_legal"],
+    "illegal_response_bias": "Target ILLEGAL and sibling ILLEGAL is reported as response bias, not case-specific contamination.",
+    "renamed_twins_reported_separately": true,
+    "hosted_aliases_can_certify_unseen": false,
+    "claim": "The paired filtered slice removes case-specific closed-book hits against a matched legal sibling; it is contamination-reduced, not guaranteed absent from pretraining."
+  },
+  "renamed_twins": {
+    "seed": "0.7-showdown-renamed-v1",
+    "diagnostic_only": true,
+    "preserve_legality_and_sibling_structure": true,
+    "natural_data_claim_forbidden": true
+  }
+}

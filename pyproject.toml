@@ -1,0 +1,54 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agentforgetbench"
+version = "1.0.0"
+description = "AgentForgetBench: A Benchmark for Deletion Granularity in Agent Memory"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE", "NOTICE"]
+keywords = ["agent-memory", "forgetting", "deletion-granularity", "benchmark", "llm-agents"]
+dependencies = [
+    "pydantic>=2.7,<3.0",
+    "numpy>=1.26",
+]
+
+[project.urls]
+Homepage = "https://github.com/QCLyu/agentforgetbench"
+Repository = "https://github.com/QCLyu/agentforgetbench"
+Issues = "https://github.com/QCLyu/agentforgetbench/issues"
+
+[project.scripts]
+agentforgetbench = "agentforgetbench.cli:main"
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "python-chess>=1.10",
+    "ruff>=0.4",
+]
+lichess = [
+    "python-chess>=1.10",
+    "zstandard>=0.23",
+]
+mem0 = [
+    "mem0ai>=1.0.0,<2.0.0",
+]
+native = [
+    "huggingface_hub>=0.23",
+]
+paper = [
+    "matplotlib>=3.8",
+    "scipy>=1.11",
+]
+
+[tool.setuptools.packages.find]
+include = ["agentforgetbench*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q"

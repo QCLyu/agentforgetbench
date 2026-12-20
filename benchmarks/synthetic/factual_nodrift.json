@@ -1,0 +1,15 @@
+{
+  "world": "factual",
+  "n_entities": 100,
+  "n_attributes": 5,
+  "T": 500,
+  "drift_rate": 0.0,
+  "scheduled_frac": 0.7,
+  "capacity": 1024,
+  "top_k": 5,
+  "relearn_delay": 1,
+  "granularity": "token",
+  "policies": ["no_forget", "fifo", "lww", "tepa", "dual_buffer", "oracle"],
+  "seeds": [0, 1, 2],
+  "note": "Phase 2 null control: r=0. capacity>=N*A so FIFO/dual_buffer are not confounded by seed overflow. Forgetters must not hurt Retention vs no_forget."
+}

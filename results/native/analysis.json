@@ -1,0 +1,104 @@
+{
+  "analysis": {
+    "bootstrap_resamples": 10000,
+    "contrast": "narrow_minus_coarse",
+    "holm_family_size": 4,
+    "materiality_threshold": 0.1,
+    "paired_permutation_sign_flips": 100000,
+    "seed": 20260924
+  },
+  "full_pool_size": 157,
+  "interpretation_gate": {
+    "both_systems_powered": false,
+    "material_effect_in_each_system": false,
+    "passed": false,
+    "primary_effect_directions_agree": false
+  },
+  "schema_version": 1,
+  "systems": {
+    "graphiti": {
+      "answer_accuracy": null,
+      "decoder_class_counts": {
+        "coarse": {
+          "missing": 56
+        },
+        "narrow": {
+          "missing": 56
+        }
+      },
+      "eligible_n": 56,
+      "inferentially_powered": false,
+      "source_counts": {
+        "convomem": 56
+      },
+      "valid_sibling_retention": null
+    },
+    "memmachine": {
+      "answer_accuracy": {
+        "ci95": [
+          0.07142857142857142,
+          0.26785714285714285
+        ],
+        "cluster_sensitivity": {
+          "cluster_bootstrap_ci95": [
+            0.06557377049180328,
+            0.2727272727272727
+          ],
+          "cluster_n": 50,
+          "nonzero_cluster_n": 8,
+          "raw_sign_flip_p": 0.0078125,
+          "repeated_cluster_n": 6,
+          "status": "post_outcome_sensitivity_not_in_confirmatory_family"
+        },
+        "coarse": 0.25,
+        "contrast": 0.16071428571428573,
+        "holm_p": 0.015625,
+        "narrow": 0.4107142857142857,
+        "paired_n": 56,
+        "raw_p": 0.00390625,
+        "source_counts": {
+          "convomem": 45,
+          "longmemeval": 11
+        }
+      },
+      "decoder_class_counts": {
+        "coarse": {
+          "abstention": 15,
+          "current": 14,
+          "other": 12,
+          "stale": 15
+        },
+        "narrow": {
+          "abstention": 19,
+          "current": 23,
+          "other": 13,
+          "stale": 1
+        }
+      },
+      "eligible_n": 56,
+      "inferentially_powered": true,
+      "source_counts": {
+        "convomem": 45,
+        "longmemeval": 11
+      },
+      "valid_sibling_retention": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "coarse": 1.0,
+        "contrast": 0.0,
+        "holm_p": 1.0,
+        "informative_n": 41,
+        "informative_unit_total": 110,
+        "narrow": 1.0,
+        "paired_n": 56,
+        "raw_p": 1.0,
+        "source_counts": {
+          "convomem": 45,
+          "longmemeval": 11
+        }
+      }
+    }
+  }
+}

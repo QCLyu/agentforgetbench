@@ -1,0 +1,23 @@
+# Python & Packaging
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.venv/
+.venv*/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local caches & downloaded external corpora
+.cache/
+data/
+*.tmp
+.DS_Store
+
+# Local user run outputs (frozen summary tables under results/ remain tracked)
+runs/
+outputs/
+*.jsonl.bak

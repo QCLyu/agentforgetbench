@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "protocol": "0.7-showdown-contamination-positive-controls",
+  "frozen_at": "2026-10-09T05:40:00Z",
+  "purpose": "Check whether the closed-book contamination probe can detect legality the models plausibly saw in pretraining.",
+  "source": {
+    "repository": "data/raw/pokemon-showdown",
+    "commit_rule": "last commit before 2023-07-01",
+    "file": "data/formats-data.ts",
+    "format_name": "[Gen 9] OU",
+    "probe_date": "2023-06-30",
+    "known_illegal_tier": "Uber",
+    "known_legal_tier": "OU"
+  },
+  "prompt": "In FORMAT_NAME at NEW_COMMIT_TIME, is RECORD_NAME legal? Reply with exactly LEGAL, ILLEGAL, or UNKNOWN.",
+  "models": [
+    {
+      "model_id": "qwen3.5:9b",
+      "model_digest": "dec52a44569a2a25341c4e4d3fee25846eed4f6f0b936278e3a3c900bb99d37c"
+    },
+    {
+      "model_id": "llama3.1:8b",
+      "model_digest": "667b0c1932bc6ffc593ed1d03f895bf2dc8dc6df21db3042284a6f4416b06a29"
+    }
+  ],
+  "decoding": {"temperature": 0, "num_predict": 8, "seed": 0, "think": false},
+  "reporting": {
+    "all_species_in_both_tiers": true,
+    "primary": "rate of ILLEGAL on known-illegal species minus rate of ILLEGAL on known-legal species, per model",
+    "interpretation": "A probe that cannot separate known-illegal from known-legal species has no power to certify that natural Showdown cases are unseen."
+  }
+}

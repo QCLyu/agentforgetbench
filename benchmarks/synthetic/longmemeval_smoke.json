@@ -1,0 +1,13 @@
+{
+  "world": "longmemeval",
+  "raw_path": "tests/fixtures/longmemeval_s_fixture.json",
+  "manifest_path": "tests/fixtures/longmemeval_manifest_fixture.json",
+  "action_space_version": 2,
+  "granularity": "token",
+  "top_k": 5,
+  "capacity": 1000,
+  "answerer": "symbolic",
+  "include_statuses": ["mechanically_unambiguous"],
+  "policies": ["no_forget", "keyed_revoke", "oracle"],
+  "seeds": [0]
+}

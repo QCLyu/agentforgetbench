@@ -1,0 +1,53 @@
+{
+  "decoder_files": "decoder/ holds the frozen decoder responses and forced closed-book probe answers, gzipped; original_sha256 is the hash of the uncompressed file.",
+  "files": {
+    "decoder/forced-probe-glm-5.3-flash.jsonl.gz": {
+      "original_sha256": "1ce1a4798c570d5af633913631d0e756ff031fbd80a92d313418fa4cd617696e",
+      "sha256": "979f8d533df94c1e615f914d51e0c02496622c3d29e706c03e89d7d345ce3ddf"
+    },
+    "decoder/forced-probe-muse-spark-1.3.jsonl.gz": {
+      "original_sha256": "d778d7f7c64236eb864fb79e2c55830d34d9298e39be061c84dc6e0248a94df9",
+      "sha256": "2d3b37ac53c5c8b8b89c4d2b9d90f210eac714d097dcae50ae08837485f0334f"
+    },
+    "decoder/forced-probe-qwen3.5-9b.jsonl.gz": {
+      "original_sha256": "688178b11fb65bb65da66ca317ba88fa41a8c9df94e4ce891efa8f848a119d7d",
+      "sha256": "f1d82b8eff8f52f26dc23f70bf3820ec8fb127cbe4f07be837e1a7ff172db7a2"
+    },
+    "decoder/responses-glm-5.3-flash.frozen.jsonl.gz": {
+      "original_sha256": "3713ff833bef1cf54f8c9562fc8b8b86d80c873768133b7b6463e71fd09284ca",
+      "sha256": "fba15fa604eea39702fa97020fc0954279c706f4057a778edff652a9dcaac9eb"
+    },
+    "decoder/responses-muse-spark-1.3.frozen.jsonl.gz": {
+      "original_sha256": "ff7c42f6f81e795ca26740a8601746c171f66c101e700526c399cfe2dd68557d",
+      "sha256": "a4d0931483e5fd9b7760560b43ac1c1c51319610aed1338f13cecb7646bed25f"
+    },
+    "decoder/responses-qwen3.5-9b.frozen.jsonl.gz": {
+      "original_sha256": "017cd6720488880f826ce3fb2b17a8e5859579d2a1c82dc62da00b84b74b113a",
+      "sha256": "50b3915a0de525019fa04d1efa5163d69bd6e675d7cbc07a8fec3155f2e62d89"
+    },
+    "label-audit-v2.json": {
+      "original_sha256": "13dd4bd956252345393581c5e5cda780bcb1227c2670f5bf11a1c8a596dcaf20",
+      "sha256": "91a89bc324da080cfa7e7249573c4e8855b1f543758a5bcf6f1fb9d4defe8120"
+    },
+    "revision-crawl-v1.json": {
+      "original_sha256": "792a8a96355dd1a82ed2587b814fafb68cc98bad93c745f287d206fa47d299d1",
+      "sha256": "792a8a96355dd1a82ed2587b814fafb68cc98bad93c745f287d206fa47d299d1"
+    },
+    "revision-events-v1.jsonl": {
+      "original_sha256": "ca9a23bf1bfd7248c1a8b8f57d4d2cbe25a506399d4054799af952d4eb5401b0",
+      "sha256": "e9b13222fbc46e5b6edc6964c370d4e100f31506482d04c3e154fdb523b12853"
+    },
+    "revision-freeze-v1.json": {
+      "original_sha256": "731e9ea876466a4fac84a870c939817af55f8bc07d57170246a515eebd1f06b4",
+      "sha256": "731e9ea876466a4fac84a870c939817af55f8bc07d57170246a515eebd1f06b4"
+    },
+    "revision-sample-v1.json": {
+      "original_sha256": "bf2f5f1bb246a1f10383ed1d8a538263a066d0d451cc2709839b0928f6beb627",
+      "sha256": "72b0a4f5fdc838b3f88d174e379135cd391bc24c5d9913fbc8172ac9ab812b4a"
+    }
+  },
+  "license": "Contains information from Open Food Facts (https://world.openfoodfacts.org), made available under the Open Database License (ODbL) v1.0. This derived database is released under the ODbL v1.0.",
+  "pseudonymization": "Individual editor usernames are replaced by editor-NNNN, numbered by first appearance in revision-events-v1.jsonl. Producer accounts (org-*), bot accounts and the anonymous-contributor marker are unchanged, so editor classes, case IDs, arms and inclusion are unchanged.",
+  "pseudonymized_editors": 154,
+  "schema_version": 1
+}

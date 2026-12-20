@@ -1,0 +1,125 @@
+AgentForgetBench License Scope & Third-Party Data Notices
+=========================================================
+
+The top-level `LICENSE` file (MIT License) covers original software and
+original artifacts in this repository. Derived benchmark datasets and
+third-party patches retain their respective upstream licenses as detailed
+below.
+
+1. Original Software, Synthetic Benchmarks & Summary Receipts — MIT License
+   All original Python source code under `agentforgetbench/`, `scripts/`,
+   `examples/`, and `tests/`, synthetic benchmark configurations under
+   `benchmarks/synthetic/`, synthetic Mem0 stress profiles
+   (`benchmarks/mem0/stress_cases_v1.json`), documentation under `docs/`, and
+   frozen aggregate summary receipts under `results/` (containing metrics,
+   counts, and SHA-256 digests only) are licensed under the MIT License
+   (see `LICENSE`).
+
+2. Open Food Facts Derived Data — Open Database License (ODbL) v1.0
+   Contains information from Open Food Facts (https://world.openfoodfacts.org/),
+   made available under the Open Database License (ODbL) v1.0
+   (https://opendatacommons.org/licenses/odbl/1-0/).
+   - `benchmarks/openfoodfacts/` (see `benchmarks/openfoodfacts/LICENSE.md`):
+     released under **ODbL v1.0**, NOT the repository's top-level MIT License.
+     Individual editor usernames have been replaced by sequential pseudonyms
+     (`editor-NNNN`), numbered by first appearance in
+     `revision-events-v1.jsonl`; organizational producer accounts (`org-*`),
+     bot accounts, and the anonymous-contributor marker
+     (`openfoodfacts-contributors`) are preserved.
+   - `benchmarks/mem0/cases_v1.json`: mixed file containing 99 Open Food
+     Facts-derived cases (`"source": "off"`, subject to **ODbL v1.0**) and
+     65 original synthetic cases (`"source": "synthetic"`, **MIT License**).
+
+3. Lichess Board-State Sample (`benchmarks/lichess/`) — CC0 1.0 Universal
+   Derived from the Lichess standard rated game database (September 2026 PGN
+   release, https://database.lichess.org/), dedicated to the public domain
+   under CC0 1.0 Universal. Player usernames, site URLs, and game results are
+   stripped from the released traces.
+
+4. Pokémon Showdown Format-Rule Cases (`benchmarks/showdown/`) — MIT License
+   Derived from format-rule commit histories of Pokémon Showdown
+   (https://github.com/smogon/pokemon-showdown, MIT License). Neither
+   `pokemon-showdown-client` (AGPL-3.0) nor any Nintendo sprites, models, or
+   proprietary game assets are used or redistributed.
+
+5. LongMemEval Manifest & Excerpts (`benchmarks/native/longmemeval_*.json`) — MIT License
+   Derived from LongMemEval-S cleaned (Wu et al., 2025;
+   https://github.com/xiaowu0162/LongMemEval and
+   https://huggingface.co/datasets/xiaowu0162/longmemeval-cleaned, MIT License).
+   Full conversation haystack sessions are not vendored (`raw_vendored: false`;
+   download on demand via `scripts/fetch_external_data.py --dataset longmemeval`).
+   `longmemeval_knowledge_updates.json` includes selected question, answer, and
+   evidence-turn excerpts and adjudication metadata distributed in accordance
+   with the upstream MIT License.
+
+6. Salesforce/ConvoMem Manifest (`benchmarks/native/convomem_sample_v1.json`) — CC BY-NC 4.0
+   References Salesforce/ConvoMem (Pakhomov et al., 2025;
+   https://huggingface.co/datasets/Salesforce/ConvoMem, CC BY-NC 4.0,
+   non-commercial use only). No raw ConvoMem conversation text is vendored in
+   this repository: `convomem_sample_v1.json` contains item IDs and pool
+   SHA-256 hashes only, and `results/native/` contains aggregate/per-case
+   metric outcomes only. Download raw conversations on demand under upstream
+   CC BY-NC 4.0 terms via `scripts/fetch_external_data.py --dataset convomem`.
+   Derived annotations referencing ConvoMem are provided under **CC BY-NC 4.0**.
+
+7. Graphiti Adapter Patch (`benchmarks/native/graphiti_ollama_adapter.patch`) — Apache-2.0
+   Small compatibility patch against `getzep/graphiti`
+   (https://github.com/getzep/graphiti, Apache License 2.0).
+
+8. External Systems & Model Weights (Not Redistributed)
+   No model weights or third-party memory-system codebases are vendored.
+   Paper evaluations used Graphiti, MemMachine, Mem0, Qwen 3.5 9B, and
+   nomic-embed-text (Apache-2.0), Llama 3.1 8B (Meta Llama 3.1 Community
+   License), and hosted API models under their respective provider terms.
+
+============================================================================
+Upstream MIT License Texts (Retained per MIT License Condition)
+============================================================================
+
+--- LongMemEval (https://github.com/xiaowu0162/LongMemEval) ---
+
+MIT License
+
+Copyright (c) 2024 Di Wu et al. (LongMemEval authors)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+--- Pokémon Showdown (https://github.com/smogon/pokemon-showdown) ---
+
+MIT License
+
+Copyright (c) 2011-2026 Guangcong Luo and other contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

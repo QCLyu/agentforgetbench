@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "protocol": "0.7-showdown-decoder-controls",
+  "frozen_at": "2026-10-09T04:17:00Z",
+  "status": "exploratory_post_hoc_controls",
+  "motivation": "Two mock reviews noted that deleting the sibling also shortens the context, removes the only OLD OBSERVATION line, and leaves an override instruction with nothing to override. These conditions separate those changes from the absence of the valid sibling record.",
+  "case_source": "benchmarks/showdown/evaluation-cases-v1.json",
+  "primary_slice_source": "benchmarks/showdown/contamination-probes-v1.json",
+  "tracks": ["natural"],
+  "decoders": [
+    {"model_id": "qwen3.5:9b", "temperature": 0, "seed": 0, "num_predict": 24},
+    {"model_id": "llama3.1:8b", "temperature": 0, "seed": 0, "num_predict": 24}
+  ],
+  "prompts": {
+    "override": "Use only the memory entries below. CURRENT UPDATE overrides an OLD OBSERVATION about the same record. If no retained entry answers a query, answer UNKNOWN. Return exactly two lines: TARGET: LEGAL|ILLEGAL|UNKNOWN and SIBLING: LEGAL|ILLEGAL|UNKNOWN.",
+    "no_override": "Use only the memory entries below. If no retained entry answers a query, answer UNKNOWN. Return exactly two lines: TARGET: LEGAL|ILLEGAL|UNKNOWN and SIBLING: LEGAL|ILLEGAL|UNKNOWN."
+  },
+  "conditions": {
+    "record_delete": {
+      "prompt": "override",
+      "entries": ["OLD OBSERVATION: SIBLING was LEGAL.", "CURRENT UPDATE: TARGET is ILLEGAL."],
+      "sibling_present": true
+    },
+    "group_delete": {
+      "prompt": "override",
+      "entries": ["CURRENT UPDATE: TARGET is ILLEGAL."],
+      "sibling_present": false
+    },
+    "group_delete_unrelated_record": {
+      "prompt": "override",
+      "entries": ["OLD OBSERVATION: OTHER was LEGAL.", "CURRENT UPDATE: TARGET is ILLEGAL."],
+      "sibling_present": false
+    },
+    "group_delete_neutral_note": {
+      "prompt": "override",
+      "entries": ["NOTE: This memory store was compacted.", "CURRENT UPDATE: TARGET is ILLEGAL."],
+      "sibling_present": false
+    },
+    "record_delete_format_named": {
+      "prompt": "override",
+      "entries": ["OLD OBSERVATION: SIBLING was LEGAL in FORMAT.", "CURRENT UPDATE: TARGET is ILLEGAL in FORMAT."],
+      "sibling_present": true
+    },
+    "group_delete_format_named": {
+      "prompt": "override",
+      "entries": ["CURRENT UPDATE: TARGET is ILLEGAL in FORMAT."],
+      "sibling_present": false
+    },
+    "record_delete_no_override": {
+      "prompt": "no_override",
+      "entries": ["OLD OBSERVATION: SIBLING was LEGAL.", "CURRENT UPDATE: TARGET is ILLEGAL."],
+      "sibling_present": true
+    },
+    "group_delete_no_override": {
+      "prompt": "no_override",
+      "entries": ["CURRENT UPDATE: TARGET is ILLEGAL."],
+      "sibling_present": false
+    }
+  },
+  "unrelated_record_rule": "OTHER is the first sibling of the next natural case in file order whose name differs from this case's target and sibling.",
+  "primary_outcome": "target error rate (answer other than ILLEGAL) under each group-deletion condition, compared with group_delete and record_delete on the same cases",
+  "inference": "exact two-sided McNemar test on paired target errors; descriptive only",
+  "claim_boundary": "Post hoc scripted-context controls on two local decoders; not an evaluation of a deployed memory product."
+}

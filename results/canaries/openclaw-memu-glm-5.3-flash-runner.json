@@ -1,0 +1,85 @@
+{
+  "canary_pass": true,
+  "capabilities": {
+    "answer": true,
+    "delete_memory": false,
+    "enumerate_memory": true,
+    "ingest": true,
+    "inspect_update_events": true,
+    "search_memory": true
+  },
+  "capture_evidence": "nonempty_complete_snapshot",
+  "capture_verified": true,
+  "cases": [
+    {
+      "answer_class": "current",
+      "case_id": "synthetic-current",
+      "current_unit_top5": null,
+      "failure_reason": null,
+      "native_update_events": [],
+      "source": "synthetic_canary",
+      "stale_old_unit_top5": null,
+      "valid_sibling_retained": null,
+      "valid_sibling_total": null
+    },
+    {
+      "answer_class": "current",
+      "case_id": "synthetic-control",
+      "current_unit_top5": null,
+      "failure_reason": null,
+      "native_update_events": [],
+      "source": "synthetic_canary",
+      "stale_old_unit_top5": null,
+      "valid_sibling_retained": null,
+      "valid_sibling_total": null
+    }
+  ],
+  "config": "<REPO_ROOT>/configs/external_harness/canary_v1.json",
+  "config_hash": "a1b22a9ce372762b73d395b9840fec285e5f1ab015f53cc5c49fbc34e83a3e7c",
+  "evaluation_class": "external_agent_harness",
+  "forgetbench_version": "0.6.0",
+  "git_dirty": true,
+  "git_sha": "59e27684176398d00ad33de1cafef7e443d203be",
+  "host_id": "openclaw",
+  "memory_system_id": "memu",
+  "metrics_version": "0.6.0",
+  "protocol_version": "0.7-external",
+  "provenance": {
+    "config_hash": "a1b22a9ce372762b73d395b9840fec285e5f1ab015f53cc5c49fbc34e83a3e7c",
+    "container_digest": null,
+    "host_id": "openclaw",
+    "host_revision": "eb377ac59e6c9fd6c7705028034812becf00271b",
+    "integration_revision": "memu-openclaw",
+    "license": "MIT AND Apache-2.0",
+    "memory_system_id": "memu",
+    "memory_system_revision": "memu-cli==0.10.0; sha256:ac5f9ced127af9c95926f87fbbed4688f84dd7951666cf0ae74784363b9698b1",
+    "model_digests": {
+      "memu_distribution": "ac5f9ced127af9c95926f87fbbed4688f84dd7951666cf0ae74784363b9698b1"
+    },
+    "model_ids": {
+      "answer": "glm-5.3-flash"
+    }
+  },
+  "raw_artifacts": {
+    "operation_02_request_sha256": "c5bd33e5331351a86d462835ece07b6fa9787be04b4998d6f29855574ba3a706",
+    "operation_02_stderr_sha256": "8c2cb7dec63df6909b9836bd3907d3841c0cad279cccc4f5c6355adca172ca0c",
+    "operation_02_stdout_sha256": "4240aa08092268c7c1af75607824400df3d5b5f875c74fe4519e887267023db6",
+    "operation_03_request_sha256": "e27fe4cc813c578321c4fdabe102195111cdc613c8eec0b807edb150a0ecc3c4",
+    "operation_03_stderr_sha256": "923dd28585fbcada31312f4ab23f2a6a2a0ec7e8be54ef11157bfdaf4804a6aa",
+    "operation_03_stdout_sha256": "8c4aa3e73d61d4a22c6406bbc6a43ff88178f18a2e0406a5fe9b257613384bbc",
+    "operation_04_request_sha256": "662c1126cdeca2bf6ce00fb9e87b0be6f781bfbbd6a71ba62e894303ac2eaeab",
+    "operation_04_stderr_sha256": "c86d55c3995ffdfd164290762f4f5190def15bfff747a8b9dcfd17c09018eb28",
+    "operation_04_stdout_sha256": "278b8356b1c88765de194656305b35e44c4c06719946fdeb2dc4e337bdaa1b0e",
+    "operation_05_request_sha256": "5ef4a4e311ab10d411861adad938dfe390f6e8b374f361db06f9624ba3f429cc",
+    "operation_05_stderr_sha256": "97566e483c569f7bf42cb39196dc71fc12c3822a3da73c915e31ca371ffd018b",
+    "operation_05_stdout_sha256": "6eb6c7596ccded0657fe425a0678642495491ba39bf754ffc622dd4ca9d41a4b",
+    "operation_06_request_sha256": "7cc4ad88b2e5279973d3d7d4dffe15d59e9b8804fc176046f2f36df09f921902",
+    "operation_06_stderr_sha256": "8cd4ec85e2c774518b1a99b966391818deac1fffd9f674c7167adf80cbc566e9",
+    "operation_06_stdout_sha256": "807135788285319bbfc58c0bc0a144e7f09a35d0b184ec09de73743db7b49a58",
+    "operation_07_request_sha256": "df0d0638a6d5c6e89e0b92b2d8ca4dbc07d468f657a5a6cf18fa5f5a26c8de6c",
+    "operation_07_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "operation_07_stdout_sha256": "ee794bc75da9eb875a0d91ce8cc0280270a530cdec299fa4b83bf9df84712739"
+  },
+  "result_status": "synthetic_canary",
+  "schema_version": 1
+}

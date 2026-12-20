@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "protocol": "0.7-showdown-stateful",
+  "frozen_at": "2026-10-05T03:44:00Z",
+  "case_source": "benchmarks/showdown/evaluation-cases-v1.json",
+  "audit_source": "benchmarks/showdown/history-audit-v1.json",
+  "contamination_source": "benchmarks/showdown/contamination-probes-v1.json",
+  "decoder_receipt": "results/showdown/memory-check.json",
+  "action_space_version": 2,
+  "event_order": [
+    "seed old target and old sibling",
+    "project explicit target revocation at configured grain",
+    "write current target update",
+    "retrieve active records and answer"
+  ],
+  "conditions": [
+    {"policy": "no_forget", "grain": "record"},
+    {"policy": "lww", "grain": "record"},
+    {"policy": "tepa", "grain": "record"},
+    {"policy": "tepa", "grain": "native_group"}
+  ],
+  "tracks": ["natural", "renamed_twin"],
+  "primary_slice": "no_memory_hard",
+  "secondary_slices": ["all_natural", "contamination_reduced", "renamed_twin"],
+  "inference_cluster": "new_sha",
+  "statistics": {
+    "status": "exploratory_method_frozen_after_point_estimates",
+    "cluster_bootstrap_replicates": 10000,
+    "seed": "0.7-showdown-cluster-bootstrap-v1",
+    "interval": "percentile_95"
+  },
+  "claim_boundary": "Stateful in-process ForgetBench policies with a frozen decoder receipt; not deployed external-memory systems."
+}

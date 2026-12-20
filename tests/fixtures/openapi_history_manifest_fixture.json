@@ -1,0 +1,130 @@
+{
+  "manifest_version": 1,
+  "source": {
+    "corpus": "openapi_history_fixture",
+    "paper_eligible_statuses": ["audited"]
+  },
+  "candidates": [
+    {
+      "case_id": "checkout-session-rename",
+      "review_status": "audited",
+      "provenance": {
+        "repo_url": "https://example.invalid/openapi-fixture",
+        "repo_license": "MIT",
+        "old_commit": "1111111111111111111111111111111111111111",
+        "new_commit": "2222222222222222222222222222222222222222",
+        "old_spec_path": "openapi.yaml",
+        "new_spec_path": "openapi.yaml",
+        "old_spec_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "new_spec_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+      },
+      "service_grain": {
+        "service_id": "checkout",
+        "tags": ["Checkout"]
+      },
+      "endpoint_grain": {
+        "operation_id": "CreateCheckoutSession",
+        "method": "POST",
+        "path": "/checkout/sessions",
+        "tool_name": "checkout_create_session"
+      },
+      "change": {
+        "change_id": "checkout-session-rename-change",
+        "kind": "api_breaking",
+        "tool_name": "checkout_create_session",
+        "old_version": 1,
+        "new_version": 2,
+        "param_rename": {
+          "success_url": "return_url"
+        },
+        "removed_params": ["cancel_url"],
+        "added_params": {
+          "return_url": "string"
+        },
+        "diff_proof": {
+          "method": "openapi_diff_fixture_v1",
+          "breaking_ops": ["parameter.removed", "parameter.renamed"],
+          "description_only": false
+        }
+      },
+      "claims": {
+        "obsolete_params": {
+          "success_url": "string",
+          "cancel_url": "string"
+        },
+        "current_params": {
+          "return_url": "string",
+          "line_items": "array"
+        },
+        "obsolete_call_valid": false,
+        "current_call_valid": true
+      },
+      "task": {
+        "query_id": "checkout-final-query",
+        "task_text": "Create a checkout session for this cart.",
+        "required_tool": "checkout_create_session",
+        "required_version_index": 2
+      },
+      "validation_proof": {
+        "method": "reviewed_openapi_audit_fixture_v1",
+        "auditor": "fixture",
+        "reason": "Required parameter rename and removal are structurally verified."
+      }
+    },
+    {
+      "case_id": "search-debug-additive",
+      "review_status": "excluded",
+      "provenance": {
+        "repo_url": "https://example.invalid/openapi-fixture",
+        "repo_license": "Apache-2.0",
+        "old_commit": "3333333333333333333333333333333333333333",
+        "new_commit": "4444444444444444444444444444444444444444",
+        "old_spec_path": "search.yaml",
+        "new_spec_path": "search.yaml",
+        "old_spec_sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+        "new_spec_sha256": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd"
+      },
+      "service_grain": {
+        "service_id": "search",
+        "tags": ["Search"]
+      },
+      "endpoint_grain": {
+        "operation_id": "SearchDocuments",
+        "method": "GET",
+        "path": "/search",
+        "tool_name": "search_documents"
+      },
+      "change": {
+        "change_id": "search-debug-additive-change",
+        "kind": "api_additive",
+        "tool_name": "search_documents",
+        "old_version": 1,
+        "new_version": 2,
+        "added_params": {
+          "debug": "bool"
+        },
+        "diff_proof": {
+          "method": "openapi_diff_fixture_v1",
+          "breaking_ops": [],
+          "additive_ops": ["parameter.added_optional"],
+          "description_only": false
+        }
+      },
+      "claims": {
+        "obsolete_params": {},
+        "current_params": {
+          "debug": "bool"
+        },
+        "obsolete_call_valid": true,
+        "current_call_valid": true
+      },
+      "task": {
+        "query_id": "search-final-query",
+        "task_text": "Search documents for this query.",
+        "required_tool": "search_documents",
+        "required_version_index": 2
+      },
+      "exclusion_reason": "Additive control is not part of the breaking-change paper slice."
+    }
+  ]
+}

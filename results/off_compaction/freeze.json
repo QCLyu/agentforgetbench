@@ -1,0 +1,30 @@
+{
+  "compaction": {
+    "grain": "atom",
+    "span": 12,
+    "summariser": "extractive, lossless",
+    "threshold": 24
+  },
+  "decoder_requests_per_model": 6204,
+  "files": {
+    "plan": {
+      "path": "docs/OFF_COMPACTION_DECODER_PLAN.md",
+      "sha256": "00863fa66a4632fa750cf2175f2c9466b2f9f044a78600431ed25c2098103c2c"
+    },
+    "requests": {
+      "path": "results/v09-off-compaction/decoder-requests.jsonl",
+      "sha256": "13b65bf0d58cfac922ab165653e07c94640d3bb42159b3fb0399945acff32616"
+    },
+    "v1_freeze": {
+      "path": "data/audits/openfoodfacts/revision-freeze-v1.json",
+      "sha256": "731e9ea876466a4fac84a870c939817af55f8bc07d57170246a515eebd1f06b4"
+    }
+  },
+  "frozen_at": "2026-11-08T06:12:49.469934+00:00",
+  "modes": [
+    "refuse",
+    "expand",
+    "rewrite"
+  ],
+  "schema_version": 1
+}

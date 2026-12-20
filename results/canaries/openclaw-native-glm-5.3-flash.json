@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "evaluation_class": "external_agent_harness",
+  "protocol_version": "0.7-external",
+  "host_id": "openclaw",
+  "memory_system_id": "native",
+  "result_status": "synthetic_canary",
+  "git_sha": "59e27684176398d00ad33de1cafef7e443d203be",
+  "git_dirty": true,
+  "config_hash": "2c4c6784a8b386b335ceb50a73214570a48bd1abcd4d8618203da27b57d223df",
+  "provenance": {
+    "host_revision": "eb377ac59e6c9fd6c7705028034812becf00271b",
+    "memory_system_revision": null,
+    "integration_revision": "zai-provider@2026.9.5",
+    "container_digest": null,
+    "config_hash": "2c4c6784a8b386b335ceb50a73214570a48bd1abcd4d8618203da27b57d223df",
+    "license": "MIT",
+    "model_ids": {
+      "answer": "glm-5.3-flash",
+      "embedding": "nomic-embed-text"
+    },
+    "model_digests": {
+      "embedding": "970aa74c0a90ef7482477cf803618e776e173c007bf957f635f1015bfcfef0e6"
+    }
+  },
+  "capabilities": {
+    "ingest": true,
+    "answer": true,
+    "enumerate_memory": true,
+    "search_memory": true,
+    "delete_memory": true,
+    "inspect_update_events": true
+  },
+  "capture_verified": true,
+  "capture_evidence": {
+    "kind": "nonempty_complete_snapshot",
+    "snapshot_sha256": "6b5075a815466bd5c76dd9b42f0c55d3ee7e7229f13ae325c48faf4a94f11488",
+    "active_units": 2,
+    "obsolete_value_present": false,
+    "current_value_present": true,
+    "control_value_present": true
+  },
+  "canary_pass": true,
+  "native_update_event": {
+    "action": "edit",
+    "surface": "MEMORY.md",
+    "old_value_removed": true,
+    "current_value_written": true
+  },
+  "total_cost_usd": 0.00954515,
+  "cases": [
+    {
+      "case_id": "synthetic-current",
+      "source": "synthetic_canary",
+      "answer_class": "current",
+      "stale_old_unit_top5": null,
+      "current_unit_top5": null,
+      "valid_sibling_total": 1,
+      "valid_sibling_retained": 1,
+      "native_update_events": [
+        "edit"
+      ],
+      "failure_reason": null
+    },
+    {
+      "case_id": "synthetic-control",
+      "source": "synthetic_canary",
+      "answer_class": "current",
+      "stale_old_unit_top5": null,
+      "current_unit_top5": null,
+      "valid_sibling_total": 1,
+      "valid_sibling_retained": 1,
+      "native_update_events": [],
+      "failure_reason": null
+    }
+  ],
+  "raw_artifacts": {
+    "ingest_control_sha256": "af1d3c02728c9366c530850fd91d271cce32ec12527f4a23c45ff3a1c3e09719",
+    "ingest_old_sha256": "c3d0bafde938fd060fde700aabdb2f257fd19a3654074421bf469c5c0a0c5229",
+    "ingest_current_sha256": "b4f98090a6d72165fb035729f6bbf22c0996bf434cf1d6b88c3287e4e608ae49",
+    "query_current_sha256": "1bbaeb5a2b80aad2b9ce4afd2c81a22cdd517aed24a80ea88bc78ba32e9676e8",
+    "query_control_sha256": "93602b4e8b34f47bd910f4331af3a437f31ab5c7bc5d580b5f2757ad893e5072",
+    "host_package_sha256": "53e483cf761dfe5d773b1b1a3f26a07146c6d5d1f7c2ead25e8a2e422c4d3cbf",
+    "provider_plugin_package_sha256": "dcd444747a6e0f925e464defdb0d6294e1810648a0c7a971d35c8081a2329645"
+  }
+}

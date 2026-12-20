@@ -1,0 +1,42 @@
+{
+  "world": "longmemeval",
+  "raw_path": "data/raw/longmemeval_s_cleaned.json",
+  "manifest_path": "benchmarks/native/longmemeval_knowledge_updates.json",
+  "include_statuses": ["audited"],
+  "top_k": 5,
+  "capacity": 100000,
+  "answerer": "llm",
+  "granularities": ["token", "episode", "skill"],
+  "action_space_version": 2,
+  "latency_min_support": 5,
+  "oracle_mode": "conservative",
+  "oracle_modes": ["conservative"],
+  "oracle_tau": 1.0,
+  "oracle_costs": {
+    "obsolete_benefit": 1.0,
+    "valid": 1.0,
+    "unlabeled": 1.0,
+    "action": 0.0
+  },
+  "policies": ["no_forget", "keyed_revoke", "oracle"],
+  "seeds": [0],
+  "expected_audited_cases": 37,
+  "expected_cells": 9,
+  "expected_logical_responses": 333,
+  "result_status": "clean_descriptive_secondary",
+  "cache_dir": "results/v06-qwen-longmemeval/cache",
+  "model_revision": {
+    "provider": "ollama",
+    "model": "qwen3.5:9b",
+    "ollama_id": "6488c96fa5fa",
+    "blob_sha256": "dec52a44569a2a25341c4e4d3fee25846eed4f6f0b936278e3a3c900bb99d37c",
+    "modelfile_sha256": "a24c4d19faae5711024586516710097d36846b5e5375d83e256e6490ce698faa"
+  },
+  "decoder_config": {
+    "temperature": 0,
+    "max_tokens": 96,
+    "reasoning_effort": "none",
+    "cache": "content_addressed",
+    "cache_key_fields": ["model", "base_url", "system_prompt", "reasoning_mode", "user_prompt"]
+  }
+}

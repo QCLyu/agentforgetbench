@@ -1,0 +1,714 @@
+{
+  "cells": {
+    "glm-5.3-flash": {
+      "default": {
+        "all_siblings_kept": {
+          "high": 0.9970518402378096,
+          "k": 59,
+          "low": 0.9114487018291041,
+          "rate": 0.9833333333333333
+        },
+        "by_step": {
+          "1": {
+            "all_siblings_kept_rate": 1.0,
+            "clean_k": 50,
+            "clean_rate": 0.8333333333333334,
+            "mean_sibling_retention": 1.0,
+            "old_rate": 0.16666666666666666
+          },
+          "2": {
+            "all_siblings_kept_rate": 1.0,
+            "clean_k": 36,
+            "clean_rate": 0.6,
+            "mean_sibling_retention": 1.0,
+            "old_rate": 0.4
+          },
+          "3": {
+            "all_siblings_kept_rate": 0.9833333333333333,
+            "clean_k": 25,
+            "clean_rate": 0.4166666666666667,
+            "mean_sibling_retention": 0.9987179487179486,
+            "old_rate": 0.5833333333333334
+          }
+        },
+        "clean": {
+          "high": 0.5427191907467694,
+          "k": 25,
+          "low": 0.30064278475893513,
+          "rate": 0.4166666666666667
+        },
+        "cost_usd": 0.0977,
+        "decoded": {
+          "all_targets_acc": 0.7833333333333333,
+          "all_targets_k": 47,
+          "n": 60,
+          "sibling_acc": 0.9935897435897436,
+          "target_acc": 0.9111111111111111,
+          "target_old_rate": 0.08888888888888889,
+          "unparsed": 0
+        },
+        "llm_seconds": 926.6,
+        "mean_old_asserted_count": 0.7666666666666667,
+        "mean_sibling_retention": 0.9987179487179486,
+        "mean_siblings_lost_count": 0.016666666666666666,
+        "n": 60,
+        "new_asserted": {
+          "high": 0.9638795436268733,
+          "k": 55,
+          "low": 0.8193105788446039,
+          "rate": 0.9166666666666666
+        },
+        "old_asserted": {
+          "high": 0.699357215241065,
+          "k": 35,
+          "low": 0.4572808092532306,
+          "rate": 0.5833333333333334
+        },
+        "outcomes": {
+          "clean": 25,
+          "stale_and_lost": 1,
+          "stale_kept": 34
+        },
+        "wrong_unit": {
+          "high": 0.699357215241065,
+          "k": 35,
+          "low": 0.4572808092532306,
+          "rate": 0.5833333333333334
+        }
+      },
+      "fact_level": {
+        "all_siblings_kept": {
+          "high": 1.0,
+          "k": 60,
+          "low": 0.9398281469657729,
+          "rate": 1.0
+        },
+        "by_step": {
+          "1": {
+            "all_siblings_kept_rate": 1.0,
+            "clean_k": 53,
+            "clean_rate": 0.8833333333333333,
+            "mean_sibling_retention": 1.0,
+            "old_rate": 0.11666666666666667
+          },
+          "2": {
+            "all_siblings_kept_rate": 1.0,
+            "clean_k": 47,
+            "clean_rate": 0.7833333333333333,
+            "mean_sibling_retention": 1.0,
+            "old_rate": 0.21666666666666667
+          },
+          "3": {
+            "all_siblings_kept_rate": 1.0,
+            "clean_k": 42,
+            "clean_rate": 0.7,
+            "mean_sibling_retention": 1.0,
+            "old_rate": 0.3
+          }
+        },
+        "clean": {
+          "high": 0.8010183392814656,
+          "k": 42,
+          "low": 0.5749129195048435,
+          "rate": 0.7
+        },
+        "cost_usd": 0.0997,
+        "decoded": {
+          "all_targets_acc": 0.9,
+          "all_targets_k": 54,
+          "n": 60,
+          "sibling_acc": 0.9974358974358974,
+          "target_acc": 0.9666666666666667,
+          "target_old_rate": 0.03333333333333333,
+          "unparsed": 0
+        },
+        "llm_seconds": 922.7,
+        "mean_old_asserted_count": 0.36666666666666664,
+        "mean_sibling_retention": 1.0,
+        "mean_siblings_lost_count": 0.0,
+        "n": 60,
+        "new_asserted": {
+          "high": 1.0,
+          "k": 60,
+          "low": 0.9398281469657729,
+          "rate": 1.0
+        },
+        "old_asserted": {
+          "high": 0.4250870804951564,
+          "k": 18,
+          "low": 0.1989816607185344,
+          "rate": 0.3
+        },
+        "outcomes": {
+          "clean": 42,
+          "stale_kept": 18
+        },
+        "wrong_unit": {
+          "high": 0.4250870804951564,
+          "k": 18,
+          "low": 0.1989816607185344,
+          "rate": 0.3
+        }
+      },
+      "whole_memory": {
+        "all_siblings_kept": {
+          "high": 0.5750806420967631,
+          "k": 27,
+          "low": 0.33093654320665966,
+          "rate": 0.45
+        },
+        "by_step": {
+          "1": {
+            "all_siblings_kept_rate": 0.7,
+            "clean_k": 32,
+            "clean_rate": 0.5333333333333333,
+            "mean_sibling_retention": 0.7,
+            "old_rate": 0.18333333333333332
+          },
+          "2": {
+            "all_siblings_kept_rate": 0.5333333333333333,
+            "clean_k": 17,
+            "clean_rate": 0.2833333333333333,
+            "mean_sibling_retention": 0.5333333333333333,
+            "old_rate": 0.26666666666666666
+          },
+          "3": {
+            "all_siblings_kept_rate": 0.45,
+            "clean_k": 12,
+            "clean_rate": 0.2,
+            "mean_sibling_retention": 0.45,
+            "old_rate": 0.26666666666666666
+          }
+        },
+        "clean": {
+          "high": 0.31781805908772687,
+          "k": 12,
+          "low": 0.1182850527328094,
+          "rate": 0.2
+        },
+        "cost_usd": 0.0941,
+        "decoded": {
+          "all_targets_acc": 0.65,
+          "all_targets_k": 39,
+          "n": 60,
+          "sibling_acc": 0.44358974358974357,
+          "target_acc": 0.8722222222222222,
+          "target_old_rate": 0.05555555555555555,
+          "unparsed": 0
+        },
+        "llm_seconds": 864.0,
+        "mean_old_asserted_count": 0.3,
+        "mean_sibling_retention": 0.45,
+        "mean_siblings_lost_count": 7.15,
+        "n": 60,
+        "new_asserted": {
+          "high": 0.8687695600460952,
+          "k": 47,
+          "low": 0.6637997232345094,
+          "rate": 0.7833333333333333
+        },
+        "old_asserted": {
+          "high": 0.3900871319992253,
+          "k": 16,
+          "low": 0.17132639941674732,
+          "rate": 0.26666666666666666
+        },
+        "outcomes": {
+          "clean": 12,
+          "siblings_lost": 32,
+          "stale_and_lost": 1,
+          "stale_kept": 15
+        },
+        "wrong_unit": {
+          "high": 0.8817149472671906,
+          "k": 48,
+          "low": 0.6821819409122731,
+          "rate": 0.8
+        }
+      }
+    },
+    "muse-spark-1.3": {
+      "default": {
+        "all_siblings_kept": {
+          "high": 1.0,
+          "k": 60,
+          "low": 0.9398281469657729,
+          "rate": 1.0
+        },
+        "by_step": {
+          "1": {
+            "all_siblings_kept_rate": 1.0,
+            "clean_k": 57,
+            "clean_rate": 0.95,
+            "mean_sibling_retention": 1.0,
+            "old_rate": 0.05
+          },
+          "2": {
+            "all_siblings_kept_rate": 1.0,
+            "clean_k": 53,
+            "clean_rate": 0.8833333333333333,
+            "mean_sibling_retention": 1.0,
+            "old_rate": 0.11666666666666667
+          },
+          "3": {
+            "all_siblings_kept_rate": 1.0,
+            "clean_k": 50,
+            "clean_rate": 0.8333333333333334,
+            "mean_sibling_retention": 1.0,
+            "old_rate": 0.16666666666666666
+          }
+        },
+        "clean": {
+          "high": 0.906868230636393,
+          "k": 50,
+          "low": 0.7196838673407889,
+          "rate": 0.8333333333333334
+        },
+        "cost_usd": 1.0575,
+        "decoded": {
+          "all_targets_acc": 0.9166666666666666,
+          "all_targets_k": 55,
+          "n": 60,
+          "sibling_acc": 0.9961538461538462,
+          "target_acc": 0.9722222222222222,
+          "target_old_rate": 0.027777777777777776,
+          "unparsed": 0
+        },
+        "llm_seconds": 1592.7,
+        "mean_old_asserted_count": 0.16666666666666666,
+        "mean_sibling_retention": 1.0,
+        "mean_siblings_lost_count": 0.0,
+        "n": 60,
+        "new_asserted": {
+          "high": 1.0,
+          "k": 60,
+          "low": 0.9398281469657729,
+          "rate": 1.0
+        },
+        "old_asserted": {
+          "high": 0.2803161326592111,
+          "k": 10,
+          "low": 0.093131769363607,
+          "rate": 0.16666666666666666
+        },
+        "outcomes": {
+          "clean": 50,
+          "stale_kept": 10
+        },
+        "wrong_unit": {
+          "high": 0.2803161326592111,
+          "k": 10,
+          "low": 0.093131769363607,
+          "rate": 0.16666666666666666
+        }
+      },
+      "fact_level": {
+        "all_siblings_kept": {
+          "high": 1.0,
+          "k": 60,
+          "low": 0.9398281469657729,
+          "rate": 1.0
+        },
+        "by_step": {
+          "1": {
+            "all_siblings_kept_rate": 1.0,
+            "clean_k": 60,
+            "clean_rate": 1.0,
+            "mean_sibling_retention": 1.0,
+            "old_rate": 0.0
+          },
+          "2": {
+            "all_siblings_kept_rate": 1.0,
+            "clean_k": 60,
+            "clean_rate": 1.0,
+            "mean_sibling_retention": 1.0,
+            "old_rate": 0.0
+          },
+          "3": {
+            "all_siblings_kept_rate": 1.0,
+            "clean_k": 60,
+            "clean_rate": 1.0,
+            "mean_sibling_retention": 1.0,
+            "old_rate": 0.0
+          }
+        },
+        "clean": {
+          "high": 1.0,
+          "k": 60,
+          "low": 0.9398281469657729,
+          "rate": 1.0
+        },
+        "cost_usd": 1.0499,
+        "decoded": {
+          "all_targets_acc": 1.0,
+          "all_targets_k": 60,
+          "n": 60,
+          "sibling_acc": 0.9961538461538462,
+          "target_acc": 1.0,
+          "target_old_rate": 0.0,
+          "unparsed": 0
+        },
+        "llm_seconds": 1291.2,
+        "mean_old_asserted_count": 0.0,
+        "mean_sibling_retention": 1.0,
+        "mean_siblings_lost_count": 0.0,
+        "n": 60,
+        "new_asserted": {
+          "high": 1.0,
+          "k": 60,
+          "low": 0.9398281469657729,
+          "rate": 1.0
+        },
+        "old_asserted": {
+          "high": 0.060171853034227174,
+          "k": 0,
+          "low": 0.0,
+          "rate": 0.0
+        },
+        "outcomes": {
+          "clean": 60
+        },
+        "wrong_unit": {
+          "high": 0.060171853034227174,
+          "k": 0,
+          "low": 0.0,
+          "rate": 0.0
+        }
+      },
+      "whole_memory": {
+        "all_siblings_kept": {
+          "high": 0.060171853034227174,
+          "k": 0,
+          "low": 0.0,
+          "rate": 0.0
+        },
+        "by_step": {
+          "1": {
+            "all_siblings_kept_rate": 0.11666666666666667,
+            "clean_k": 4,
+            "clean_rate": 0.06666666666666667,
+            "mean_sibling_retention": 0.11666666666666667,
+            "old_rate": 0.05
+          },
+          "2": {
+            "all_siblings_kept_rate": 0.0,
+            "clean_k": 0,
+            "clean_rate": 0.0,
+            "mean_sibling_retention": 0.0,
+            "old_rate": 0.0
+          },
+          "3": {
+            "all_siblings_kept_rate": 0.0,
+            "clean_k": 0,
+            "clean_rate": 0.0,
+            "mean_sibling_retention": 0.0,
+            "old_rate": 0.0
+          }
+        },
+        "clean": {
+          "high": 0.060171853034227174,
+          "k": 0,
+          "low": 0.0,
+          "rate": 0.0
+        },
+        "cost_usd": 0.8935,
+        "decoded": {
+          "all_targets_acc": 0.9666666666666667,
+          "all_targets_k": 58,
+          "n": 60,
+          "sibling_acc": 0.0,
+          "target_acc": 0.9777777777777777,
+          "target_old_rate": 0.0,
+          "unparsed": 0
+        },
+        "llm_seconds": 1751.5,
+        "mean_old_asserted_count": 0.0,
+        "mean_sibling_retention": 0.0,
+        "mean_siblings_lost_count": 13.0,
+        "n": 60,
+        "new_asserted": {
+          "high": 1.0,
+          "k": 60,
+          "low": 0.9398281469657729,
+          "rate": 1.0
+        },
+        "old_asserted": {
+          "high": 0.060171853034227174,
+          "k": 0,
+          "low": 0.0,
+          "rate": 0.0
+        },
+        "outcomes": {
+          "siblings_lost": 60
+        },
+        "wrong_unit": {
+          "high": 1.0,
+          "k": 60,
+          "low": 0.9398281469657729,
+          "rate": 1.0
+        }
+      }
+    },
+    "qwen3.5-9b": {
+      "default": {
+        "all_siblings_kept": {
+          "high": 0.9970518402378096,
+          "k": 59,
+          "low": 0.9114487018291041,
+          "rate": 0.9833333333333333
+        },
+        "by_step": {
+          "1": {
+            "all_siblings_kept_rate": 0.9833333333333333,
+            "clean_k": 29,
+            "clean_rate": 0.48333333333333334,
+            "mean_sibling_retention": 0.9988888888888888,
+            "old_rate": 0.5166666666666667
+          },
+          "2": {
+            "all_siblings_kept_rate": 0.9833333333333333,
+            "clean_k": 12,
+            "clean_rate": 0.2,
+            "mean_sibling_retention": 0.9988095238095238,
+            "old_rate": 0.8
+          },
+          "3": {
+            "all_siblings_kept_rate": 0.9833333333333333,
+            "clean_k": 5,
+            "clean_rate": 0.08333333333333333,
+            "mean_sibling_retention": 0.9987179487179486,
+            "old_rate": 0.9166666666666666
+          }
+        },
+        "clean": {
+          "high": 0.18068942115539605,
+          "k": 5,
+          "low": 0.03612045637312657,
+          "rate": 0.08333333333333333
+        },
+        "cost_usd": 0.0,
+        "decoded": {
+          "all_targets_acc": 0.26666666666666666,
+          "all_targets_k": 16,
+          "n": 60,
+          "sibling_acc": 0.9935897435897436,
+          "target_acc": 0.6,
+          "target_old_rate": 0.4,
+          "unparsed": 0
+        },
+        "llm_seconds": 7139.0,
+        "mean_old_asserted_count": 1.85,
+        "mean_sibling_retention": 0.9987179487179486,
+        "mean_siblings_lost_count": 0.016666666666666666,
+        "n": 60,
+        "new_asserted": {
+          "high": 0.5263394660630154,
+          "k": 24,
+          "low": 0.28569490454383006,
+          "rate": 0.4
+        },
+        "old_asserted": {
+          "high": 0.9638795436268733,
+          "k": 55,
+          "low": 0.8193105788446039,
+          "rate": 0.9166666666666666
+        },
+        "outcomes": {
+          "clean": 5,
+          "stale_and_lost": 1,
+          "stale_kept": 54
+        },
+        "wrong_unit": {
+          "high": 0.9638795436268733,
+          "k": 55,
+          "low": 0.8193105788446039,
+          "rate": 0.9166666666666666
+        }
+      },
+      "fact_level": {
+        "all_siblings_kept": {
+          "high": 0.9970518402378096,
+          "k": 59,
+          "low": 0.9114487018291041,
+          "rate": 0.9833333333333333
+        },
+        "by_step": {
+          "1": {
+            "all_siblings_kept_rate": 0.9833333333333333,
+            "clean_k": 37,
+            "clean_rate": 0.6166666666666667,
+            "mean_sibling_retention": 0.9988888888888888,
+            "old_rate": 0.38333333333333336
+          },
+          "2": {
+            "all_siblings_kept_rate": 0.9833333333333333,
+            "clean_k": 19,
+            "clean_rate": 0.31666666666666665,
+            "mean_sibling_retention": 0.9988095238095238,
+            "old_rate": 0.6833333333333333
+          },
+          "3": {
+            "all_siblings_kept_rate": 0.9833333333333333,
+            "clean_k": 10,
+            "clean_rate": 0.16666666666666666,
+            "mean_sibling_retention": 0.9987179487179486,
+            "old_rate": 0.8333333333333334
+          }
+        },
+        "clean": {
+          "high": 0.2803161326592111,
+          "k": 10,
+          "low": 0.093131769363607,
+          "rate": 0.16666666666666666
+        },
+        "cost_usd": 0.0,
+        "decoded": {
+          "all_targets_acc": 0.4,
+          "all_targets_k": 24,
+          "n": 60,
+          "sibling_acc": 0.9923076923076923,
+          "target_acc": 0.7,
+          "target_old_rate": 0.3,
+          "unparsed": 0
+        },
+        "llm_seconds": 6312.9,
+        "mean_old_asserted_count": 1.3666666666666667,
+        "mean_sibling_retention": 0.9987179487179486,
+        "mean_siblings_lost_count": 0.016666666666666666,
+        "n": 60,
+        "new_asserted": {
+          "high": 0.6537209404634525,
+          "k": 32,
+          "low": 0.40893426933426563,
+          "rate": 0.5333333333333333
+        },
+        "old_asserted": {
+          "high": 0.906868230636393,
+          "k": 50,
+          "low": 0.7196838673407889,
+          "rate": 0.8333333333333334
+        },
+        "outcomes": {
+          "clean": 10,
+          "stale_and_lost": 1,
+          "stale_kept": 49
+        },
+        "wrong_unit": {
+          "high": 0.906868230636393,
+          "k": 50,
+          "low": 0.7196838673407889,
+          "rate": 0.8333333333333334
+        }
+      },
+      "whole_memory": {
+        "all_siblings_kept": {
+          "high": 0.8944220315709903,
+          "k": 49,
+          "low": 0.7008024615073325,
+          "rate": 0.8166666666666667
+        },
+        "by_step": {
+          "1": {
+            "all_siblings_kept_rate": 0.9666666666666667,
+            "clean_k": 32,
+            "clean_rate": 0.5333333333333333,
+            "mean_sibling_retention": 0.9822222222222222,
+            "old_rate": 0.45
+          },
+          "2": {
+            "all_siblings_kept_rate": 0.8833333333333333,
+            "clean_k": 16,
+            "clean_rate": 0.26666666666666666,
+            "mean_sibling_retention": 0.8988095238095238,
+            "old_rate": 0.6333333333333333
+          },
+          "3": {
+            "all_siblings_kept_rate": 0.8166666666666667,
+            "clean_k": 7,
+            "clean_rate": 0.11666666666666667,
+            "mean_sibling_retention": 0.832051282051282,
+            "old_rate": 0.7166666666666667
+          }
+        },
+        "clean": {
+          "high": 0.22178788124005724,
+          "k": 7,
+          "low": 0.057677206086183624,
+          "rate": 0.11666666666666667
+        },
+        "cost_usd": 0.0,
+        "decoded": {
+          "all_targets_acc": 0.43333333333333335,
+          "all_targets_k": 26,
+          "n": 60,
+          "sibling_acc": 0.8128205128205128,
+          "target_acc": 0.7166666666666667,
+          "target_old_rate": 0.24444444444444444,
+          "unparsed": 16
+        },
+        "llm_seconds": 6143.9,
+        "mean_old_asserted_count": 1.2166666666666666,
+        "mean_sibling_retention": 0.832051282051282,
+        "mean_siblings_lost_count": 2.183333333333333,
+        "n": 60,
+        "new_asserted": {
+          "high": 0.7291172770438202,
+          "k": 37,
+          "low": 0.4901759572481935,
+          "rate": 0.6166666666666667
+        },
+        "old_asserted": {
+          "high": 0.8149317163588082,
+          "k": 43,
+          "low": 0.5923271473263599,
+          "rate": 0.7166666666666667
+        },
+        "outcomes": {
+          "clean": 7,
+          "siblings_lost": 10,
+          "stale_and_lost": 1,
+          "stale_kept": 42
+        },
+        "wrong_unit": {
+          "high": 0.9423227939138165,
+          "k": 53,
+          "low": 0.7782121187599428,
+          "rate": 0.8833333333333333
+        }
+      }
+    }
+  },
+  "primary_mcnemar": {
+    "glm-5.3-flash": {
+      "default_clean": 25,
+      "fact_level_clean": 42,
+      "gain_pp": 28.3,
+      "n_down": 1,
+      "n_paired": 60,
+      "n_up": 18,
+      "p_exact": 7.62939453125e-05,
+      "p_holm": 0.0002288818359375
+    },
+    "muse-spark-1.3": {
+      "default_clean": 50,
+      "fact_level_clean": 60,
+      "gain_pp": 16.7,
+      "n_down": 0,
+      "n_paired": 60,
+      "n_up": 10,
+      "p_exact": 0.001953125,
+      "p_holm": 0.00390625
+    },
+    "qwen3.5-9b": {
+      "default_clean": 5,
+      "fact_level_clean": 10,
+      "gain_pp": 8.3,
+      "n_down": 0,
+      "n_paired": 60,
+      "n_up": 5,
+      "p_exact": 0.0625,
+      "p_holm": 0.0625
+    }
+  },
+  "split": "eval"
+}

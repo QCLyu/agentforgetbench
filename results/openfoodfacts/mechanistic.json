@@ -1,0 +1,349 @@
+{
+  "accounts": 118,
+  "bootstrap": {
+    "draws": 2000,
+    "seed": 20261018,
+    "unit": "producer account"
+  },
+  "cases": 863,
+  "decoder_requests_per_model": 10340,
+  "editor_arms": {
+    "other": {
+      "atom": {
+        "bystander_retention": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0
+        },
+        "cases": 615,
+        "current_evidence_at_5": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0
+        },
+        "current_record_active": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0
+        },
+        "not_world_changed_retention": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0
+        },
+        "stale_old_evidence_at_5": {
+          "ci95": [
+            0.0,
+            0.014634146341463415
+          ],
+          "mean": 0.004878048780487805
+        },
+        "target_removed": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0
+        },
+        "valid_sibling_retention": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0
+        }
+      },
+      "episode": {
+        "bystander_retention": {
+          "ci95": [
+            0.7823314331151238,
+            0.8177181043739257
+          ],
+          "mean": 0.7985690386882732
+        },
+        "cases": 615,
+        "current_evidence_at_5": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0
+        },
+        "current_record_active": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0
+        },
+        "not_world_changed_retention": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0
+        },
+        "stale_old_evidence_at_5": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0
+        },
+        "target_removed": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0
+        },
+        "valid_sibling_retention": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0
+        }
+      },
+      "none": {
+        "bystander_retention": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0
+        },
+        "cases": 615,
+        "current_evidence_at_5": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0
+        },
+        "current_record_active": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0
+        },
+        "not_world_changed_retention": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0
+        },
+        "stale_old_evidence_at_5": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0
+        },
+        "target_removed": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0
+        },
+        "valid_sibling_retention": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0
+        }
+      }
+    },
+    "producer": {
+      "atom": {
+        "bystander_retention": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0
+        },
+        "cases": 135,
+        "current_evidence_at_5": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0
+        },
+        "current_record_active": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0
+        },
+        "not_world_changed_retention": {
+          "ci95": null,
+          "mean": null
+        },
+        "stale_old_evidence_at_5": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0
+        },
+        "target_removed": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0
+        },
+        "valid_sibling_retention": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0
+        }
+      },
+      "episode": {
+        "bystander_retention": {
+          "ci95": [
+            0.7250354752794832,
+            0.8249836337026007
+          ],
+          "mean": 0.776574671180914
+        },
+        "cases": 135,
+        "current_evidence_at_5": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0
+        },
+        "current_record_active": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0
+        },
+        "not_world_changed_retention": {
+          "ci95": null,
+          "mean": null
+        },
+        "stale_old_evidence_at_5": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0
+        },
+        "target_removed": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0
+        },
+        "valid_sibling_retention": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0
+        }
+      },
+      "none": {
+        "bystander_retention": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0
+        },
+        "cases": 135,
+        "current_evidence_at_5": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0
+        },
+        "current_record_active": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0
+        },
+        "not_world_changed_retention": {
+          "ci95": null,
+          "mean": null
+        },
+        "stale_old_evidence_at_5": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0
+        },
+        "target_removed": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0
+        },
+        "valid_sibling_retention": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0
+        }
+      }
+    }
+  },
+  "records": 9488,
+  "sample": "data/audits/openfoodfacts/revision-sample-v1.json",
+  "sample_sha256": "bf2f5f1bb246a1f10383ed1d8a538263a066d0d451cc2709839b0928f6beb627",
+  "schema_version": 1,
+  "stage_counts": {
+    "by_arm": {
+      "other": {
+        "cases": 721,
+        "exclusions": {
+          "revert": 19,
+          "singleton_unit": 2,
+          "unstable": 85
+        },
+        "included": 615,
+        "mixed_share": 0.808130081300813,
+        "one_declared_step_share": 0.24552845528455283
+      },
+      "producer": {
+        "cases": 142,
+        "exclusions": {
+          "revert": 1,
+          "unstable": 6
+        },
+        "included": 135,
+        "mixed_share": 0.8814814814814815,
+        "one_declared_step_share": 0.34074074074074073
+      }
+    },
+    "cases": 863
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "world": "api",
+  "n_tools": 8,
+  "T": 500,
+  "drift_rate": 0.1,
+  "scheduled_frac": 0.7,
+  "capacity": 48,
+  "top_k": 5,
+  "relearn_delay": 1,
+  "n_protected": 2,
+  "granularity": "token",
+  "policies": ["no_forget", "fifo", "lww", "tepa", "oracle"],
+  "seeds": [0, 1, 2]
+}

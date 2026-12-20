@@ -1,0 +1,66 @@
+{
+  "schema_version": 2,
+  "protocol": "0.8-openfoodfacts-revisions",
+  "source": {
+    "dataset": "openfoodfacts/product-database",
+    "file": "food.parquet",
+    "license": "ODbL-1.0",
+    "revision_api": "https://world.openfoodfacts.org/api/v2/product/{code}.json?rev={rev}",
+    "snapshots": {
+      "t0": {
+        "date": "2026-04-01",
+        "revision": "bcbae639638a0c9e9045387ee8e753fba27e9d0d"
+      },
+      "stability": {
+        "date": "2026-10-03",
+        "revision": "1c53cd1b1750632acd9135012ce6695f3ea236c9"
+      },
+      "t1": {
+        "date": "2026-10-17",
+        "revision": "803f01305a4c302b862f78bef880c4101a3f76ea"
+      }
+    }
+  },
+  "units": {
+    "atom": "one per-100 g nutrient field of one product",
+    "bundle": "what one revision wrote to the nutrient panel: the full panel at the baseline revision, the changed or added fields at each later revision",
+    "group": "none: the owning producer account attributes products but does not co-invalidate them"
+  },
+  "pool": {
+    "owner": "producer-platform account (owner org-*) identical at all three snapshots",
+    "products": "not obsolete at t1, at least two revisions between t0 and t1, and a shared-field value difference between t0 and t1 in any of fat, saturated-fat, sugars, salt, proteins, fiber"
+  },
+  "crawl": {
+    "panel": ["fat", "saturated-fat", "carbohydrates", "sugars", "fiber", "proteins", "salt"],
+    "panel_signature": "value, modifier and unit of each panel field",
+    "change_revisions": "bisection between t0 and t1 revisions on the panel signature",
+    "min_interval_seconds": 4.0,
+    "throttled_pause_seconds": 60
+  },
+  "taxonomy": {
+    "world_change": "target",
+    "correction": "target; persisting revisions are targets whatever their class, which the label audit measures",
+    "schema_change": "a removed field's last record is not-world-changed, never still-valid"
+  },
+  "case_rules": {
+    "value_change": "units canonicalised; exact no-ops dropped; no magnitude threshold",
+    "editor_arms": {
+      "producer": "editor equals the owning org account (headline arm)",
+      "other": "any other named editor (contrast arm)",
+      "bot": "editor name matches bot or robot (excluded)",
+      "unknown": "no editor or openfoodfacts-contributors (excluded)"
+    },
+    "stability_days": 14,
+    "revert": "excluded when the new value restores an earlier value of the field",
+    "min_unit_size": 2,
+    "still_valid": "sibling record untouched through t1",
+    "mixedness": "recorded, not filtered"
+  },
+  "sampling": {
+    "seed": "forgetbench-off-sample-v1",
+    "unit": "producer account",
+    "order": "round-robin over accounts, products in SHA-256 rank of seed and barcode",
+    "per_owner_stop": 8,
+    "min_baseline_fields": 5
+  }
+}

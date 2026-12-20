@@ -1,0 +1,11 @@
+diff --git a/mcp_server/src/services/factories.py b/mcp_server/src/services/factories.py
+--- a/mcp_server/src/services/factories.py
++++ b/mcp_server/src/services/factories.py
+@@ -167,7 +167,6 @@ class LLMClientFactory:
+                     return OpenAIGenericClient(
+                         config=llm_config,
+                         max_tokens=config.max_tokens,
+-                        structured_output_mode=config.structured_output_mode,
+                     )
+                 else:
+                     # Use OpenAIClient for official OpenAI API (supports Responses API).

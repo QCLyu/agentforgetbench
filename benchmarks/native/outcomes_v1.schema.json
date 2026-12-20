@@ -1,0 +1,73 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://forgetbench.local/native-ontology/outcomes-v1.schema.json",
+  "title": "ForgetBench native-ontology paired outcomes",
+  "type": "object",
+  "required": ["schema_version", "full_pool_size", "records"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "full_pool_size": {"const": 157},
+    "records": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/record"}
+    }
+  },
+  "additionalProperties": true,
+  "$defs": {
+    "condition": {
+      "type": "object",
+      "required": [
+        "answer_class",
+        "valid_sibling_total",
+        "valid_sibling_retained"
+      ],
+      "properties": {
+        "answer_class": {
+          "enum": ["current", "stale", "abstention", "other", "missing"]
+        },
+        "valid_sibling_total": {"type": ["integer", "null"], "minimum": 0},
+        "valid_sibling_retained": {"type": ["integer", "null"], "minimum": 0},
+        "old_unit_removed": {"type": ["boolean", "null"]},
+        "current_unit_retained": {"type": ["boolean", "null"]},
+        "stale_old_unit_top5": {"type": ["boolean", "null"]},
+        "current_unit_top5": {"type": ["boolean", "null"]},
+        "all_native_units_removed": {"type": ["integer", "null"], "minimum": 0},
+        "truth_valid_units_removed": {"type": ["integer", "null"], "minimum": 0},
+        "obsolete_units_removed": {"type": ["integer", "null"], "minimum": 0},
+        "unclassified_units_removed": {"type": ["integer", "null"], "minimum": 0},
+        "failure_reason": {"type": ["string", "null"]}
+      },
+      "additionalProperties": true
+    },
+    "record": {
+      "type": "object",
+      "required": ["id", "system", "source", "primary_eligible"],
+      "properties": {
+        "id": {"type": "string", "minLength": 1},
+        "system": {"enum": ["graphiti", "memmachine"]},
+        "source": {"enum": ["convomem", "longmemeval"]},
+        "primary_eligible": {"type": "boolean"},
+        "eligibility_reason": {"type": "string"},
+        "conditions": {
+          "type": "object",
+          "required": ["narrow", "coarse"],
+          "properties": {
+            "narrow": {"$ref": "#/$defs/condition"},
+            "coarse": {"$ref": "#/$defs/condition"}
+          },
+          "additionalProperties": false
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {"primary_eligible": {"const": true}},
+            "required": ["primary_eligible"]
+          },
+          "then": {"required": ["conditions"]}
+        }
+      ],
+      "additionalProperties": true
+    }
+  }
+}

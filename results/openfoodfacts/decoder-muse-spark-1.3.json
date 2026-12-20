@@ -1,0 +1,6408 @@
+{
+  "all_cases": {
+    "accounts": 109,
+    "cells": {
+      "other | current_state_oracle | bystander": {
+        "abstain": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "current": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "rate": 1.0
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            1.0,
+            1.0
+          ],
+          "clusters": 59,
+          "cr2": {
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "df": 12.828288279583818,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 1.0,
+          "equal_cluster_weight_mean": 1.0,
+          "icc": null,
+          "largest_cluster_share": 0.22105263157894736,
+          "leave_one_cluster_out_range": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0,
+          "n": 570,
+          "n_eff": null,
+          "naive_ci95": [
+            0.993305714040619,
+            1.0
+          ]
+        },
+        "n": 570,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "other | current_state_oracle | target": {
+        "abstain": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "current": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "rate": 1.0
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            1.0,
+            1.0
+          ],
+          "clusters": 97,
+          "cr2": {
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "df": 15.014217983331536,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 1.0,
+          "equal_cluster_weight_mean": 1.0,
+          "icc": null,
+          "largest_cluster_share": 0.2048780487804878,
+          "leave_one_cluster_out_range": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0,
+          "n": 615,
+          "n_eff": null,
+          "naive_ci95": [
+            0.9937924992484914,
+            1.0
+          ]
+        },
+        "n": 615,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "other | current_state_oracle | valid_sibling": {
+        "abstain": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "current": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "rate": 1.0
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            1.0,
+            1.0
+          ],
+          "clusters": 88,
+          "cr2": {
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "df": 15.2070941153271,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 1.0,
+          "equal_cluster_weight_mean": 1.0,
+          "icc": null,
+          "largest_cluster_share": 0.19718309859154928,
+          "leave_one_cluster_out_range": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0,
+          "n": 497,
+          "n_eff": null,
+          "naive_ci95": [
+            0.9923299903531562,
+            1.0000000000000002
+          ]
+        },
+        "n": 497,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "other | memory/atom | bystander": {
+        "abstain": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "current": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "rate": 1.0
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            1.0,
+            1.0
+          ],
+          "clusters": 59,
+          "cr2": {
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "df": 12.828288279583818,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 1.0,
+          "equal_cluster_weight_mean": 1.0,
+          "icc": null,
+          "largest_cluster_share": 0.22105263157894736,
+          "leave_one_cluster_out_range": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0,
+          "n": 570,
+          "n_eff": null,
+          "naive_ci95": [
+            0.993305714040619,
+            1.0
+          ]
+        },
+        "n": 570,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "other | memory/atom | target": {
+        "abstain": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "current": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "rate": 1.0
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            1.0,
+            1.0
+          ],
+          "clusters": 97,
+          "cr2": {
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "df": 15.014217983331536,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 1.0,
+          "equal_cluster_weight_mean": 1.0,
+          "icc": null,
+          "largest_cluster_share": 0.2048780487804878,
+          "leave_one_cluster_out_range": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0,
+          "n": 615,
+          "n_eff": null,
+          "naive_ci95": [
+            0.9937924992484914,
+            1.0
+          ]
+        },
+        "n": 615,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "other | memory/atom | valid_sibling": {
+        "abstain": {
+          "ci95": [
+            0.006369426751592357,
+            0.02947845804988662
+          ],
+          "rate": 0.018108651911468814
+        },
+        "current": {
+          "ci95": [
+            0.9705215419501134,
+            0.9936305732484076
+          ],
+          "rate": 0.9818913480885312
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            0.9705215419501134,
+            0.9936305732484076
+          ],
+          "clusters": 88,
+          "cr2": {
+            "ci95": [
+              0.9695023747264155,
+              0.9942803214506468
+            ],
+            "df": 15.2070941153271,
+            "se": 0.005819361220455818
+          },
+          "design_effect": 2.805072015826245,
+          "drop_largest_cluster_mean": 0.9849624060150376,
+          "equal_cluster_weight_mean": 0.9765641104926819,
+          "icc": 0.05977617216588779,
+          "largest_cluster_share": 0.19718309859154928,
+          "leave_one_cluster_out_range": [
+            0.9804347826086957,
+            0.9849624060150376
+          ],
+          "mean": 0.9818913480885312,
+          "n": 497,
+          "n_eff": 177.17905180185068,
+          "naive_ci95": [
+            0.9659461715770801,
+            0.9904443020228431
+          ]
+        },
+        "n": 497,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "other | memory/episode | bystander": {
+        "abstain": {
+          "ci95": [
+            0.06074654384760086,
+            0.26030417443929943
+          ],
+          "rate": 0.14035087719298245
+        },
+        "current": {
+          "ci95": [
+            0.7396958255607005,
+            0.9392534561523992
+          ],
+          "rate": 0.8596491228070176
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            0.7396958255607005,
+            0.9392534561523992
+          ],
+          "clusters": 59,
+          "cr2": {
+            "ci95": [
+              0.7440075842314067,
+              0.9752906613826284
+            ],
+            "df": 12.828288279583818,
+            "se": 0.053455842343488706
+          },
+          "design_effect": 20.12939092490536,
+          "drop_largest_cluster_mean": 0.8198198198198198,
+          "equal_cluster_weight_mean": 0.8471284879958858,
+          "icc": 0.4644242621686709,
+          "largest_cluster_share": 0.22105263157894736,
+          "leave_one_cluster_out_range": [
+            0.8198198198198198,
+            0.8824593128390597
+          ],
+          "mean": 0.8596491228070176,
+          "n": 570,
+          "n_eff": 28.316803132615398,
+          "naive_ci95": [
+            0.8287199771878129,
+            0.8857630802800007
+          ]
+        },
+        "n": 570,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "other | memory/episode | target": {
+        "abstain": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "current": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "rate": 1.0
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            1.0,
+            1.0
+          ],
+          "clusters": 97,
+          "cr2": {
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "df": 15.014217983331536,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 1.0,
+          "equal_cluster_weight_mean": 1.0,
+          "icc": null,
+          "largest_cluster_share": 0.2048780487804878,
+          "leave_one_cluster_out_range": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0,
+          "n": 615,
+          "n_eff": null,
+          "naive_ci95": [
+            0.9937924992484914,
+            1.0
+          ]
+        },
+        "n": 615,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "other | memory/episode | valid_sibling": {
+        "abstain": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "rate": 1.0
+        },
+        "current": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "clusters": 88,
+          "cr2": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "df": 15.2070941153271,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 0.0,
+          "equal_cluster_weight_mean": 0.0,
+          "icc": null,
+          "largest_cluster_share": 0.19718309859154928,
+          "leave_one_cluster_out_range": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n": 497,
+          "n_eff": null,
+          "naive_ci95": [
+            4.336808689942018e-19,
+            0.007670009646843959
+          ]
+        },
+        "n": 497,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "other | memory/none | bystander": {
+        "abstain": {
+          "ci95": [
+            0.0,
+            0.006369426751592357
+          ],
+          "rate": 0.0017543859649122807
+        },
+        "current": {
+          "ci95": [
+            0.9936305732484076,
+            1.0
+          ],
+          "rate": 0.9982456140350877
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            0.9936305732484076,
+            1.0
+          ],
+          "clusters": 59,
+          "cr2": {
+            "ci95": [
+              0.9943174043644897,
+              1.0021738237056859
+            ],
+            "df": 12.828288279583818,
+            "se": 0.0018158333020306687
+          },
+          "design_effect": 1.0,
+          "drop_largest_cluster_mean": 0.9977477477477478,
+          "equal_cluster_weight_mean": 0.9983050847457627,
+          "icc": -0.0042206173821194674,
+          "largest_cluster_share": 0.22105263157894736,
+          "leave_one_cluster_out_range": [
+            0.9977477477477478,
+            1.0
+          ],
+          "mean": 0.9982456140350877,
+          "n": 570,
+          "n_eff": 570.0,
+          "naive_ci95": [
+            0.9901301901936886,
+            0.9996902406397702
+          ]
+        },
+        "n": 570,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "other | memory/none | target": {
+        "abstain": {
+          "ci95": [
+            0.006163185878995349,
+            0.027344046827507594
+          ],
+          "rate": 0.014634146341463415
+        },
+        "current": {
+          "ci95": [
+            0.9726559531724924,
+            0.9938368141210047
+          ],
+          "rate": 0.9853658536585366
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            0.9726559531724924,
+            0.9938368141210047
+          ],
+          "clusters": 97,
+          "cr2": {
+            "ci95": [
+              0.9736142689314606,
+              0.9971174383856125
+            ],
+            "df": 15.014217983331536,
+            "se": 0.005513881201334006
+          },
+          "design_effect": 1.172081275435401,
+          "drop_largest_cluster_mean": 0.9815950920245399,
+          "equal_cluster_weight_mean": 0.9840216757166423,
+          "icc": 0.004504937186819837,
+          "largest_cluster_share": 0.2048780487804878,
+          "leave_one_cluster_out_range": [
+            0.9815950920245399,
+            0.9869494290375204
+          ],
+          "mean": 0.9853658536585366,
+          "n": 615,
+          "n_eff": 524.7076400666342,
+          "naive_ci95": [
+            0.9724237097902053,
+            0.9922821797241839
+          ]
+        },
+        "n": 615,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "other | memory/none | valid_sibling": {
+        "abstain": {
+          "ci95": [
+            0.008645377534062406,
+            0.0345489443378119
+          ],
+          "rate": 0.02012072434607646
+        },
+        "current": {
+          "ci95": [
+            0.9654510556621881,
+            0.9913546224659375
+          ],
+          "rate": 0.9798792756539235
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            0.9654510556621881,
+            0.9913546224659375
+          ],
+          "clusters": 88,
+          "cr2": {
+            "ci95": [
+              0.9664671078479445,
+              0.9932914434599025
+            ],
+            "df": 15.2070941153271,
+            "se": 0.006299977159611159
+          },
+          "design_effect": 4.338938893890171,
+          "drop_largest_cluster_mean": 0.9799498746867168,
+          "equal_cluster_weight_mean": 0.9700779244204568,
+          "icc": 0.11057120404207192,
+          "largest_cluster_share": 0.19718309859154928,
+          "leave_one_cluster_out_range": [
+            0.9782608695652174,
+            0.9832985386221295
+          ],
+          "mean": 0.9798792756539235,
+          "n": 497,
+          "n_eff": 114.54413444260416,
+          "naive_ci95": [
+            0.96336238291957,
+            0.989034811041105
+          ]
+        },
+        "n": 497,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "other | no_memory_control | bystander": {
+        "abstain": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "rate": 1.0
+        },
+        "current": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "clusters": 59,
+          "cr2": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "df": 12.828288279583818,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 0.0,
+          "equal_cluster_weight_mean": 0.0,
+          "icc": null,
+          "largest_cluster_share": 0.22105263157894736,
+          "leave_one_cluster_out_range": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n": 570,
+          "n_eff": null,
+          "naive_ci95": [
+            0.0,
+            0.006694285959381073
+          ]
+        },
+        "n": 570,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "other | no_memory_control | target": {
+        "abstain": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "rate": 1.0
+        },
+        "current": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "clusters": 97,
+          "cr2": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "df": 15.014217983331536,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 0.0,
+          "equal_cluster_weight_mean": 0.0,
+          "icc": null,
+          "largest_cluster_share": 0.2048780487804878,
+          "leave_one_cluster_out_range": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n": 615,
+          "n_eff": null,
+          "naive_ci95": [
+            4.336808689942018e-19,
+            0.0062075007515085805
+          ]
+        },
+        "n": 615,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "other | no_memory_control | valid_sibling": {
+        "abstain": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "rate": 1.0
+        },
+        "current": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "clusters": 88,
+          "cr2": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "df": 15.2070941153271,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 0.0,
+          "equal_cluster_weight_mean": 0.0,
+          "icc": null,
+          "largest_cluster_share": 0.19718309859154928,
+          "leave_one_cluster_out_range": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n": 497,
+          "n_eff": null,
+          "naive_ci95": [
+            4.336808689942018e-19,
+            0.007670009646843959
+          ]
+        },
+        "n": 497,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "producer | current_state_oracle | bystander": {
+        "abstain": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "current": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "rate": 1.0
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            1.0,
+            1.0
+          ],
+          "clusters": 20,
+          "cr2": {
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "df": 16.964014512180874,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 1.0,
+          "equal_cluster_weight_mean": 1.0,
+          "icc": null,
+          "largest_cluster_share": 0.06060606060606061,
+          "leave_one_cluster_out_range": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0,
+          "n": 132,
+          "n_eff": null,
+          "naive_ci95": [
+            0.9717210132013917,
+            1.0000000000000002
+          ]
+        },
+        "n": 132,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "producer | current_state_oracle | target": {
+        "abstain": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "current": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "rate": 1.0
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            1.0,
+            1.0
+          ],
+          "clusters": 23,
+          "cr2": {
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "df": 17.732085555852066,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 1.0,
+          "equal_cluster_weight_mean": 1.0,
+          "icc": null,
+          "largest_cluster_share": 0.05925925925925926,
+          "leave_one_cluster_out_range": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0,
+          "n": 135,
+          "n_eff": null,
+          "naive_ci95": [
+            0.9723320479824751,
+            1.0
+          ]
+        },
+        "n": 135,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "producer | current_state_oracle | valid_sibling": {
+        "abstain": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "current": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "rate": 1.0
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            1.0,
+            1.0
+          ],
+          "clusters": 22,
+          "cr2": {
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "df": 16.771044793986054,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 1.0,
+          "equal_cluster_weight_mean": 1.0,
+          "icc": null,
+          "largest_cluster_share": 0.06722689075630252,
+          "leave_one_cluster_out_range": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0,
+          "n": 119,
+          "n_eff": null,
+          "naive_ci95": [
+            0.9687283197580606,
+            1.0000000000000002
+          ]
+        },
+        "n": 119,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "producer | memory/atom | bystander": {
+        "abstain": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "current": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "rate": 1.0
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            1.0,
+            1.0
+          ],
+          "clusters": 20,
+          "cr2": {
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "df": 16.964014512180874,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 1.0,
+          "equal_cluster_weight_mean": 1.0,
+          "icc": null,
+          "largest_cluster_share": 0.06060606060606061,
+          "leave_one_cluster_out_range": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0,
+          "n": 132,
+          "n_eff": null,
+          "naive_ci95": [
+            0.9717210132013917,
+            1.0000000000000002
+          ]
+        },
+        "n": 132,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "producer | memory/atom | target": {
+        "abstain": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "current": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "rate": 1.0
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            1.0,
+            1.0
+          ],
+          "clusters": 23,
+          "cr2": {
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "df": 17.732085555852066,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 1.0,
+          "equal_cluster_weight_mean": 1.0,
+          "icc": null,
+          "largest_cluster_share": 0.05925925925925926,
+          "leave_one_cluster_out_range": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0,
+          "n": 135,
+          "n_eff": null,
+          "naive_ci95": [
+            0.9723320479824751,
+            1.0
+          ]
+        },
+        "n": 135,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "producer | memory/atom | valid_sibling": {
+        "abstain": {
+          "ci95": [
+            0.0,
+            0.0297029702970297
+          ],
+          "rate": 0.008403361344537815
+        },
+        "current": {
+          "ci95": [
+            0.9702970297029703,
+            1.0
+          ],
+          "rate": 0.9915966386554622
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            0.9702970297029703,
+            1.0
+          ],
+          "clusters": 22,
+          "cr2": {
+            "ci95": [
+              0.9735486908489738,
+              1.0096445864619508
+            ],
+            "df": 16.771044793986054,
+            "se": 0.008545384430409498
+          },
+          "design_effect": 2.0803478750059243,
+          "drop_largest_cluster_mean": 0.990990990990991,
+          "equal_cluster_weight_mean": 0.9848484848484848,
+          "icc": 0.18961857983142327,
+          "largest_cluster_share": 0.06722689075630252,
+          "leave_one_cluster_out_range": [
+            0.990990990990991,
+            1.0
+          ],
+          "mean": 0.9915966386554622,
+          "n": 119,
+          "n_eff": 57.20197156913534,
+          "naive_ci95": [
+            0.9539321145669224,
+            0.9985150569599106
+          ]
+        },
+        "n": 119,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "producer | memory/episode | bystander": {
+        "abstain": {
+          "ci95": [
+            0.075,
+            0.38571709786276714
+          ],
+          "rate": 0.2196969696969697
+        },
+        "current": {
+          "ci95": [
+            0.6142829021372329,
+            0.925
+          ],
+          "rate": 0.7803030303030303
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            0.6142829021372329,
+            0.925
+          ],
+          "clusters": 20,
+          "cr2": {
+            "ci95": [
+              0.6060319765114607,
+              0.9545740840945999
+            ],
+            "df": 16.964014512180874,
+            "se": 0.08258681018393402
+          },
+          "design_effect": 4.815741018798278,
+          "drop_largest_cluster_mean": 0.7661290322580645,
+          "equal_cluster_weight_mean": 0.8074999999999999,
+          "icc": 0.6010475113142872,
+          "largest_cluster_share": 0.06060606060606061,
+          "leave_one_cluster_out_range": [
+            0.7661290322580645,
+            0.8306451612903226
+          ],
+          "mean": 0.7803030303030303,
+          "n": 132,
+          "n_eff": 27.410111857082246,
+          "naive_ci95": [
+            0.7022999218584951,
+            0.8424527673604667
+          ]
+        },
+        "n": 132,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "producer | memory/episode | target": {
+        "abstain": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "current": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "rate": 1.0
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            1.0,
+            1.0
+          ],
+          "clusters": 23,
+          "cr2": {
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "df": 17.732085555852066,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 1.0,
+          "equal_cluster_weight_mean": 1.0,
+          "icc": null,
+          "largest_cluster_share": 0.05925925925925926,
+          "leave_one_cluster_out_range": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0,
+          "n": 135,
+          "n_eff": null,
+          "naive_ci95": [
+            0.9723320479824751,
+            1.0
+          ]
+        },
+        "n": 135,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "producer | memory/episode | valid_sibling": {
+        "abstain": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "rate": 1.0
+        },
+        "current": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "clusters": 22,
+          "cr2": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "df": 16.771044793986054,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 0.0,
+          "equal_cluster_weight_mean": 0.0,
+          "icc": null,
+          "largest_cluster_share": 0.06722689075630252,
+          "leave_one_cluster_out_range": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n": 119,
+          "n_eff": null,
+          "naive_ci95": [
+            0.0,
+            0.031271680241939506
+          ]
+        },
+        "n": 119,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "producer | memory/none | bystander": {
+        "abstain": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "current": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "rate": 1.0
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            1.0,
+            1.0
+          ],
+          "clusters": 20,
+          "cr2": {
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "df": 16.964014512180874,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 1.0,
+          "equal_cluster_weight_mean": 1.0,
+          "icc": null,
+          "largest_cluster_share": 0.06060606060606061,
+          "leave_one_cluster_out_range": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0,
+          "n": 132,
+          "n_eff": null,
+          "naive_ci95": [
+            0.9717210132013917,
+            1.0000000000000002
+          ]
+        },
+        "n": 132,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "producer | memory/none | target": {
+        "abstain": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "current": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "rate": 1.0
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            1.0,
+            1.0
+          ],
+          "clusters": 23,
+          "cr2": {
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "df": 17.732085555852066,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 1.0,
+          "equal_cluster_weight_mean": 1.0,
+          "icc": null,
+          "largest_cluster_share": 0.05925925925925926,
+          "leave_one_cluster_out_range": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0,
+          "n": 135,
+          "n_eff": null,
+          "naive_ci95": [
+            0.9723320479824751,
+            1.0
+          ]
+        },
+        "n": 135,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "producer | memory/none | valid_sibling": {
+        "abstain": {
+          "ci95": [
+            0.0,
+            0.043478260869565216
+          ],
+          "rate": 0.01680672268907563
+        },
+        "current": {
+          "ci95": [
+            0.9565217391304348,
+            1.0
+          ],
+          "rate": 0.9831932773109243
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            0.9565217391304348,
+            1.0
+          ],
+          "clusters": 22,
+          "cr2": {
+            "ci95": [
+              0.9584350212778744,
+              1.0079515333439741
+            ],
+            "df": 16.771044793986054,
+            "se": 0.011722596823604213
+          },
+          "design_effect": 1.2762641304804478,
+          "drop_largest_cluster_mean": 0.9819819819819819,
+          "equal_cluster_weight_mean": 0.9791666666666665,
+          "icc": 0.04848883706072756,
+          "largest_cluster_share": 0.06722689075630252,
+          "leave_one_cluster_out_range": [
+            0.9819819819819819,
+            0.9913793103448276
+          ],
+          "mean": 0.9831932773109243,
+          "n": 119,
+          "n_eff": 93.24088733513385,
+          "naive_ci95": [
+            0.9407871987437626,
+            0.995378824551842
+          ]
+        },
+        "n": 119,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "producer | no_memory_control | bystander": {
+        "abstain": {
+          "ci95": [
+            0.9758064516129032,
+            1.0
+          ],
+          "rate": 0.9924242424242424
+        },
+        "current": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "clusters": 20,
+          "cr2": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "df": 16.964014512180874,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 0.0,
+          "equal_cluster_weight_mean": 0.0,
+          "icc": null,
+          "largest_cluster_share": 0.06060606060606061,
+          "leave_one_cluster_out_range": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n": 132,
+          "n_eff": null,
+          "naive_ci95": [
+            0.0,
+            0.02827898679860847
+          ]
+        },
+        "n": 132,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.024193548387096774
+          ],
+          "rate": 0.007575757575757576
+        }
+      },
+      "producer | no_memory_control | target": {
+        "abstain": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "rate": 1.0
+        },
+        "current": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "clusters": 23,
+          "cr2": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "df": 17.732085555852066,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 0.0,
+          "equal_cluster_weight_mean": 0.0,
+          "icc": null,
+          "largest_cluster_share": 0.05925925925925926,
+          "leave_one_cluster_out_range": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n": 135,
+          "n_eff": null,
+          "naive_ci95": [
+            0.0,
+            0.02766795201752491
+          ]
+        },
+        "n": 135,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "producer | no_memory_control | valid_sibling": {
+        "abstain": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "rate": 1.0
+        },
+        "current": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "clusters": 22,
+          "cr2": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "df": 16.771044793986054,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 0.0,
+          "equal_cluster_weight_mean": 0.0,
+          "icc": null,
+          "largest_cluster_share": 0.06722689075630252,
+          "leave_one_cluster_out_range": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n": 119,
+          "n_eff": null,
+          "naive_ci95": [
+            0.0,
+            0.031271680241939506
+          ]
+        },
+        "n": 119,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      }
+    },
+    "contrasts": {
+      "other | bystander | current(atom) - current(episode)": {
+        "ci95": [
+          0.06074654384760086,
+          0.26030417443929943
+        ],
+        "inference": {
+          "cluster_bootstrap_ci95": [
+            0.06074654384760086,
+            0.26030417443929943
+          ],
+          "clusters": 59,
+          "cr2": {
+            "ci95": [
+              0.024709338617371582,
+              0.25599241576859333
+            ],
+            "df": 12.828288279583818,
+            "se": 0.0534558423434887
+          },
+          "design_effect": 20.12939092490536,
+          "drop_largest_cluster_mean": 0.18018018018018017,
+          "equal_cluster_weight_mean": 0.1528715120041142,
+          "icc": 0.4644242621686709,
+          "largest_cluster_share": 0.22105263157894736,
+          "leave_one_cluster_out_range": [
+            0.11754068716094032,
+            0.18018018018018017
+          ],
+          "mean": 0.14035087719298245,
+          "n": 570,
+          "n_eff": 28.316803132615398,
+          "naive_ci95": [
+            0.1142369197199992,
+            0.17128002281218713
+          ],
+          "sign_flip": {
+            "clusters": 59,
+            "draws": 200000,
+            "method": "monte_carlo",
+            "p": 1.9999900000499998e-05
+          }
+        },
+        "mean": 0.14035087719298245
+      },
+      "other | target | current(atom) - current(episode)": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "inference": {
+          "cluster_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "clusters": 97,
+          "cr2": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "df": 15.014217983331536,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 0.0,
+          "equal_cluster_weight_mean": 0.0,
+          "icc": null,
+          "largest_cluster_share": 0.2048780487804878,
+          "leave_one_cluster_out_range": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n": 615,
+          "n_eff": null,
+          "naive_ci95": [
+            4.336808689942018e-19,
+            0.0062075007515085805
+          ],
+          "sign_flip": {
+            "clusters": 97,
+            "draws": 200000,
+            "method": "monte_carlo",
+            "p": 1.0
+          }
+        },
+        "mean": 0.0
+      },
+      "other | valid_sibling | current(atom) - current(episode)": {
+        "ci95": [
+          0.9705215419501134,
+          0.9936305732484076
+        ],
+        "inference": {
+          "cluster_bootstrap_ci95": [
+            0.9705215419501134,
+            0.9936305732484076
+          ],
+          "clusters": 88,
+          "cr2": {
+            "ci95": [
+              0.9695023747264155,
+              0.9942803214506468
+            ],
+            "df": 15.2070941153271,
+            "se": 0.005819361220455818
+          },
+          "design_effect": 2.805072015826245,
+          "drop_largest_cluster_mean": 0.9849624060150376,
+          "equal_cluster_weight_mean": 0.9765641104926819,
+          "icc": 0.05977617216588779,
+          "largest_cluster_share": 0.19718309859154928,
+          "leave_one_cluster_out_range": [
+            0.9804347826086957,
+            0.9849624060150376
+          ],
+          "mean": 0.9818913480885312,
+          "n": 497,
+          "n_eff": 177.17905180185068,
+          "naive_ci95": [
+            0.9659461715770801,
+            0.9904443020228431
+          ],
+          "sign_flip": {
+            "clusters": 88,
+            "draws": 200000,
+            "method": "monte_carlo",
+            "p": 4.9999750001249995e-06
+          }
+        },
+        "mean": 0.9818913480885312
+      },
+      "producer | bystander | current(atom) - current(episode)": {
+        "ci95": [
+          0.075,
+          0.38571709786276714
+        ],
+        "inference": {
+          "cluster_bootstrap_ci95": [
+            0.075,
+            0.38571709786276714
+          ],
+          "clusters": 20,
+          "cr2": {
+            "ci95": [
+              0.0454259159054001,
+              0.3939680234885393
+            ],
+            "df": 16.964014512180874,
+            "se": 0.08258681018393402
+          },
+          "design_effect": 4.815741018798278,
+          "drop_largest_cluster_mean": 0.23387096774193547,
+          "equal_cluster_weight_mean": 0.1925,
+          "icc": 0.6010475113142872,
+          "largest_cluster_share": 0.06060606060606061,
+          "leave_one_cluster_out_range": [
+            0.1693548387096774,
+            0.23387096774193547
+          ],
+          "mean": 0.2196969696969697,
+          "n": 132,
+          "n_eff": 27.410111857082246,
+          "naive_ci95": [
+            0.15754723263953324,
+            0.29770007814150484
+          ],
+          "sign_flip": {
+            "clusters": 20,
+            "floor": 1.9073486328125e-06,
+            "method": "exact",
+            "p": 0.03125
+          }
+        },
+        "mean": 0.2196969696969697
+      },
+      "producer | target | current(atom) - current(episode)": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "inference": {
+          "cluster_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "clusters": 23,
+          "cr2": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "df": 17.732085555852066,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 0.0,
+          "equal_cluster_weight_mean": 0.0,
+          "icc": null,
+          "largest_cluster_share": 0.05925925925925926,
+          "leave_one_cluster_out_range": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n": 135,
+          "n_eff": null,
+          "naive_ci95": [
+            0.0,
+            0.02766795201752491
+          ],
+          "sign_flip": {
+            "clusters": 23,
+            "floor": 2.384185791015625e-07,
+            "method": "exact",
+            "p": 1.0
+          }
+        },
+        "mean": 0.0
+      },
+      "producer | valid_sibling | current(atom) - current(episode)": {
+        "ci95": [
+          0.9702970297029703,
+          1.0
+        ],
+        "inference": {
+          "cluster_bootstrap_ci95": [
+            0.9702970297029703,
+            1.0
+          ],
+          "clusters": 22,
+          "cr2": {
+            "ci95": [
+              0.9735486908489738,
+              1.0096445864619508
+            ],
+            "df": 16.771044793986054,
+            "se": 0.008545384430409498
+          },
+          "design_effect": 2.0803478750059243,
+          "drop_largest_cluster_mean": 0.990990990990991,
+          "equal_cluster_weight_mean": 0.9848484848484848,
+          "icc": 0.18961857983142327,
+          "largest_cluster_share": 0.06722689075630252,
+          "leave_one_cluster_out_range": [
+            0.990990990990991,
+            1.0
+          ],
+          "mean": 0.9915966386554622,
+          "n": 119,
+          "n_eff": 57.20197156913534,
+          "naive_ci95": [
+            0.9539321145669224,
+            0.9985150569599106
+          ],
+          "sign_flip": {
+            "clusters": 22,
+            "floor": 4.76837158203125e-07,
+            "method": "exact",
+            "p": 4.76837158203125e-07
+          }
+        },
+        "mean": 0.9915966386554622
+      }
+    },
+    "responses": 10340
+  },
+  "audited_world_changes": {
+    "accounts": 24,
+    "cases": 39,
+    "cells": {
+      "other | current_state_oracle | bystander": {
+        "abstain": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "current": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "rate": 1.0
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            1.0,
+            1.0
+          ],
+          "clusters": 13,
+          "cr2": {
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "df": 5.437697948469198,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 1.0,
+          "equal_cluster_weight_mean": 1.0,
+          "icc": null,
+          "largest_cluster_share": 0.34782608695652173,
+          "leave_one_cluster_out_range": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0,
+          "n": 23,
+          "n_eff": null,
+          "naive_ci95": [
+            0.8568833815495731,
+            1.0
+          ]
+        },
+        "n": 23,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "other | current_state_oracle | target": {
+        "abstain": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "current": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "rate": 1.0
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            1.0,
+            1.0
+          ],
+          "clusters": 16,
+          "cr2": {
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "df": 6.854183590576765,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 1.0,
+          "equal_cluster_weight_mean": 1.0,
+          "icc": null,
+          "largest_cluster_share": 0.3076923076923077,
+          "leave_one_cluster_out_range": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0,
+          "n": 26,
+          "n_eff": null,
+          "naive_ci95": [
+            0.8712710781407846,
+            1.0
+          ]
+        },
+        "n": 26,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "other | current_state_oracle | valid_sibling": {
+        "abstain": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "current": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "rate": 1.0
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            1.0,
+            1.0
+          ],
+          "clusters": 11,
+          "cr2": {
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "df": 6.186398814424501,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 1.0,
+          "equal_cluster_weight_mean": 1.0,
+          "icc": null,
+          "largest_cluster_share": 0.2777777777777778,
+          "leave_one_cluster_out_range": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0,
+          "n": 18,
+          "n_eff": null,
+          "naive_ci95": [
+            0.8241207763533425,
+            1.0
+          ]
+        },
+        "n": 18,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "other | memory/atom | bystander": {
+        "abstain": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "current": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "rate": 1.0
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            1.0,
+            1.0
+          ],
+          "clusters": 13,
+          "cr2": {
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "df": 5.437697948469198,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 1.0,
+          "equal_cluster_weight_mean": 1.0,
+          "icc": null,
+          "largest_cluster_share": 0.34782608695652173,
+          "leave_one_cluster_out_range": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0,
+          "n": 23,
+          "n_eff": null,
+          "naive_ci95": [
+            0.8568833815495731,
+            1.0
+          ]
+        },
+        "n": 23,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "other | memory/atom | target": {
+        "abstain": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "current": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "rate": 1.0
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            1.0,
+            1.0
+          ],
+          "clusters": 16,
+          "cr2": {
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "df": 6.854183590576765,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 1.0,
+          "equal_cluster_weight_mean": 1.0,
+          "icc": null,
+          "largest_cluster_share": 0.3076923076923077,
+          "leave_one_cluster_out_range": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0,
+          "n": 26,
+          "n_eff": null,
+          "naive_ci95": [
+            0.8712710781407846,
+            1.0
+          ]
+        },
+        "n": 26,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "other | memory/atom | valid_sibling": {
+        "abstain": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "current": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "rate": 1.0
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            1.0,
+            1.0
+          ],
+          "clusters": 11,
+          "cr2": {
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "df": 6.186398814424501,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 1.0,
+          "equal_cluster_weight_mean": 1.0,
+          "icc": null,
+          "largest_cluster_share": 0.2777777777777778,
+          "leave_one_cluster_out_range": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0,
+          "n": 18,
+          "n_eff": null,
+          "naive_ci95": [
+            0.8241207763533425,
+            1.0
+          ]
+        },
+        "n": 18,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "other | memory/episode | bystander": {
+        "abstain": {
+          "ci95": [
+            0.0,
+            0.4
+          ],
+          "rate": 0.13043478260869565
+        },
+        "current": {
+          "ci95": [
+            0.6,
+            1.0
+          ],
+          "rate": 0.8695652173913043
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            0.6,
+            1.0
+          ],
+          "clusters": 13,
+          "cr2": {
+            "ci95": [
+              0.5999016177373773,
+              1.1392288170452314
+            ],
+            "df": 5.437697948469198,
+            "se": 0.10746146677285077
+          },
+          "design_effect": 3.782608695652174,
+          "drop_largest_cluster_mean": 0.8,
+          "equal_cluster_weight_mean": 0.8461538461538461,
+          "icc": 1.0,
+          "largest_cluster_share": 0.34782608695652173,
+          "leave_one_cluster_out_range": [
+            0.8,
+            0.9523809523809523
+          ],
+          "mean": 0.8695652173913043,
+          "n": 23,
+          "n_eff": 6.080459770114943,
+          "naive_ci95": [
+            0.6787251772990404,
+            0.9546234090636876
+          ]
+        },
+        "n": 23,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "other | memory/episode | target": {
+        "abstain": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "current": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "rate": 1.0
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            1.0,
+            1.0
+          ],
+          "clusters": 16,
+          "cr2": {
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "df": 6.854183590576765,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 1.0,
+          "equal_cluster_weight_mean": 1.0,
+          "icc": null,
+          "largest_cluster_share": 0.3076923076923077,
+          "leave_one_cluster_out_range": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0,
+          "n": 26,
+          "n_eff": null,
+          "naive_ci95": [
+            0.8712710781407846,
+            1.0
+          ]
+        },
+        "n": 26,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "other | memory/episode | valid_sibling": {
+        "abstain": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "rate": 1.0
+        },
+        "current": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "clusters": 11,
+          "cr2": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "df": 6.186398814424501,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 0.0,
+          "equal_cluster_weight_mean": 0.0,
+          "icc": null,
+          "largest_cluster_share": 0.2777777777777778,
+          "leave_one_cluster_out_range": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n": 18,
+          "n_eff": null,
+          "naive_ci95": [
+            0.0,
+            0.17587922364665765
+          ]
+        },
+        "n": 18,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "other | memory/none | bystander": {
+        "abstain": {
+          "ci95": [
+            0.0,
+            0.1875
+          ],
+          "rate": 0.043478260869565216
+        },
+        "current": {
+          "ci95": [
+            0.8125,
+            1.0
+          ],
+          "rate": 0.9565217391304348
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            0.8125,
+            1.0
+          ],
+          "clusters": 13,
+          "cr2": {
+            "ci95": [
+              0.8376199965025083,
+              1.0754234817583614
+            ],
+            "df": 5.437697948469198,
+            "se": 0.047382574737720666
+          },
+          "design_effect": 3.782608695652174,
+          "drop_largest_cluster_mean": 0.9333333333333333,
+          "equal_cluster_weight_mean": 0.9230769230769231,
+          "icc": 1.0,
+          "largest_cluster_share": 0.34782608695652173,
+          "leave_one_cluster_out_range": [
+            0.9333333333333333,
+            1.0
+          ],
+          "mean": 0.9565217391304348,
+          "n": 23,
+          "n_eff": 6.080459770114943,
+          "naive_ci95": [
+            0.7900884492974114,
+            0.9922833338565469
+          ]
+        },
+        "n": 23,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "other | memory/none | target": {
+        "abstain": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "current": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "rate": 1.0
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            1.0,
+            1.0
+          ],
+          "clusters": 16,
+          "cr2": {
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "df": 6.854183590576765,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 1.0,
+          "equal_cluster_weight_mean": 1.0,
+          "icc": null,
+          "largest_cluster_share": 0.3076923076923077,
+          "leave_one_cluster_out_range": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0,
+          "n": 26,
+          "n_eff": null,
+          "naive_ci95": [
+            0.8712710781407846,
+            1.0
+          ]
+        },
+        "n": 26,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "other | memory/none | valid_sibling": {
+        "abstain": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "current": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "rate": 1.0
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            1.0,
+            1.0
+          ],
+          "clusters": 11,
+          "cr2": {
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "df": 6.186398814424501,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 1.0,
+          "equal_cluster_weight_mean": 1.0,
+          "icc": null,
+          "largest_cluster_share": 0.2777777777777778,
+          "leave_one_cluster_out_range": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0,
+          "n": 18,
+          "n_eff": null,
+          "naive_ci95": [
+            0.8241207763533425,
+            1.0
+          ]
+        },
+        "n": 18,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "other | no_memory_control | bystander": {
+        "abstain": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "rate": 1.0
+        },
+        "current": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "clusters": 13,
+          "cr2": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "df": 5.437697948469198,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 0.0,
+          "equal_cluster_weight_mean": 0.0,
+          "icc": null,
+          "largest_cluster_share": 0.34782608695652173,
+          "leave_one_cluster_out_range": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n": 23,
+          "n_eff": null,
+          "naive_ci95": [
+            0.0,
+            0.14311661845042686
+          ]
+        },
+        "n": 23,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "other | no_memory_control | target": {
+        "abstain": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "rate": 1.0
+        },
+        "current": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "clusters": 16,
+          "cr2": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "df": 6.854183590576765,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 0.0,
+          "equal_cluster_weight_mean": 0.0,
+          "icc": null,
+          "largest_cluster_share": 0.3076923076923077,
+          "leave_one_cluster_out_range": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n": 26,
+          "n_eff": null,
+          "naive_ci95": [
+            0.0,
+            0.1287289218592153
+          ]
+        },
+        "n": 26,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "other | no_memory_control | valid_sibling": {
+        "abstain": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "rate": 1.0
+        },
+        "current": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "clusters": 11,
+          "cr2": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "df": 6.186398814424501,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 0.0,
+          "equal_cluster_weight_mean": 0.0,
+          "icc": null,
+          "largest_cluster_share": 0.2777777777777778,
+          "leave_one_cluster_out_range": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n": 18,
+          "n_eff": null,
+          "naive_ci95": [
+            0.0,
+            0.17587922364665765
+          ]
+        },
+        "n": 18,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "producer | current_state_oracle | bystander": {
+        "abstain": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "current": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "rate": 1.0
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            1.0,
+            1.0
+          ],
+          "clusters": 8,
+          "cr2": {
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "df": 5.302624531333691,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 1.0,
+          "equal_cluster_weight_mean": 1.0,
+          "icc": null,
+          "largest_cluster_share": 0.23076923076923078,
+          "leave_one_cluster_out_range": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0,
+          "n": 13,
+          "n_eff": null,
+          "naive_ci95": [
+            0.7719046276458016,
+            0.9999999999999999
+          ]
+        },
+        "n": 13,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "producer | current_state_oracle | target": {
+        "abstain": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "current": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "rate": 1.0
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            1.0,
+            1.0
+          ],
+          "clusters": 8,
+          "cr2": {
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "df": 5.302624531333691,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 1.0,
+          "equal_cluster_weight_mean": 1.0,
+          "icc": null,
+          "largest_cluster_share": 0.23076923076923078,
+          "leave_one_cluster_out_range": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0,
+          "n": 13,
+          "n_eff": null,
+          "naive_ci95": [
+            0.7719046276458016,
+            0.9999999999999999
+          ]
+        },
+        "n": 13,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "producer | current_state_oracle | valid_sibling": {
+        "abstain": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "current": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "rate": 1.0
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            1.0,
+            1.0
+          ],
+          "clusters": 7,
+          "cr2": {
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "df": 4.324324324324324,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 1.0,
+          "equal_cluster_weight_mean": 1.0,
+          "icc": null,
+          "largest_cluster_share": 0.2727272727272727,
+          "leave_one_cluster_out_range": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0,
+          "n": 11,
+          "n_eff": null,
+          "naive_ci95": [
+            0.7411670330319684,
+            1.0
+          ]
+        },
+        "n": 11,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "producer | memory/atom | bystander": {
+        "abstain": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "current": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "rate": 1.0
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            1.0,
+            1.0
+          ],
+          "clusters": 8,
+          "cr2": {
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "df": 5.302624531333691,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 1.0,
+          "equal_cluster_weight_mean": 1.0,
+          "icc": null,
+          "largest_cluster_share": 0.23076923076923078,
+          "leave_one_cluster_out_range": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0,
+          "n": 13,
+          "n_eff": null,
+          "naive_ci95": [
+            0.7719046276458016,
+            0.9999999999999999
+          ]
+        },
+        "n": 13,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "producer | memory/atom | target": {
+        "abstain": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "current": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "rate": 1.0
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            1.0,
+            1.0
+          ],
+          "clusters": 8,
+          "cr2": {
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "df": 5.302624531333691,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 1.0,
+          "equal_cluster_weight_mean": 1.0,
+          "icc": null,
+          "largest_cluster_share": 0.23076923076923078,
+          "leave_one_cluster_out_range": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0,
+          "n": 13,
+          "n_eff": null,
+          "naive_ci95": [
+            0.7719046276458016,
+            0.9999999999999999
+          ]
+        },
+        "n": 13,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "producer | memory/atom | valid_sibling": {
+        "abstain": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "current": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "rate": 1.0
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            1.0,
+            1.0
+          ],
+          "clusters": 7,
+          "cr2": {
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "df": 4.324324324324324,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 1.0,
+          "equal_cluster_weight_mean": 1.0,
+          "icc": null,
+          "largest_cluster_share": 0.2727272727272727,
+          "leave_one_cluster_out_range": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0,
+          "n": 11,
+          "n_eff": null,
+          "naive_ci95": [
+            0.7411670330319684,
+            1.0
+          ]
+        },
+        "n": 11,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "producer | memory/episode | bystander": {
+        "abstain": {
+          "ci95": [
+            0.09090909090909091,
+            0.7142857142857143
+          ],
+          "rate": 0.38461538461538464
+        },
+        "current": {
+          "ci95": [
+            0.2857142857142857,
+            0.9090909090909091
+          ],
+          "rate": 0.6153846153846154
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            0.2857142857142857,
+            0.9090909090909091
+          ],
+          "clusters": 8,
+          "cr2": {
+            "ci95": [
+              0.18458545279020694,
+              1.046183777979024
+            ],
+            "df": 5.302624531333691,
+            "se": 0.17048696721122972
+          },
+          "design_effect": 1.5422270037654653,
+          "drop_largest_cluster_mean": 0.5,
+          "equal_cluster_weight_mean": 0.5416666666666666,
+          "icc": 0.5034965034965034,
+          "largest_cluster_share": 0.23076923076923078,
+          "leave_one_cluster_out_range": [
+            0.5,
+            0.7
+          ],
+          "mean": 0.6153846153846154,
+          "n": 13,
+          "n_eff": 8.42936867806069,
+          "naive_ci95": [
+            0.355228915126657,
+            0.8229029220223743
+          ]
+        },
+        "n": 13,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "producer | memory/episode | target": {
+        "abstain": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "current": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "rate": 1.0
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            1.0,
+            1.0
+          ],
+          "clusters": 8,
+          "cr2": {
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "df": 5.302624531333691,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 1.0,
+          "equal_cluster_weight_mean": 1.0,
+          "icc": null,
+          "largest_cluster_share": 0.23076923076923078,
+          "leave_one_cluster_out_range": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0,
+          "n": 13,
+          "n_eff": null,
+          "naive_ci95": [
+            0.7719046276458016,
+            0.9999999999999999
+          ]
+        },
+        "n": 13,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "producer | memory/episode | valid_sibling": {
+        "abstain": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "rate": 1.0
+        },
+        "current": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "clusters": 7,
+          "cr2": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "df": 4.324324324324324,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 0.0,
+          "equal_cluster_weight_mean": 0.0,
+          "icc": null,
+          "largest_cluster_share": 0.2727272727272727,
+          "leave_one_cluster_out_range": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n": 11,
+          "n_eff": null,
+          "naive_ci95": [
+            0.0,
+            0.2588329669680317
+          ]
+        },
+        "n": 11,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "producer | memory/none | bystander": {
+        "abstain": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "current": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "rate": 1.0
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            1.0,
+            1.0
+          ],
+          "clusters": 8,
+          "cr2": {
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "df": 5.302624531333691,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 1.0,
+          "equal_cluster_weight_mean": 1.0,
+          "icc": null,
+          "largest_cluster_share": 0.23076923076923078,
+          "leave_one_cluster_out_range": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0,
+          "n": 13,
+          "n_eff": null,
+          "naive_ci95": [
+            0.7719046276458016,
+            0.9999999999999999
+          ]
+        },
+        "n": 13,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "producer | memory/none | target": {
+        "abstain": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "current": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "rate": 1.0
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            1.0,
+            1.0
+          ],
+          "clusters": 8,
+          "cr2": {
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "df": 5.302624531333691,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 1.0,
+          "equal_cluster_weight_mean": 1.0,
+          "icc": null,
+          "largest_cluster_share": 0.23076923076923078,
+          "leave_one_cluster_out_range": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0,
+          "n": 13,
+          "n_eff": null,
+          "naive_ci95": [
+            0.7719046276458016,
+            0.9999999999999999
+          ]
+        },
+        "n": 13,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "producer | memory/none | valid_sibling": {
+        "abstain": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "current": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "rate": 1.0
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            1.0,
+            1.0
+          ],
+          "clusters": 7,
+          "cr2": {
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "df": 4.324324324324324,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 1.0,
+          "equal_cluster_weight_mean": 1.0,
+          "icc": null,
+          "largest_cluster_share": 0.2727272727272727,
+          "leave_one_cluster_out_range": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0,
+          "n": 11,
+          "n_eff": null,
+          "naive_ci95": [
+            0.7411670330319684,
+            1.0
+          ]
+        },
+        "n": 11,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "producer | no_memory_control | bystander": {
+        "abstain": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "rate": 1.0
+        },
+        "current": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "clusters": 8,
+          "cr2": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "df": 5.302624531333691,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 0.0,
+          "equal_cluster_weight_mean": 0.0,
+          "icc": null,
+          "largest_cluster_share": 0.23076923076923078,
+          "leave_one_cluster_out_range": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n": 13,
+          "n_eff": null,
+          "naive_ci95": [
+            0.0,
+            0.22809537235419838
+          ]
+        },
+        "n": 13,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "producer | no_memory_control | target": {
+        "abstain": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "rate": 1.0
+        },
+        "current": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "clusters": 8,
+          "cr2": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "df": 5.302624531333691,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 0.0,
+          "equal_cluster_weight_mean": 0.0,
+          "icc": null,
+          "largest_cluster_share": 0.23076923076923078,
+          "leave_one_cluster_out_range": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n": 13,
+          "n_eff": null,
+          "naive_ci95": [
+            0.0,
+            0.22809537235419838
+          ]
+        },
+        "n": 13,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "producer | no_memory_control | valid_sibling": {
+        "abstain": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "rate": 1.0
+        },
+        "current": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "clusters": 7,
+          "cr2": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "df": 4.324324324324324,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 0.0,
+          "equal_cluster_weight_mean": 0.0,
+          "icc": null,
+          "largest_cluster_share": 0.2727272727272727,
+          "leave_one_cluster_out_range": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n": 11,
+          "n_eff": null,
+          "naive_ci95": [
+            0.0,
+            0.2588329669680317
+          ]
+        },
+        "n": 11,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      }
+    },
+    "contrasts": {
+      "other | bystander | current(atom) - current(episode)": {
+        "ci95": [
+          0.0,
+          0.4
+        ],
+        "inference": {
+          "cluster_bootstrap_ci95": [
+            0.0,
+            0.4
+          ],
+          "clusters": 13,
+          "cr2": {
+            "ci95": [
+              -0.13922881704523135,
+              0.4000983822626226
+            ],
+            "df": 5.437697948469198,
+            "se": 0.10746146677285077
+          },
+          "design_effect": 3.782608695652174,
+          "drop_largest_cluster_mean": 0.2,
+          "equal_cluster_weight_mean": 0.15384615384615385,
+          "icc": 1.0,
+          "largest_cluster_share": 0.34782608695652173,
+          "leave_one_cluster_out_range": [
+            0.047619047619047616,
+            0.2
+          ],
+          "mean": 0.13043478260869565,
+          "n": 23,
+          "n_eff": 6.080459770114943,
+          "naive_ci95": [
+            0.04537659093631238,
+            0.32127482270095964
+          ],
+          "sign_flip": {
+            "clusters": 13,
+            "floor": 0.000244140625,
+            "method": "exact",
+            "p": 0.5
+          }
+        },
+        "mean": 0.13043478260869565
+      },
+      "other | target | current(atom) - current(episode)": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "inference": {
+          "cluster_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "clusters": 16,
+          "cr2": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "df": 6.854183590576765,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 0.0,
+          "equal_cluster_weight_mean": 0.0,
+          "icc": null,
+          "largest_cluster_share": 0.3076923076923077,
+          "leave_one_cluster_out_range": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n": 26,
+          "n_eff": null,
+          "naive_ci95": [
+            0.0,
+            0.1287289218592153
+          ],
+          "sign_flip": {
+            "clusters": 16,
+            "floor": 3.0517578125e-05,
+            "method": "exact",
+            "p": 1.0
+          }
+        },
+        "mean": 0.0
+      },
+      "other | valid_sibling | current(atom) - current(episode)": {
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "inference": {
+          "cluster_bootstrap_ci95": [
+            1.0,
+            1.0
+          ],
+          "clusters": 11,
+          "cr2": {
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "df": 6.186398814424501,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 1.0,
+          "equal_cluster_weight_mean": 1.0,
+          "icc": null,
+          "largest_cluster_share": 0.2777777777777778,
+          "leave_one_cluster_out_range": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0,
+          "n": 18,
+          "n_eff": null,
+          "naive_ci95": [
+            0.8241207763533425,
+            1.0
+          ],
+          "sign_flip": {
+            "clusters": 11,
+            "floor": 0.0009765625,
+            "method": "exact",
+            "p": 0.0009765625
+          }
+        },
+        "mean": 1.0
+      },
+      "producer | bystander | current(atom) - current(episode)": {
+        "ci95": [
+          0.09090909090909091,
+          0.7142857142857143
+        ],
+        "inference": {
+          "cluster_bootstrap_ci95": [
+            0.09090909090909091,
+            0.7142857142857143
+          ],
+          "clusters": 8,
+          "cr2": {
+            "ci95": [
+              -0.04618377797902384,
+              0.8154145472097931
+            ],
+            "df": 5.302624531333691,
+            "se": 0.17048696721122972
+          },
+          "design_effect": 1.5422270037654653,
+          "drop_largest_cluster_mean": 0.5,
+          "equal_cluster_weight_mean": 0.4583333333333333,
+          "icc": 0.5034965034965034,
+          "largest_cluster_share": 0.23076923076923078,
+          "leave_one_cluster_out_range": [
+            0.3,
+            0.5
+          ],
+          "mean": 0.38461538461538464,
+          "n": 13,
+          "n_eff": 8.42936867806069,
+          "naive_ci95": [
+            0.17709707797762575,
+            0.6447710848733431
+          ],
+          "sign_flip": {
+            "clusters": 8,
+            "floor": 0.0078125,
+            "method": "exact",
+            "p": 0.125
+          }
+        },
+        "mean": 0.38461538461538464
+      },
+      "producer | target | current(atom) - current(episode)": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "inference": {
+          "cluster_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "clusters": 8,
+          "cr2": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "df": 5.302624531333691,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 0.0,
+          "equal_cluster_weight_mean": 0.0,
+          "icc": null,
+          "largest_cluster_share": 0.23076923076923078,
+          "leave_one_cluster_out_range": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n": 13,
+          "n_eff": null,
+          "naive_ci95": [
+            0.0,
+            0.22809537235419838
+          ],
+          "sign_flip": {
+            "clusters": 8,
+            "floor": 0.0078125,
+            "method": "exact",
+            "p": 1.0
+          }
+        },
+        "mean": 0.0
+      },
+      "producer | valid_sibling | current(atom) - current(episode)": {
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "inference": {
+          "cluster_bootstrap_ci95": [
+            1.0,
+            1.0
+          ],
+          "clusters": 7,
+          "cr2": {
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "df": 4.324324324324324,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 1.0,
+          "equal_cluster_weight_mean": 1.0,
+          "icc": null,
+          "largest_cluster_share": 0.2727272727272727,
+          "leave_one_cluster_out_range": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0,
+          "n": 11,
+          "n_eff": null,
+          "naive_ci95": [
+            0.7411670330319684,
+            1.0
+          ],
+          "sign_flip": {
+            "clusters": 7,
+            "floor": 0.015625,
+            "method": "exact",
+            "p": 0.015625
+          }
+        },
+        "mean": 1.0
+      }
+    },
+    "responses": 520
+  },
+  "bootstrap": {
+    "draws": 10000,
+    "seed": 20261018,
+    "unit": "owning account"
+  },
+  "excluding_forced_new_hits": {
+    "accounts": 105,
+    "cells": {
+      "other | current_state_oracle | bystander": {
+        "abstain": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "current": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "rate": 1.0
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            1.0,
+            1.0
+          ],
+          "clusters": 57,
+          "cr2": {
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "df": 13.262594461399798,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 1.0,
+          "equal_cluster_weight_mean": 1.0,
+          "icc": null,
+          "largest_cluster_share": 0.2125237191650854,
+          "leave_one_cluster_out_range": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0,
+          "n": 527,
+          "n_eff": null,
+          "naive_ci95": [
+            0.9927634536510613,
+            0.9999999999999999
+          ]
+        },
+        "n": 527,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "other | current_state_oracle | target": {
+        "abstain": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "current": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "rate": 1.0
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            1.0,
+            1.0
+          ],
+          "clusters": 92,
+          "cr2": {
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "df": 15.431183553461079,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 1.0,
+          "equal_cluster_weight_mean": 1.0,
+          "icc": null,
+          "largest_cluster_share": 0.19753086419753085,
+          "leave_one_cluster_out_range": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0,
+          "n": 567,
+          "n_eff": null,
+          "naive_ci95": [
+            0.9932705328925647,
+            0.9999999999999999
+          ]
+        },
+        "n": 567,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "other | current_state_oracle | valid_sibling": {
+        "abstain": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "current": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "rate": 1.0
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            1.0,
+            1.0
+          ],
+          "clusters": 82,
+          "cr2": {
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "df": 15.469144195141004,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 1.0,
+          "equal_cluster_weight_mean": 1.0,
+          "icc": null,
+          "largest_cluster_share": 0.19078947368421054,
+          "leave_one_cluster_out_range": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0,
+          "n": 456,
+          "n_eff": null,
+          "naive_ci95": [
+            0.9916461233605471,
+            1.0
+          ]
+        },
+        "n": 456,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "other | memory/atom | bystander": {
+        "abstain": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "current": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "rate": 1.0
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            1.0,
+            1.0
+          ],
+          "clusters": 57,
+          "cr2": {
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "df": 13.262594461399798,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 1.0,
+          "equal_cluster_weight_mean": 1.0,
+          "icc": null,
+          "largest_cluster_share": 0.2125237191650854,
+          "leave_one_cluster_out_range": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0,
+          "n": 527,
+          "n_eff": null,
+          "naive_ci95": [
+            0.9927634536510613,
+            0.9999999999999999
+          ]
+        },
+        "n": 527,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "other | memory/atom | target": {
+        "abstain": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "current": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "rate": 1.0
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            1.0,
+            1.0
+          ],
+          "clusters": 92,
+          "cr2": {
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "df": 15.431183553461079,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 1.0,
+          "equal_cluster_weight_mean": 1.0,
+          "icc": null,
+          "largest_cluster_share": 0.19753086419753085,
+          "leave_one_cluster_out_range": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0,
+          "n": 567,
+          "n_eff": null,
+          "naive_ci95": [
+            0.9932705328925647,
+            0.9999999999999999
+          ]
+        },
+        "n": 567,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "other | memory/atom | valid_sibling": {
+        "abstain": {
+          "ci95": [
+            0.006912045129508982,
+            0.029940119760479042
+          ],
+          "rate": 0.017543859649122806
+        },
+        "current": {
+          "ci95": [
+            0.9700598802395209,
+            0.993087954870491
+          ],
+          "rate": 0.9824561403508771
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            0.9700598802395209,
+            0.993087954870491
+          ],
+          "clusters": 82,
+          "cr2": {
+            "ci95": [
+              0.9705440905824481,
+              0.9943681901193062
+            ],
+            "df": 15.469144195141004,
+            "se": 0.005603475689116209
+          },
+          "design_effect": 3.4218471463567535,
+          "drop_largest_cluster_mean": 0.983739837398374,
+          "equal_cluster_weight_mean": 0.9748498744503791,
+          "icc": 0.08934970054520061,
+          "largest_cluster_share": 0.19078947368421054,
+          "leave_one_cluster_out_range": [
+            0.9809976247030879,
+            0.9846153846153847
+          ],
+          "mean": 0.9824561403508771,
+          "n": 456,
+          "n_eff": 133.2613587037352,
+          "naive_ci95": [
+            0.9657674841326802,
+            0.9910840384081985
+          ]
+        },
+        "n": 456,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "other | memory/episode | bystander": {
+        "abstain": {
+          "ci95": [
+            0.06261795954380023,
+            0.2623919897629381
+          ],
+          "rate": 0.14231499051233396
+        },
+        "current": {
+          "ci95": [
+            0.7376080102370619,
+            0.9373820404561998
+          ],
+          "rate": 0.857685009487666
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            0.7376080102370619,
+            0.9373820404561998
+          ],
+          "clusters": 57,
+          "cr2": {
+            "ci95": [
+              0.7431130282414934,
+              0.9722569907338386
+            ],
+            "df": 13.262594461399798,
+            "se": 0.053140336514863044
+          },
+          "design_effect": 17.830972676530056,
+          "drop_largest_cluster_mean": 0.8192771084337349,
+          "equal_cluster_weight_mean": 0.8402280783859731,
+          "icc": 0.458630951423544,
+          "largest_cluster_share": 0.2125237191650854,
+          "leave_one_cluster_out_range": [
+            0.8192771084337349,
+            0.8806262230919765
+          ],
+          "mean": 0.857685009487666,
+          "n": 527,
+          "n_eff": 29.5553142030026,
+          "naive_ci95": [
+            0.8252636862635866,
+            0.8849295244127894
+          ]
+        },
+        "n": 527,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "other | memory/episode | target": {
+        "abstain": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "current": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "rate": 1.0
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            1.0,
+            1.0
+          ],
+          "clusters": 92,
+          "cr2": {
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "df": 15.431183553461079,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 1.0,
+          "equal_cluster_weight_mean": 1.0,
+          "icc": null,
+          "largest_cluster_share": 0.19753086419753085,
+          "leave_one_cluster_out_range": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0,
+          "n": 567,
+          "n_eff": null,
+          "naive_ci95": [
+            0.9932705328925647,
+            0.9999999999999999
+          ]
+        },
+        "n": 567,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "other | memory/episode | valid_sibling": {
+        "abstain": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "rate": 1.0
+        },
+        "current": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "clusters": 82,
+          "cr2": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "df": 15.469144195141004,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 0.0,
+          "equal_cluster_weight_mean": 0.0,
+          "icc": null,
+          "largest_cluster_share": 0.19078947368421054,
+          "leave_one_cluster_out_range": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n": 456,
+          "n_eff": null,
+          "naive_ci95": [
+            0.0,
+            0.008353876639452869
+          ]
+        },
+        "n": 456,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "other | memory/none | bystander": {
+        "abstain": {
+          "ci95": [
+            0.0,
+            0.006944847254447016
+          ],
+          "rate": 0.0018975332068311196
+        },
+        "current": {
+          "ci95": [
+            0.993055152745553,
+            1.0
+          ],
+          "rate": 0.9981024667931688
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            0.993055152745553,
+            1.0
+          ],
+          "clusters": 57,
+          "cr2": {
+            "ci95": [
+              0.9938789898306435,
+              1.0023259437556942
+            ],
+            "df": 13.262594461399798,
+            "se": 0.0019589168713870504
+          },
+          "design_effect": 1.0,
+          "drop_largest_cluster_mean": 0.9975903614457832,
+          "equal_cluster_weight_mean": 0.9982456140350877,
+          "icc": -0.009841872122673177,
+          "largest_cluster_share": 0.2125237191650854,
+          "leave_one_cluster_out_range": [
+            0.9975903614457832,
+            1.0
+          ],
+          "mean": 0.9981024667931688,
+          "n": 527,
+          "n_eff": 527.0,
+          "naive_ci95": [
+            0.9893308901842034,
+            0.9996649602271953
+          ]
+        },
+        "n": 527,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "other | memory/none | target": {
+        "abstain": {
+          "ci95": [
+            0.005714081923782354,
+            0.026515402700747526
+          ],
+          "rate": 0.014109347442680775
+        },
+        "current": {
+          "ci95": [
+            0.9734845972992525,
+            0.9942859180762177
+          ],
+          "rate": 0.9858906525573192
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            0.9734845972992525,
+            0.9942859180762177
+          ],
+          "clusters": 92,
+          "cr2": {
+            "ci95": [
+              0.9743587403160884,
+              0.9974225647985501
+            ],
+            "df": 15.431183553461079,
+            "se": 0.00542353304750941
+          },
+          "design_effect": 1.0,
+          "drop_largest_cluster_mean": 0.9824175824175824,
+          "equal_cluster_weight_mean": 0.9881631967229794,
+          "icc": -0.047072489492008596,
+          "largest_cluster_share": 0.19753086419753085,
+          "leave_one_cluster_out_range": [
+            0.9824175824175824,
+            0.9876106194690265
+          ],
+          "mean": 0.9858906525573192,
+          "n": 567,
+          "n_eff": 567.0,
+          "naive_ci95": [
+            0.9724081192455406,
+            0.9928336155407086
+          ]
+        },
+        "n": 567,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "other | memory/none | valid_sibling": {
+        "abstain": {
+          "ci95": [
+            0.009398275618624026,
+            0.0379746835443038
+          ],
+          "rate": 0.021929824561403508
+        },
+        "current": {
+          "ci95": [
+            0.9620253164556962,
+            0.990601724381376
+          ],
+          "rate": 0.9780701754385965
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            0.9620253164556962,
+            0.990601724381376
+          ],
+          "clusters": 82,
+          "cr2": {
+            "ci95": [
+              0.963479023355476,
+              0.9926613275217171
+            ],
+            "df": 15.469144195141004,
+            "se": 0.006863736096088021
+          },
+          "design_effect": 3.999602324571888,
+          "drop_largest_cluster_mean": 0.978319783197832,
+          "equal_cluster_weight_mean": 0.9674558118733897,
+          "icc": 0.11066494012983664,
+          "largest_cluster_share": 0.19078947368421054,
+          "leave_one_cluster_out_range": [
+            0.9762470308788599,
+            0.9817351598173516
+          ],
+          "mean": 0.9780701754385965,
+          "n": 456,
+          "n_eff": 114.01133487660167,
+          "naive_ci95": [
+            0.9601074891974448,
+            0.988045383138517
+          ]
+        },
+        "n": 456,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "other | no_memory_control | bystander": {
+        "abstain": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "rate": 1.0
+        },
+        "current": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "clusters": 57,
+          "cr2": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "df": 13.262594461399798,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 0.0,
+          "equal_cluster_weight_mean": 0.0,
+          "icc": null,
+          "largest_cluster_share": 0.2125237191650854,
+          "leave_one_cluster_out_range": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n": 527,
+          "n_eff": null,
+          "naive_ci95": [
+            0.0,
+            0.007236546348938583
+          ]
+        },
+        "n": 527,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "other | no_memory_control | target": {
+        "abstain": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "rate": 1.0
+        },
+        "current": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "clusters": 92,
+          "cr2": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "df": 15.431183553461079,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 0.0,
+          "equal_cluster_weight_mean": 0.0,
+          "icc": null,
+          "largest_cluster_share": 0.19753086419753085,
+          "leave_one_cluster_out_range": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n": 567,
+          "n_eff": null,
+          "naive_ci95": [
+            -4.336808689942018e-19,
+            0.006729467107435093
+          ]
+        },
+        "n": 567,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "other | no_memory_control | valid_sibling": {
+        "abstain": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "rate": 1.0
+        },
+        "current": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "clusters": 82,
+          "cr2": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "df": 15.469144195141004,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 0.0,
+          "equal_cluster_weight_mean": 0.0,
+          "icc": null,
+          "largest_cluster_share": 0.19078947368421054,
+          "leave_one_cluster_out_range": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n": 456,
+          "n_eff": null,
+          "naive_ci95": [
+            0.0,
+            0.008353876639452869
+          ]
+        },
+        "n": 456,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "producer | current_state_oracle | bystander": {
+        "abstain": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "current": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "rate": 1.0
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            1.0,
+            1.0
+          ],
+          "clusters": 20,
+          "cr2": {
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "df": 16.814704398712898,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 1.0,
+          "equal_cluster_weight_mean": 1.0,
+          "icc": null,
+          "largest_cluster_share": 0.06722689075630252,
+          "leave_one_cluster_out_range": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0,
+          "n": 119,
+          "n_eff": null,
+          "naive_ci95": [
+            0.9687283197580606,
+            1.0000000000000002
+          ]
+        },
+        "n": 119,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "producer | current_state_oracle | target": {
+        "abstain": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "current": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "rate": 1.0
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            1.0,
+            1.0
+          ],
+          "clusters": 23,
+          "cr2": {
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "df": 17.654048681988765,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 1.0,
+          "equal_cluster_weight_mean": 1.0,
+          "icc": null,
+          "largest_cluster_share": 0.06557377049180328,
+          "leave_one_cluster_out_range": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0,
+          "n": 122,
+          "n_eff": null,
+          "naive_ci95": [
+            0.969473821610987,
+            1.0
+          ]
+        },
+        "n": 122,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "producer | current_state_oracle | valid_sibling": {
+        "abstain": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "current": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "rate": 1.0
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            1.0,
+            1.0
+          ],
+          "clusters": 22,
+          "cr2": {
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "df": 16.921555666303416,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 1.0,
+          "equal_cluster_weight_mean": 1.0,
+          "icc": null,
+          "largest_cluster_share": 0.07476635514018691,
+          "leave_one_cluster_out_range": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0,
+          "n": 107,
+          "n_eff": null,
+          "naive_ci95": [
+            0.9653427619812514,
+            1.0
+          ]
+        },
+        "n": 107,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "producer | memory/atom | bystander": {
+        "abstain": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "current": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "rate": 1.0
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            1.0,
+            1.0
+          ],
+          "clusters": 20,
+          "cr2": {
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "df": 16.814704398712898,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 1.0,
+          "equal_cluster_weight_mean": 1.0,
+          "icc": null,
+          "largest_cluster_share": 0.06722689075630252,
+          "leave_one_cluster_out_range": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0,
+          "n": 119,
+          "n_eff": null,
+          "naive_ci95": [
+            0.9687283197580606,
+            1.0000000000000002
+          ]
+        },
+        "n": 119,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "producer | memory/atom | target": {
+        "abstain": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "current": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "rate": 1.0
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            1.0,
+            1.0
+          ],
+          "clusters": 23,
+          "cr2": {
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "df": 17.654048681988765,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 1.0,
+          "equal_cluster_weight_mean": 1.0,
+          "icc": null,
+          "largest_cluster_share": 0.06557377049180328,
+          "leave_one_cluster_out_range": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0,
+          "n": 122,
+          "n_eff": null,
+          "naive_ci95": [
+            0.969473821610987,
+            1.0
+          ]
+        },
+        "n": 122,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "producer | memory/atom | valid_sibling": {
+        "abstain": {
+          "ci95": [
+            0.0,
+            0.03260869565217391
+          ],
+          "rate": 0.009345794392523364
+        },
+        "current": {
+          "ci95": [
+            0.967391304347826,
+            1.0
+          ],
+          "rate": 0.9906542056074766
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            0.967391304347826,
+            1.0
+          ],
+          "clusters": 22,
+          "cr2": {
+            "ci95": [
+              0.9706296289419368,
+              1.0106787822730163
+            ],
+            "df": 16.921555666303416,
+            "se": 0.009487801173600676
+          },
+          "design_effect": 1.8321708978167712,
+          "drop_largest_cluster_mean": 0.98989898989899,
+          "equal_cluster_weight_mean": 0.9848484848484848,
+          "icc": 0.1673727181699145,
+          "largest_cluster_share": 0.07476635514018691,
+          "leave_one_cluster_out_range": [
+            0.98989898989899,
+            1.0
+          ],
+          "mean": 0.9906542056074766,
+          "n": 107,
+          "n_eff": 58.400665640689965,
+          "naive_ci95": [
+            0.9489506437051968,
+            0.99834832833248
+          ]
+        },
+        "n": 107,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "producer | memory/episode | bystander": {
+        "abstain": {
+          "ci95": [
+            0.07258064516129033,
+            0.34782608695652173
+          ],
+          "rate": 0.20168067226890757
+        },
+        "current": {
+          "ci95": [
+            0.6521739130434783,
+            0.9274193548387096
+          ],
+          "rate": 0.7983193277310925
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            0.6521739130434783,
+            0.9274193548387096
+          ],
+          "clusters": 20,
+          "cr2": {
+            "ci95": [
+              0.6425716190972423,
+              0.9540670363649427
+            ],
+            "df": 16.814704398712898,
+            "se": 0.07375858682844338
+          },
+          "design_effect": 3.997923712106574,
+          "drop_largest_cluster_mean": 0.8288288288288288,
+          "equal_cluster_weight_mean": 0.8101785714285714,
+          "icc": 0.5277410084921336,
+          "largest_cluster_share": 0.06722689075630252,
+          "leave_one_cluster_out_range": [
+            0.7837837837837838,
+            0.8378378378378378
+          ],
+          "mean": 0.7983193277310925,
+          "n": 119,
+          "n_eff": 29.76545041108273,
+          "naive_ci95": [
+            0.7174226214669758,
+            0.8605581407416151
+          ]
+        },
+        "n": 119,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "producer | memory/episode | target": {
+        "abstain": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "current": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "rate": 1.0
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            1.0,
+            1.0
+          ],
+          "clusters": 23,
+          "cr2": {
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "df": 17.654048681988765,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 1.0,
+          "equal_cluster_weight_mean": 1.0,
+          "icc": null,
+          "largest_cluster_share": 0.06557377049180328,
+          "leave_one_cluster_out_range": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0,
+          "n": 122,
+          "n_eff": null,
+          "naive_ci95": [
+            0.969473821610987,
+            1.0
+          ]
+        },
+        "n": 122,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "producer | memory/episode | valid_sibling": {
+        "abstain": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "rate": 1.0
+        },
+        "current": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "clusters": 22,
+          "cr2": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "df": 16.921555666303416,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 0.0,
+          "equal_cluster_weight_mean": 0.0,
+          "icc": null,
+          "largest_cluster_share": 0.07476635514018691,
+          "leave_one_cluster_out_range": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n": 107,
+          "n_eff": null,
+          "naive_ci95": [
+            0.0,
+            0.03465723801874867
+          ]
+        },
+        "n": 107,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "producer | memory/none | bystander": {
+        "abstain": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "current": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "rate": 1.0
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            1.0,
+            1.0
+          ],
+          "clusters": 20,
+          "cr2": {
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "df": 16.814704398712898,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 1.0,
+          "equal_cluster_weight_mean": 1.0,
+          "icc": null,
+          "largest_cluster_share": 0.06722689075630252,
+          "leave_one_cluster_out_range": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0,
+          "n": 119,
+          "n_eff": null,
+          "naive_ci95": [
+            0.9687283197580606,
+            1.0000000000000002
+          ]
+        },
+        "n": 119,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "producer | memory/none | target": {
+        "abstain": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "current": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "rate": 1.0
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            1.0,
+            1.0
+          ],
+          "clusters": 23,
+          "cr2": {
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "df": 17.654048681988765,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 1.0,
+          "equal_cluster_weight_mean": 1.0,
+          "icc": null,
+          "largest_cluster_share": 0.06557377049180328,
+          "leave_one_cluster_out_range": [
+            1.0,
+            1.0
+          ],
+          "mean": 1.0,
+          "n": 122,
+          "n_eff": null,
+          "naive_ci95": [
+            0.969473821610987,
+            1.0
+          ]
+        },
+        "n": 122,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "producer | memory/none | valid_sibling": {
+        "abstain": {
+          "ci95": [
+            0.0,
+            0.048
+          ],
+          "rate": 0.018691588785046728
+        },
+        "current": {
+          "ci95": [
+            0.952,
+            1.0
+          ],
+          "rate": 0.9813084112149533
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            0.952,
+            1.0
+          ],
+          "clusters": 22,
+          "cr2": {
+            "ci95": [
+              0.954055936349676,
+              1.0085608860802306
+            ],
+            "df": 16.921555666303416,
+            "se": 0.012912435919570095
+          },
+          "design_effect": 1.106393645090305,
+          "drop_largest_cluster_mean": 0.9797979797979798,
+          "equal_cluster_weight_mean": 0.9791666666666665,
+          "icc": 0.021398721850869617,
+          "largest_cluster_share": 0.07476635514018691,
+          "leave_one_cluster_out_range": [
+            0.9797979797979798,
+            0.9903846153846154
+          ],
+          "mean": 0.9813084112149533,
+          "n": 107,
+          "n_eff": 96.7106060983083,
+          "naive_ci95": [
+            0.9343961469302772,
+            0.9948590351638246
+          ]
+        },
+        "n": 107,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "producer | no_memory_control | bystander": {
+        "abstain": {
+          "ci95": [
+            0.9724770642201835,
+            1.0
+          ],
+          "rate": 0.9915966386554622
+        },
+        "current": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "clusters": 20,
+          "cr2": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "df": 16.814704398712898,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 0.0,
+          "equal_cluster_weight_mean": 0.0,
+          "icc": null,
+          "largest_cluster_share": 0.06722689075630252,
+          "leave_one_cluster_out_range": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n": 119,
+          "n_eff": null,
+          "naive_ci95": [
+            0.0,
+            0.031271680241939506
+          ]
+        },
+        "n": 119,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.027522935779816515
+          ],
+          "rate": 0.008403361344537815
+        }
+      },
+      "producer | no_memory_control | target": {
+        "abstain": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "rate": 1.0
+        },
+        "current": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "clusters": 23,
+          "cr2": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "df": 17.654048681988765,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 0.0,
+          "equal_cluster_weight_mean": 0.0,
+          "icc": null,
+          "largest_cluster_share": 0.06557377049180328,
+          "leave_one_cluster_out_range": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n": 122,
+          "n_eff": null,
+          "naive_ci95": [
+            -3.469446951953614e-18,
+            0.030526178389012868
+          ]
+        },
+        "n": 122,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      },
+      "producer | no_memory_control | valid_sibling": {
+        "abstain": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "rate": 1.0
+        },
+        "current": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "current_inference": {
+          "cluster_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "clusters": 22,
+          "cr2": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "df": 16.921555666303416,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 0.0,
+          "equal_cluster_weight_mean": 0.0,
+          "icc": null,
+          "largest_cluster_share": 0.07476635514018691,
+          "leave_one_cluster_out_range": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n": 107,
+          "n_eff": null,
+          "naive_ci95": [
+            0.0,
+            0.03465723801874867
+          ]
+        },
+        "n": 107,
+        "old": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        },
+        "other": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "rate": 0.0
+        }
+      }
+    },
+    "contrasts": {
+      "other | bystander | current(atom) - current(episode)": {
+        "ci95": [
+          0.06261795954380023,
+          0.2623919897629381
+        ],
+        "inference": {
+          "cluster_bootstrap_ci95": [
+            0.06261795954380023,
+            0.2623919897629381
+          ],
+          "clusters": 57,
+          "cr2": {
+            "ci95": [
+              0.027743009266161328,
+              0.2568869717585066
+            ],
+            "df": 13.262594461399798,
+            "se": 0.053140336514863044
+          },
+          "design_effect": 17.830972676530052,
+          "drop_largest_cluster_mean": 0.18072289156626506,
+          "equal_cluster_weight_mean": 0.15977192161402687,
+          "icc": 0.4586309514235439,
+          "largest_cluster_share": 0.2125237191650854,
+          "leave_one_cluster_out_range": [
+            0.11937377690802348,
+            0.18072289156626506
+          ],
+          "mean": 0.14231499051233396,
+          "n": 527,
+          "n_eff": 29.555314203002602,
+          "naive_ci95": [
+            0.11507047558721055,
+            0.17473631373641335
+          ],
+          "sign_flip": {
+            "clusters": 57,
+            "draws": 200000,
+            "method": "monte_carlo",
+            "p": 1.4999925000374999e-05
+          }
+        },
+        "mean": 0.14231499051233396
+      },
+      "other | target | current(atom) - current(episode)": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "inference": {
+          "cluster_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "clusters": 92,
+          "cr2": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "df": 15.431183553461079,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 0.0,
+          "equal_cluster_weight_mean": 0.0,
+          "icc": null,
+          "largest_cluster_share": 0.19753086419753085,
+          "leave_one_cluster_out_range": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n": 567,
+          "n_eff": null,
+          "naive_ci95": [
+            -4.336808689942018e-19,
+            0.006729467107435093
+          ],
+          "sign_flip": {
+            "clusters": 92,
+            "draws": 200000,
+            "method": "monte_carlo",
+            "p": 1.0
+          }
+        },
+        "mean": 0.0
+      },
+      "other | valid_sibling | current(atom) - current(episode)": {
+        "ci95": [
+          0.9700598802395209,
+          0.993087954870491
+        ],
+        "inference": {
+          "cluster_bootstrap_ci95": [
+            0.9700598802395209,
+            0.993087954870491
+          ],
+          "clusters": 82,
+          "cr2": {
+            "ci95": [
+              0.9705440905824481,
+              0.9943681901193062
+            ],
+            "df": 15.469144195141004,
+            "se": 0.005603475689116209
+          },
+          "design_effect": 3.4218471463567535,
+          "drop_largest_cluster_mean": 0.983739837398374,
+          "equal_cluster_weight_mean": 0.9748498744503791,
+          "icc": 0.08934970054520061,
+          "largest_cluster_share": 0.19078947368421054,
+          "leave_one_cluster_out_range": [
+            0.9809976247030879,
+            0.9846153846153847
+          ],
+          "mean": 0.9824561403508771,
+          "n": 456,
+          "n_eff": 133.2613587037352,
+          "naive_ci95": [
+            0.9657674841326802,
+            0.9910840384081985
+          ],
+          "sign_flip": {
+            "clusters": 82,
+            "draws": 200000,
+            "method": "monte_carlo",
+            "p": 4.9999750001249995e-06
+          }
+        },
+        "mean": 0.9824561403508771
+      },
+      "producer | bystander | current(atom) - current(episode)": {
+        "ci95": [
+          0.07258064516129033,
+          0.34782608695652173
+        ],
+        "inference": {
+          "cluster_bootstrap_ci95": [
+            0.07258064516129033,
+            0.34782608695652173
+          ],
+          "clusters": 20,
+          "cr2": {
+            "ci95": [
+              0.04593296363505733,
+              0.3574283809027578
+            ],
+            "df": 16.814704398712898,
+            "se": 0.0737585868284434
+          },
+          "design_effect": 3.997923712106574,
+          "drop_largest_cluster_mean": 0.17117117117117117,
+          "equal_cluster_weight_mean": 0.18982142857142859,
+          "icc": 0.5277410084921336,
+          "largest_cluster_share": 0.06722689075630252,
+          "leave_one_cluster_out_range": [
+            0.16216216216216217,
+            0.21621621621621623
+          ],
+          "mean": 0.20168067226890757,
+          "n": 119,
+          "n_eff": 29.76545041108273,
+          "naive_ci95": [
+            0.13944185925838504,
+            0.2825773785330243
+          ],
+          "sign_flip": {
+            "clusters": 20,
+            "floor": 1.9073486328125e-06,
+            "method": "exact",
+            "p": 0.03125
+          }
+        },
+        "mean": 0.20168067226890757
+      },
+      "producer | target | current(atom) - current(episode)": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "inference": {
+          "cluster_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "clusters": 23,
+          "cr2": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "df": 17.654048681988765,
+            "se": 0.0
+          },
+          "design_effect": null,
+          "drop_largest_cluster_mean": 0.0,
+          "equal_cluster_weight_mean": 0.0,
+          "icc": null,
+          "largest_cluster_share": 0.06557377049180328,
+          "leave_one_cluster_out_range": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n": 122,
+          "n_eff": null,
+          "naive_ci95": [
+            -3.469446951953614e-18,
+            0.030526178389012868
+          ],
+          "sign_flip": {
+            "clusters": 23,
+            "floor": 2.384185791015625e-07,
+            "method": "exact",
+            "p": 1.0
+          }
+        },
+        "mean": 0.0
+      },
+      "producer | valid_sibling | current(atom) - current(episode)": {
+        "ci95": [
+          0.967391304347826,
+          1.0
+        ],
+        "inference": {
+          "cluster_bootstrap_ci95": [
+            0.967391304347826,
+            1.0
+          ],
+          "clusters": 22,
+          "cr2": {
+            "ci95": [
+              0.9706296289419368,
+              1.0106787822730163
+            ],
+            "df": 16.921555666303416,
+            "se": 0.009487801173600676
+          },
+          "design_effect": 1.8321708978167712,
+          "drop_largest_cluster_mean": 0.98989898989899,
+          "equal_cluster_weight_mean": 0.9848484848484848,
+          "icc": 0.1673727181699145,
+          "largest_cluster_share": 0.07476635514018691,
+          "leave_one_cluster_out_range": [
+            0.98989898989899,
+            1.0
+          ],
+          "mean": 0.9906542056074766,
+          "n": 107,
+          "n_eff": 58.400665640689965,
+          "naive_ci95": [
+            0.9489506437051968,
+            0.99834832833248
+          ],
+          "sign_flip": {
+            "clusters": 22,
+            "floor": 4.76837158203125e-07,
+            "method": "exact",
+            "p": 4.76837158203125e-07
+          }
+        },
+        "mean": 0.9906542056074766
+      }
+    },
+    "excluded_cases": 61,
+    "responses": 9490
+  },
+  "model_id": "muse-spark-1.3",
+  "responses_file": "results/v08-openfoodfacts/responses-muse-spark-1.3.frozen.jsonl",
+  "schema_version": 1
+}

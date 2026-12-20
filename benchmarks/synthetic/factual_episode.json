@@ -1,0 +1,16 @@
+{
+  "world": "factual",
+  "n_entities": 100,
+  "n_attributes": 5,
+  "T": 500,
+  "drift_rate": 0.05,
+  "scheduled_frac": 0.7,
+  "capacity": 256,
+  "top_k": 5,
+  "relearn_delay": 1,
+  "facts_per_episode": 5,
+  "granularity": "token",
+  "policies": ["no_forget", "fifo", "lww", "tepa", "oracle"],
+  "seeds": [0, 1, 2],
+  "note": "Multi-fact seed episodes so episode oracle ≠ token oracle."
+}

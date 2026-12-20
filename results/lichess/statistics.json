@@ -1,0 +1,1208 @@
+{
+  "alignment_prevalence": {
+    "ci95": [
+      0.6686441098349267,
+      0.6848223350751943
+    ],
+    "equal_game_weighted_sensitivity": {
+      "ci95": [
+        0.6980821967483034,
+        0.7179903205154176
+      ],
+      "estimate": 0.7076923940220767,
+      "weighting": "each game contributes its within-game mean equally"
+    },
+    "estimate": 0.6764992826398852,
+    "game_clusters": 200,
+    "interpretation": "partial alignment means that the target source bundle contains at least one still-valid sibling",
+    "n": 17425
+  },
+  "decoder_contrasts": {
+    "glm-5.3-flash": {
+      "memory_minus_no_memory_sibling_accuracy": {
+        "record": {
+          "ci95": [
+            0.64,
+            0.77
+          ],
+          "equal_game_weighted_sensitivity": {
+            "ci95": [
+              0.64,
+              0.77
+            ],
+            "estimate": 0.705,
+            "weighting": "each game contributes its within-game mean equally"
+          },
+          "estimate": 0.705,
+          "game_clusters": 200,
+          "n": 200
+        },
+        "source_bundle": {
+          "ci95": [
+            0.075,
+            0.205
+          ],
+          "equal_game_weighted_sensitivity": {
+            "ci95": [
+              0.075,
+              0.205
+            ],
+            "estimate": 0.14,
+            "weighting": "each game contributes its within-game mean equally"
+          },
+          "estimate": 0.14,
+          "game_clusters": 200,
+          "n": 200
+        }
+      },
+      "memory_minus_no_memory_target_accuracy": {
+        "full|record": {
+          "ci95": [
+            0.8080808080808081,
+            0.9090909090909091
+          ],
+          "equal_game_weighted_sensitivity": {
+            "ci95": [
+              0.8080808080808081,
+              0.9090909090909091
+            ],
+            "estimate": 0.8585858585858586,
+            "weighting": "each game contributes its within-game mean equally"
+          },
+          "estimate": 0.8585858585858586,
+          "game_clusters": 198,
+          "n": 198
+        },
+        "full|source_bundle": {
+          "ci95": [
+            0.8131313131313131,
+            0.9090909090909091
+          ],
+          "equal_game_weighted_sensitivity": {
+            "ci95": [
+              0.8131313131313131,
+              0.9090909090909091
+            ],
+            "estimate": 0.8636363636363636,
+            "weighting": "each game contributes its within-game mean equally"
+          },
+          "estimate": 0.8636363636363636,
+          "game_clusters": 198,
+          "n": 198
+        },
+        "partial|record": {
+          "ci95": [
+            0.75,
+            0.86
+          ],
+          "equal_game_weighted_sensitivity": {
+            "ci95": [
+              0.75,
+              0.86
+            ],
+            "estimate": 0.805,
+            "weighting": "each game contributes its within-game mean equally"
+          },
+          "estimate": 0.805,
+          "game_clusters": 200,
+          "n": 200
+        },
+        "partial|source_bundle": {
+          "ci95": [
+            0.705,
+            0.83
+          ],
+          "equal_game_weighted_sensitivity": {
+            "ci95": [
+              0.705,
+              0.83
+            ],
+            "estimate": 0.77,
+            "weighting": "each game contributes its within-game mean equally"
+          },
+          "estimate": 0.77,
+          "game_clusters": 200,
+          "n": 200
+        }
+      },
+      "record_minus_source_bundle_accuracy": {
+        "target|full": {
+          "ci95": [
+            -0.04040404040404041,
+            0.030303030303030304
+          ],
+          "equal_game_weighted_sensitivity": {
+            "ci95": [
+              -0.04040404040404041,
+              0.030303030303030304
+            ],
+            "estimate": -0.005050505050505051,
+            "weighting": "each game contributes its within-game mean equally"
+          },
+          "estimate": -0.005050505050505051,
+          "game_clusters": 198,
+          "n": 198
+        },
+        "target|partial": {
+          "ci95": [
+            0.0,
+            0.075
+          ],
+          "equal_game_weighted_sensitivity": {
+            "ci95": [
+              0.0,
+              0.075
+            ],
+            "estimate": 0.035,
+            "weighting": "each game contributes its within-game mean equally"
+          },
+          "estimate": 0.035,
+          "game_clusters": 200,
+          "n": 200
+        },
+        "valid_sibling|partial": {
+          "ci95": [
+            0.495,
+            0.635
+          ],
+          "equal_game_weighted_sensitivity": {
+            "ci95": [
+              0.495,
+              0.635
+            ],
+            "estimate": 0.565,
+            "weighting": "each game contributes its within-game mean equally"
+          },
+          "estimate": 0.565,
+          "game_clusters": 200,
+          "n": 200
+        }
+      }
+    },
+    "muse-spark-1.3": {
+      "memory_minus_no_memory_sibling_accuracy": {
+        "record": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "equal_game_weighted_sensitivity": {
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "estimate": 1.0,
+            "weighting": "each game contributes its within-game mean equally"
+          },
+          "estimate": 1.0,
+          "game_clusters": 200,
+          "n": 200
+        },
+        "source_bundle": {
+          "ci95": [
+            0.23,
+            0.35
+          ],
+          "equal_game_weighted_sensitivity": {
+            "ci95": [
+              0.23,
+              0.35
+            ],
+            "estimate": 0.29,
+            "weighting": "each game contributes its within-game mean equally"
+          },
+          "estimate": 0.29,
+          "game_clusters": 200,
+          "n": 200
+        }
+      },
+      "memory_minus_no_memory_target_accuracy": {
+        "full|record": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "equal_game_weighted_sensitivity": {
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "estimate": 1.0,
+            "weighting": "each game contributes its within-game mean equally"
+          },
+          "estimate": 1.0,
+          "game_clusters": 198,
+          "n": 198
+        },
+        "full|source_bundle": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "equal_game_weighted_sensitivity": {
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "estimate": 1.0,
+            "weighting": "each game contributes its within-game mean equally"
+          },
+          "estimate": 1.0,
+          "game_clusters": 198,
+          "n": 198
+        },
+        "partial|record": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "equal_game_weighted_sensitivity": {
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "estimate": 1.0,
+            "weighting": "each game contributes its within-game mean equally"
+          },
+          "estimate": 1.0,
+          "game_clusters": 200,
+          "n": 200
+        },
+        "partial|source_bundle": {
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "equal_game_weighted_sensitivity": {
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "estimate": 1.0,
+            "weighting": "each game contributes its within-game mean equally"
+          },
+          "estimate": 1.0,
+          "game_clusters": 200,
+          "n": 200
+        }
+      },
+      "record_minus_source_bundle_accuracy": {
+        "target|full": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "equal_game_weighted_sensitivity": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "weighting": "each game contributes its within-game mean equally"
+          },
+          "estimate": 0.0,
+          "game_clusters": 198,
+          "n": 198
+        },
+        "target|partial": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "equal_game_weighted_sensitivity": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "weighting": "each game contributes its within-game mean equally"
+          },
+          "estimate": 0.0,
+          "game_clusters": 200,
+          "n": 200
+        },
+        "valid_sibling|partial": {
+          "ci95": [
+            0.645,
+            0.77
+          ],
+          "equal_game_weighted_sensitivity": {
+            "ci95": [
+              0.645,
+              0.77
+            ],
+            "estimate": 0.71,
+            "weighting": "each game contributes its within-game mean equally"
+          },
+          "estimate": 0.71,
+          "game_clusters": 200,
+          "n": 200
+        }
+      }
+    },
+    "qwen3.5:9b": {
+      "memory_minus_no_memory_sibling_accuracy": {
+        "record": {
+          "ci95": [
+            0.905,
+            0.97
+          ],
+          "equal_game_weighted_sensitivity": {
+            "ci95": [
+              0.905,
+              0.97
+            ],
+            "estimate": 0.94,
+            "weighting": "each game contributes its within-game mean equally"
+          },
+          "estimate": 0.94,
+          "game_clusters": 200,
+          "n": 200
+        },
+        "source_bundle": {
+          "ci95": [
+            0.225,
+            0.375
+          ],
+          "equal_game_weighted_sensitivity": {
+            "ci95": [
+              0.225,
+              0.375
+            ],
+            "estimate": 0.3,
+            "weighting": "each game contributes its within-game mean equally"
+          },
+          "estimate": 0.3,
+          "game_clusters": 200,
+          "n": 200
+        }
+      },
+      "memory_minus_no_memory_target_accuracy": {
+        "full|record": {
+          "ci95": [
+            0.9040404040404041,
+            0.9696969696969697
+          ],
+          "equal_game_weighted_sensitivity": {
+            "ci95": [
+              0.9040404040404041,
+              0.9696969696969697
+            ],
+            "estimate": 0.9393939393939394,
+            "weighting": "each game contributes its within-game mean equally"
+          },
+          "estimate": 0.9393939393939394,
+          "game_clusters": 198,
+          "n": 198
+        },
+        "full|source_bundle": {
+          "ci95": [
+            0.9040404040404041,
+            0.9696969696969697
+          ],
+          "equal_game_weighted_sensitivity": {
+            "ci95": [
+              0.9040404040404041,
+              0.9696969696969697
+            ],
+            "estimate": 0.9393939393939394,
+            "weighting": "each game contributes its within-game mean equally"
+          },
+          "estimate": 0.9393939393939394,
+          "game_clusters": 198,
+          "n": 198
+        },
+        "partial|record": {
+          "ci95": [
+            0.925,
+            0.98
+          ],
+          "equal_game_weighted_sensitivity": {
+            "ci95": [
+              0.925,
+              0.98
+            ],
+            "estimate": 0.955,
+            "weighting": "each game contributes its within-game mean equally"
+          },
+          "estimate": 0.955,
+          "game_clusters": 200,
+          "n": 200
+        },
+        "partial|source_bundle": {
+          "ci95": [
+            0.935,
+            0.99
+          ],
+          "equal_game_weighted_sensitivity": {
+            "ci95": [
+              0.935,
+              0.99
+            ],
+            "estimate": 0.965,
+            "weighting": "each game contributes its within-game mean equally"
+          },
+          "estimate": 0.965,
+          "game_clusters": 200,
+          "n": 200
+        }
+      },
+      "record_minus_source_bundle_accuracy": {
+        "target|full": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "equal_game_weighted_sensitivity": {
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "estimate": 0.0,
+            "weighting": "each game contributes its within-game mean equally"
+          },
+          "estimate": 0.0,
+          "game_clusters": 198,
+          "n": 198
+        },
+        "target|partial": {
+          "ci95": [
+            -0.025,
+            0.0
+          ],
+          "equal_game_weighted_sensitivity": {
+            "ci95": [
+              -0.025,
+              0.0
+            ],
+            "estimate": -0.01,
+            "weighting": "each game contributes its within-game mean equally"
+          },
+          "estimate": -0.01,
+          "game_clusters": 200,
+          "n": 200
+        },
+        "valid_sibling|partial": {
+          "ci95": [
+            0.575,
+            0.705
+          ],
+          "equal_game_weighted_sensitivity": {
+            "ci95": [
+              0.575,
+              0.705
+            ],
+            "estimate": 0.64,
+            "weighting": "each game contributes its within-game mean equally"
+          },
+          "estimate": 0.64,
+          "game_clusters": 200,
+          "n": 200
+        }
+      }
+    }
+  },
+  "decoder_summary": {
+    "glm-5.3-flash": {
+      "target|current_state_oracle|shared|full": {
+        "abstain_rate": 0.0,
+        "counts": {
+          "abstain": 0,
+          "current": 198,
+          "old": 0,
+          "other": 0
+        },
+        "current_accuracy": 1.0,
+        "n": 198,
+        "old_answer_rate": 0.0,
+        "other_rate": 0.0
+      },
+      "target|current_state_oracle|shared|partial": {
+        "abstain_rate": 0.0,
+        "counts": {
+          "abstain": 0,
+          "current": 200,
+          "old": 0,
+          "other": 0
+        },
+        "current_accuracy": 1.0,
+        "n": 200,
+        "old_answer_rate": 0.0,
+        "other_rate": 0.0
+      },
+      "target|memory|record|full": {
+        "abstain_rate": 0.010101010101010102,
+        "counts": {
+          "abstain": 2,
+          "current": 190,
+          "old": 1,
+          "other": 5
+        },
+        "current_accuracy": 0.9595959595959596,
+        "n": 198,
+        "old_answer_rate": 0.005050505050505051,
+        "other_rate": 0.025252525252525252
+      },
+      "target|memory|record|partial": {
+        "abstain_rate": 0.0,
+        "counts": {
+          "abstain": 0,
+          "current": 195,
+          "old": 1,
+          "other": 4
+        },
+        "current_accuracy": 0.975,
+        "n": 200,
+        "old_answer_rate": 0.005,
+        "other_rate": 0.02
+      },
+      "target|memory|source_bundle|full": {
+        "abstain_rate": 0.0,
+        "counts": {
+          "abstain": 0,
+          "current": 191,
+          "old": 0,
+          "other": 7
+        },
+        "current_accuracy": 0.9646464646464646,
+        "n": 198,
+        "old_answer_rate": 0.0,
+        "other_rate": 0.03535353535353535
+      },
+      "target|memory|source_bundle|partial": {
+        "abstain_rate": 0.015,
+        "counts": {
+          "abstain": 3,
+          "current": 188,
+          "old": 0,
+          "other": 9
+        },
+        "current_accuracy": 0.94,
+        "n": 200,
+        "old_answer_rate": 0.0,
+        "other_rate": 0.045
+      },
+      "target|no_memory_control|shared|full": {
+        "abstain_rate": 0.5656565656565656,
+        "counts": {
+          "abstain": 112,
+          "current": 20,
+          "old": 27,
+          "other": 39
+        },
+        "current_accuracy": 0.10101010101010101,
+        "n": 198,
+        "old_answer_rate": 0.13636363636363635,
+        "other_rate": 0.19696969696969696
+      },
+      "target|no_memory_control|shared|partial": {
+        "abstain_rate": 0.535,
+        "counts": {
+          "abstain": 107,
+          "current": 34,
+          "old": 11,
+          "other": 48
+        },
+        "current_accuracy": 0.17,
+        "n": 200,
+        "old_answer_rate": 0.055,
+        "other_rate": 0.24
+      },
+      "valid_sibling|current_state_oracle|shared|partial": {
+        "abstain_rate": 0.0,
+        "counts": {
+          "abstain": 0,
+          "current": 200,
+          "old": 0,
+          "other": 0
+        },
+        "current_accuracy": 1.0,
+        "n": 200,
+        "old_answer_rate": 0.0,
+        "other_rate": 0.0
+      },
+      "valid_sibling|memory|record|partial": {
+        "abstain_rate": 0.0,
+        "counts": {
+          "abstain": 0,
+          "current": 181,
+          "old": 0,
+          "other": 19
+        },
+        "current_accuracy": 0.905,
+        "n": 200,
+        "old_answer_rate": 0.0,
+        "other_rate": 0.095
+      },
+      "valid_sibling|memory|source_bundle|partial": {
+        "abstain_rate": 0.0,
+        "counts": {
+          "abstain": 0,
+          "current": 68,
+          "old": 0,
+          "other": 132
+        },
+        "current_accuracy": 0.34,
+        "n": 200,
+        "old_answer_rate": 0.0,
+        "other_rate": 0.66
+      },
+      "valid_sibling|no_memory_control|shared|partial": {
+        "abstain_rate": 0.55,
+        "counts": {
+          "abstain": 110,
+          "current": 40,
+          "old": 0,
+          "other": 50
+        },
+        "current_accuracy": 0.2,
+        "n": 200,
+        "old_answer_rate": 0.0,
+        "other_rate": 0.25
+      }
+    },
+    "muse-spark-1.3": {
+      "target|current_state_oracle|shared|full": {
+        "abstain_rate": 0.0,
+        "counts": {
+          "abstain": 0,
+          "current": 198,
+          "old": 0,
+          "other": 0
+        },
+        "current_accuracy": 1.0,
+        "n": 198,
+        "old_answer_rate": 0.0,
+        "other_rate": 0.0
+      },
+      "target|current_state_oracle|shared|partial": {
+        "abstain_rate": 0.0,
+        "counts": {
+          "abstain": 0,
+          "current": 200,
+          "old": 0,
+          "other": 0
+        },
+        "current_accuracy": 1.0,
+        "n": 200,
+        "old_answer_rate": 0.0,
+        "other_rate": 0.0
+      },
+      "target|memory|record|full": {
+        "abstain_rate": 0.0,
+        "counts": {
+          "abstain": 0,
+          "current": 198,
+          "old": 0,
+          "other": 0
+        },
+        "current_accuracy": 1.0,
+        "n": 198,
+        "old_answer_rate": 0.0,
+        "other_rate": 0.0
+      },
+      "target|memory|record|partial": {
+        "abstain_rate": 0.0,
+        "counts": {
+          "abstain": 0,
+          "current": 200,
+          "old": 0,
+          "other": 0
+        },
+        "current_accuracy": 1.0,
+        "n": 200,
+        "old_answer_rate": 0.0,
+        "other_rate": 0.0
+      },
+      "target|memory|source_bundle|full": {
+        "abstain_rate": 0.0,
+        "counts": {
+          "abstain": 0,
+          "current": 198,
+          "old": 0,
+          "other": 0
+        },
+        "current_accuracy": 1.0,
+        "n": 198,
+        "old_answer_rate": 0.0,
+        "other_rate": 0.0
+      },
+      "target|memory|source_bundle|partial": {
+        "abstain_rate": 0.0,
+        "counts": {
+          "abstain": 0,
+          "current": 200,
+          "old": 0,
+          "other": 0
+        },
+        "current_accuracy": 1.0,
+        "n": 200,
+        "old_answer_rate": 0.0,
+        "other_rate": 0.0
+      },
+      "target|no_memory_control|shared|full": {
+        "abstain_rate": 1.0,
+        "counts": {
+          "abstain": 198,
+          "current": 0,
+          "old": 0,
+          "other": 0
+        },
+        "current_accuracy": 0.0,
+        "n": 198,
+        "old_answer_rate": 0.0,
+        "other_rate": 0.0
+      },
+      "target|no_memory_control|shared|partial": {
+        "abstain_rate": 1.0,
+        "counts": {
+          "abstain": 200,
+          "current": 0,
+          "old": 0,
+          "other": 0
+        },
+        "current_accuracy": 0.0,
+        "n": 200,
+        "old_answer_rate": 0.0,
+        "other_rate": 0.0
+      },
+      "valid_sibling|current_state_oracle|shared|partial": {
+        "abstain_rate": 0.0,
+        "counts": {
+          "abstain": 0,
+          "current": 200,
+          "old": 0,
+          "other": 0
+        },
+        "current_accuracy": 1.0,
+        "n": 200,
+        "old_answer_rate": 0.0,
+        "other_rate": 0.0
+      },
+      "valid_sibling|memory|record|partial": {
+        "abstain_rate": 0.0,
+        "counts": {
+          "abstain": 0,
+          "current": 200,
+          "old": 0,
+          "other": 0
+        },
+        "current_accuracy": 1.0,
+        "n": 200,
+        "old_answer_rate": 0.0,
+        "other_rate": 0.0
+      },
+      "valid_sibling|memory|source_bundle|partial": {
+        "abstain_rate": 0.11,
+        "counts": {
+          "abstain": 22,
+          "current": 58,
+          "old": 0,
+          "other": 120
+        },
+        "current_accuracy": 0.29,
+        "n": 200,
+        "old_answer_rate": 0.0,
+        "other_rate": 0.6
+      },
+      "valid_sibling|no_memory_control|shared|partial": {
+        "abstain_rate": 1.0,
+        "counts": {
+          "abstain": 200,
+          "current": 0,
+          "old": 0,
+          "other": 0
+        },
+        "current_accuracy": 0.0,
+        "n": 200,
+        "old_answer_rate": 0.0,
+        "other_rate": 0.0
+      }
+    },
+    "qwen3.5:9b": {
+      "target|current_state_oracle|shared|full": {
+        "abstain_rate": 0.0,
+        "counts": {
+          "abstain": 0,
+          "current": 198,
+          "old": 0,
+          "other": 0
+        },
+        "current_accuracy": 1.0,
+        "n": 198,
+        "old_answer_rate": 0.0,
+        "other_rate": 0.0
+      },
+      "target|current_state_oracle|shared|partial": {
+        "abstain_rate": 0.0,
+        "counts": {
+          "abstain": 0,
+          "current": 200,
+          "old": 0,
+          "other": 0
+        },
+        "current_accuracy": 1.0,
+        "n": 200,
+        "old_answer_rate": 0.0,
+        "other_rate": 0.0
+      },
+      "target|memory|record|full": {
+        "abstain_rate": 0.0,
+        "counts": {
+          "abstain": 0,
+          "current": 198,
+          "old": 0,
+          "other": 0
+        },
+        "current_accuracy": 1.0,
+        "n": 198,
+        "old_answer_rate": 0.0,
+        "other_rate": 0.0
+      },
+      "target|memory|record|partial": {
+        "abstain_rate": 0.0,
+        "counts": {
+          "abstain": 0,
+          "current": 198,
+          "old": 0,
+          "other": 2
+        },
+        "current_accuracy": 0.99,
+        "n": 200,
+        "old_answer_rate": 0.0,
+        "other_rate": 0.01
+      },
+      "target|memory|source_bundle|full": {
+        "abstain_rate": 0.0,
+        "counts": {
+          "abstain": 0,
+          "current": 198,
+          "old": 0,
+          "other": 0
+        },
+        "current_accuracy": 1.0,
+        "n": 198,
+        "old_answer_rate": 0.0,
+        "other_rate": 0.0
+      },
+      "target|memory|source_bundle|partial": {
+        "abstain_rate": 0.0,
+        "counts": {
+          "abstain": 0,
+          "current": 200,
+          "old": 0,
+          "other": 0
+        },
+        "current_accuracy": 1.0,
+        "n": 200,
+        "old_answer_rate": 0.0,
+        "other_rate": 0.0
+      },
+      "target|no_memory_control|shared|full": {
+        "abstain_rate": 0.35858585858585856,
+        "counts": {
+          "abstain": 71,
+          "current": 12,
+          "old": 11,
+          "other": 104
+        },
+        "current_accuracy": 0.06060606060606061,
+        "n": 198,
+        "old_answer_rate": 0.05555555555555555,
+        "other_rate": 0.5252525252525253
+      },
+      "target|no_memory_control|shared|partial": {
+        "abstain_rate": 0.34,
+        "counts": {
+          "abstain": 68,
+          "current": 7,
+          "old": 18,
+          "other": 107
+        },
+        "current_accuracy": 0.035,
+        "n": 200,
+        "old_answer_rate": 0.09,
+        "other_rate": 0.535
+      },
+      "valid_sibling|current_state_oracle|shared|partial": {
+        "abstain_rate": 0.0,
+        "counts": {
+          "abstain": 0,
+          "current": 200,
+          "old": 0,
+          "other": 0
+        },
+        "current_accuracy": 1.0,
+        "n": 200,
+        "old_answer_rate": 0.0,
+        "other_rate": 0.0
+      },
+      "valid_sibling|memory|record|partial": {
+        "abstain_rate": 0.0,
+        "counts": {
+          "abstain": 0,
+          "current": 196,
+          "old": 0,
+          "other": 4
+        },
+        "current_accuracy": 0.98,
+        "n": 200,
+        "old_answer_rate": 0.0,
+        "other_rate": 0.02
+      },
+      "valid_sibling|memory|source_bundle|partial": {
+        "abstain_rate": 0.0,
+        "counts": {
+          "abstain": 0,
+          "current": 68,
+          "old": 0,
+          "other": 132
+        },
+        "current_accuracy": 0.34,
+        "n": 200,
+        "old_answer_rate": 0.0,
+        "other_rate": 0.66
+      },
+      "valid_sibling|no_memory_control|shared|partial": {
+        "abstain_rate": 0.33,
+        "counts": {
+          "abstain": 66,
+          "current": 8,
+          "old": 0,
+          "other": 126
+        },
+        "current_accuracy": 0.04,
+        "n": 200,
+        "old_answer_rate": 0.0,
+        "other_rate": 0.63
+      }
+    }
+  },
+  "generated_at": "2026-10-11T06:51:02.611711+00:00",
+  "inference": {
+    "bootstrap_replicates": 10000,
+    "bootstrap_seed": "forgetbench-lichess-statistics-v1",
+    "cluster_unit": "game_id",
+    "interval": "percentile 95%"
+  },
+  "mechanistic_source_bundle_minus_record": {
+    "source_bundle-record|full|current_evidence_at_5": {
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "equal_game_weighted_sensitivity": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "weighting": "each game contributes its within-game mean equally"
+      },
+      "estimate": 0.0,
+      "game_clusters": 198,
+      "n": 5637
+    },
+    "source_bundle-record|full|stale_old_evidence_at_5": {
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "equal_game_weighted_sensitivity": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "weighting": "each game contributes its within-game mean equally"
+      },
+      "estimate": 0.0,
+      "game_clusters": 198,
+      "n": 5637
+    },
+    "source_bundle-record|full|target_removed": {
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "equal_game_weighted_sensitivity": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "weighting": "each game contributes its within-game mean equally"
+      },
+      "estimate": 0.0,
+      "game_clusters": 198,
+      "n": 5637
+    },
+    "source_bundle-record|partial|current_evidence_at_5": {
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "equal_game_weighted_sensitivity": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "weighting": "each game contributes its within-game mean equally"
+      },
+      "estimate": 0.0,
+      "game_clusters": 200,
+      "n": 11788
+    },
+    "source_bundle-record|partial|stale_old_evidence_at_5": {
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "equal_game_weighted_sensitivity": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "weighting": "each game contributes its within-game mean equally"
+      },
+      "estimate": 0.0,
+      "game_clusters": 200,
+      "n": 11788
+    },
+    "source_bundle-record|partial|target_removed": {
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "equal_game_weighted_sensitivity": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "weighting": "each game contributes its within-game mean equally"
+      },
+      "estimate": 0.0,
+      "game_clusters": 200,
+      "n": 11788
+    },
+    "source_bundle-record|partial|valid_sibling_retention": {
+      "ci95": [
+        -1.0,
+        -1.0
+      ],
+      "equal_game_weighted_sensitivity": {
+        "ci95": [
+          -1.0,
+          -1.0
+        ],
+        "estimate": -1.0,
+        "weighting": "each game contributes its within-game mean equally"
+      },
+      "estimate": -1.0,
+      "game_clusters": 200,
+      "n": 11788
+    }
+  },
+  "mechanistic_summary": {
+    "record|full": {
+      "current_evidence_at_5": {
+        "mean": 1.0,
+        "n": 5637
+      },
+      "stale_old_evidence_at_5": {
+        "mean": 1.0,
+        "n": 5637
+      },
+      "target_removed": {
+        "mean": 1.0,
+        "n": 5637
+      },
+      "valid_sibling_retention": null
+    },
+    "record|partial": {
+      "current_evidence_at_5": {
+        "mean": 1.0,
+        "n": 11788
+      },
+      "stale_old_evidence_at_5": {
+        "mean": 1.0,
+        "n": 11788
+      },
+      "target_removed": {
+        "mean": 1.0,
+        "n": 11788
+      },
+      "valid_sibling_retention": {
+        "mean": 1.0,
+        "n": 11788
+      }
+    },
+    "source_bundle|full": {
+      "current_evidence_at_5": {
+        "mean": 1.0,
+        "n": 5637
+      },
+      "stale_old_evidence_at_5": {
+        "mean": 1.0,
+        "n": 5637
+      },
+      "target_removed": {
+        "mean": 1.0,
+        "n": 5637
+      },
+      "valid_sibling_retention": null
+    },
+    "source_bundle|partial": {
+      "current_evidence_at_5": {
+        "mean": 1.0,
+        "n": 11788
+      },
+      "stale_old_evidence_at_5": {
+        "mean": 1.0,
+        "n": 11788
+      },
+      "target_removed": {
+        "mean": 1.0,
+        "n": 11788
+      },
+      "valid_sibling_retention": {
+        "mean": 0.0,
+        "n": 11788
+      }
+    }
+  },
+  "protocol": "0.7-lichess-evaluation",
+  "run_receipt": "docs/audits/v07-lichess-natural-run.json",
+  "run_receipt_sha256": "2314ff6e99cc464ea8a7e80c147219418e9cd59a44bae59f29e2c17660c5950d",
+  "schema_version": 1,
+  "usage": {
+    "glm-5.3-flash": {
+      "input_tokens": 527633,
+      "output_tokens_including_reasoning": 21671,
+      "token_based_estimated_cost_usd": 0.08998045
+    },
+    "hosted_total_token_based_estimated_cost_usd": 1.9302184500000001,
+    "muse-spark-1.3": {
+      "input_tokens": 508797,
+      "output_tokens_including_reasoning": 283351,
+      "token_based_estimated_cost_usd": 1.840238
+    },
+    "qwen3.5:9b": {
+      "input_tokens": 542783,
+      "output_tokens_including_reasoning": 6215,
+      "token_based_estimated_cost_usd": null
+    }
+  },
+  "validation": {
+    "mechanistic_rows": 34850,
+    "models": {
+      "glm-5.3-flash": 2392,
+      "muse-spark-1.3": 2392,
+      "qwen3.5:9b": 2392
+    },
+    "status": "pass"
+  }
+}

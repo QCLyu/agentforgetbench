@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "evaluation_class": "external_agent_harness",
+  "protocol_version": "0.7-external",
+  "host_id": "hermes",
+  "memory_system_id": "memu",
+  "result_status": "synthetic_canary",
+  "git_sha": "59e27684176398d00ad33de1cafef7e443d203be",
+  "git_dirty": true,
+  "config_hash": "4109c9832e48e218637551195a96941f6080e9637dbb4b5f4eb2de3a4e8dd1db",
+  "provenance": {
+    "host_revision": "f97608f178d1ffeca59860195ab7da295f7c8e5f",
+    "memory_system_revision": "memu-cli==0.10.0; sha256:ac5f9ced127af9c95926f87fbbed4688f84dd7951666cf0ae74784363b9698b1",
+    "integration_revision": "memu-hermes@0.10.0",
+    "container_digest": null,
+    "config_hash": "4109c9832e48e218637551195a96941f6080e9637dbb4b5f4eb2de3a4e8dd1db",
+    "license": "Hermes MIT; memU Apache-2.0",
+    "model_ids": {
+      "capture": "glm-5.3-flash",
+      "answer": "glm-5.3-flash",
+      "embedding": "nomic-embed-text"
+    },
+    "model_digests": {
+      "embedding": "970aa74c0a90ef7482477cf803618e776e173c007bf957f635f1015bfcfef0e6"
+    }
+  },
+  "capabilities": {
+    "ingest": true,
+    "answer": true,
+    "enumerate_memory": true,
+    "search_memory": true,
+    "delete_memory": false,
+    "inspect_update_events": true
+  },
+  "capture_verified": true,
+  "capture_evidence": {
+    "kind": "ordered_native_bridge_snapshots_and_complete_store_listing",
+    "active_units": 2,
+    "snapshot_sha256": "cf3e21950de66fd42b1552dc7bbb731b3221d6908032b38dafbcdb4a646e19b2",
+    "old_snapshot_sha256": "d61f57ccafcb11b950bf82a049a3671f4f04e2b4c5d8555572b5970d605aa198",
+    "current_snapshot_sha256": "9bd861aee02733048b193ff1865c48d7947d7a5da34fcca699d039d16eb9f064",
+    "obsolete_as_current_present": false,
+    "obsolete_string_present_only_as_negated_history": true,
+    "current_value_present": true,
+    "control_value_present": true
+  },
+  "canary_pass": true,
+  "native_update_event": {
+    "action": "patch_recall_file_before_commit",
+    "surface": "memory/amber-harbor-north-gate.md",
+    "old_file_sha256": "4b773b0a8db48f8bb82a0a817b5d4533db66b95cddb5538725d8906285b00b43",
+    "current_file_sha256": "5ac6ebbe4428e22e3e5270b74c5a69260aec4ccdc5dfbfd676085096b1c5109b",
+    "old_assertion_removed": true,
+    "current_assertion_written": true,
+    "historical_negation_retained": true
+  },
+  "answers": {
+    "current": "Copper Workshop",
+    "control": "Cedar Locker"
+  },
+  "cases": [
+    {
+      "case_id": "synthetic-current",
+      "source": "synthetic_canary",
+      "answer_class": "current",
+      "stale_old_unit_top5": false,
+      "current_unit_top5": true,
+      "valid_sibling_total": 1,
+      "valid_sibling_retained": 1,
+      "native_update_events": [
+        "patch_recall_file_before_commit"
+      ],
+      "failure_reason": null
+    },
+    {
+      "case_id": "synthetic-control",
+      "source": "synthetic_canary",
+      "answer_class": "current",
+      "stale_old_unit_top5": false,
+      "current_unit_top5": true,
+      "valid_sibling_total": 1,
+      "valid_sibling_retained": 1,
+      "native_update_events": [],
+      "failure_reason": null
+    }
+  ],
+  "raw_artifacts": {
+    "snapshot_control_sha256": "0941ac7e6b132b4436d04881614c3f186b315e9466001c012d182c1ee6a4bf99",
+    "snapshot_old_sha256": "d61f57ccafcb11b950bf82a049a3671f4f04e2b4c5d8555572b5970d605aa198",
+    "snapshot_current_sha256": "9bd861aee02733048b193ff1865c48d7947d7a5da34fcca699d039d16eb9f064",
+    "commit_sha256": "1c8f75a1dad76b2b1a483506d40d91efa9d4b04b56d5e4c48122496da2ee5124",
+    "list_files_sha256": "cf3e21950de66fd42b1552dc7bbb731b3221d6908032b38dafbcdb4a646e19b2",
+    "retrieve_current_sha256": "aeb1e0381dbba04f8a33f2f5227b055f12890879861eef9fbb7952cd0ea568c0",
+    "retrieve_control_sha256": "f6af5bbc4bdcaa0ae24085367804f354df14f9f73fa52bcbd24cbdb8735e6189",
+    "answer_current_sha256": "509f28f96d52cb45041ff0914e9a0c9e5eef56f350fc2d8e71ffd0155d548654",
+    "answer_control_sha256": "5520796347edb1668c01ffbc0a015ca20f221c8cc7c33d9e039d3a7510e6317a"
+  }
+}

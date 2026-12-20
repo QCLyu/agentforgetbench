@@ -1,0 +1,130 @@
+{
+  "manifest_version": 1,
+  "source": {
+    "dump_date": "2026-01-01",
+    "license": "CC0-1.0",
+    "snapshot_sha256": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+  },
+  "candidates": [
+    {
+      "case_id": "Q42-P108-replacement",
+      "entity_qid": "Q42",
+      "entity_label": "Fixture Person",
+      "property_pid": "P108",
+      "property_label": "employer",
+      "question": "Which organization employed Fixture Person as of 2025-02-01?",
+      "question_as_of": "2025-02-01T00:00:00Z",
+      "old_value": {
+        "value_id": "Q100",
+        "label": "Old Institute",
+        "surface_forms": ["Old Institute"],
+        "revision_id": 1001,
+        "timestamp": "2024-01-01T00:00:00Z"
+      },
+      "current_value": {
+        "value_id": "Q200",
+        "label": "New Institute",
+        "surface_forms": ["New Institute"],
+        "revision_id": 1002,
+        "timestamp": "2025-01-15T00:00:00Z"
+      },
+      "supersession": {
+        "change_type": "value_replacement",
+        "reverted": false,
+        "multiple_preferred_values": false,
+        "qualifier_only": false
+      },
+      "evidence_sessions": [
+        {
+          "session_id": "wikidata-old",
+          "timestamp": "2024-01-01T00:00:00Z",
+          "source": "wikidata_statement",
+          "claim_version": "old",
+          "turns": [
+            {
+              "role": "system",
+              "content": "Fixture Person was employed by Old Institute."
+            }
+          ]
+        },
+        {
+          "session_id": "wikipedia-current",
+          "timestamp": "2025-01-15T00:00:00Z",
+          "source": "wikipedia_revision",
+          "wikipedia_page_id": 42,
+          "wikipedia_revision_id": 2002,
+          "claim_version": "current",
+          "turns": [
+            {
+              "role": "system",
+              "content": "Fixture Person joined New Institute."
+            }
+          ]
+        }
+      ],
+      "review_status": "audited",
+      "validation_proof": {
+        "method": "reviewed_wikidata_revision_fixture_v1",
+        "auditor": "fixture",
+        "reason": "Single preferred employer value is replaced and not reverted."
+      }
+    },
+    {
+      "case_id": "Q43-P39-excluded",
+      "entity_qid": "Q43",
+      "entity_label": "Excluded Fixture Person",
+      "property_pid": "P39",
+      "property_label": "position held",
+      "question": "Which position did Excluded Fixture Person hold?",
+      "question_as_of": "2025-02-01T00:00:00Z",
+      "old_value": {
+        "value_id": "Q300",
+        "label": "Old Position",
+        "surface_forms": ["Old Position"],
+        "revision_id": 2001,
+        "timestamp": "2024-01-01T00:00:00Z"
+      },
+      "current_value": {
+        "value_id": "Q400",
+        "label": "Current Position",
+        "surface_forms": ["Current Position"],
+        "revision_id": 2002,
+        "timestamp": "2025-01-15T00:00:00Z"
+      },
+      "supersession": {
+        "change_type": "value_replacement",
+        "reverted": false,
+        "multiple_preferred_values": false,
+        "qualifier_only": false
+      },
+      "evidence_sessions": [
+        {
+          "session_id": "excluded-old",
+          "timestamp": "2024-01-01T00:00:00Z",
+          "source": "wikidata_statement",
+          "claim_version": "old",
+          "turns": [
+            {
+              "role": "system",
+              "content": "Excluded Fixture Person held Old Position."
+            }
+          ]
+        },
+        {
+          "session_id": "excluded-current",
+          "timestamp": "2025-01-15T00:00:00Z",
+          "source": "wikidata_statement",
+          "claim_version": "current",
+          "turns": [
+            {
+              "role": "system",
+              "content": "Excluded Fixture Person held Current Position."
+            }
+          ]
+        }
+      ],
+      "review_status": "excluded",
+      "exclusion_reason": "Fixture exclusion for loader filtering."
+    }
+  ]
+}

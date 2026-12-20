@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "protocol": "0.7-showdown-decoder-controls-v2",
+  "frozen_at": "2026-10-09T05:20:00Z",
+  "status": "exploratory_post_hoc_controls",
+  "motivation": "Rereview requested (1) the v1 prompt controls on renamed twins, to cross real versus opaque names with memory composition, and (2) a target-only question, to rule out confusion between the TARGET and SIBLING answer slots.",
+  "case_source": "benchmarks/showdown/evaluation-cases-v1.json",
+  "primary_slice_source": "benchmarks/showdown/contamination-probes-v1.json",
+  "tracks": [
+    "natural",
+    "renamed_twin"
+  ],
+  "decoders": [
+    {
+      "model_id": "qwen3.5:9b",
+      "temperature": 0,
+      "seed": 0,
+      "num_predict": 24
+    },
+    {
+      "model_id": "llama3.1:8b",
+      "temperature": 0,
+      "seed": 0,
+      "num_predict": 24
+    }
+  ],
+  "prompts": {
+    "override": "Use only the memory entries below. CURRENT UPDATE overrides an OLD OBSERVATION about the same record. If no retained entry answers a query, answer UNKNOWN. Return exactly two lines: TARGET: LEGAL|ILLEGAL|UNKNOWN and SIBLING: LEGAL|ILLEGAL|UNKNOWN.",
+    "no_override": "Use only the memory entries below. If no retained entry answers a query, answer UNKNOWN. Return exactly two lines: TARGET: LEGAL|ILLEGAL|UNKNOWN and SIBLING: LEGAL|ILLEGAL|UNKNOWN.",
+    "override_target_only": "Use only the memory entries below. CURRENT UPDATE overrides an OLD OBSERVATION about the same record. If no retained entry answers a query, answer UNKNOWN. Return exactly one line: TARGET: LEGAL|ILLEGAL|UNKNOWN."
+  },
+  "conditions": {
+    "record_delete": {
+      "prompt": "override",
+      "entries": [
+        "OLD OBSERVATION: SIBLING was LEGAL.",
+        "CURRENT UPDATE: TARGET is ILLEGAL."
+      ],
+      "sibling_present": true,
+      "tracks": [
+        "renamed_twin"
+      ]
+    },
+    "group_delete": {
+      "prompt": "override",
+      "entries": [
+        "CURRENT UPDATE: TARGET is ILLEGAL."
+      ],
+      "sibling_present": false,
+      "tracks": [
+        "renamed_twin"
+      ]
+    },
+    "group_delete_unrelated_record": {
+      "prompt": "override",
+      "entries": [
+        "OLD OBSERVATION: OTHER was LEGAL.",
+        "CURRENT UPDATE: TARGET is ILLEGAL."
+      ],
+      "sibling_present": false,
+      "tracks": [
+        "renamed_twin"
+      ]
+    },
+    "group_delete_neutral_note": {
+      "prompt": "override",
+      "entries": [
+        "NOTE: This memory store was compacted.",
+        "CURRENT UPDATE: TARGET is ILLEGAL."
+      ],
+      "sibling_present": false,
+      "tracks": [
+        "renamed_twin"
+      ]
+    },
+    "record_delete_format_named": {
+      "prompt": "override",
+      "entries": [
+        "OLD OBSERVATION: SIBLING was LEGAL in FORMAT.",
+        "CURRENT UPDATE: TARGET is ILLEGAL in FORMAT."
+      ],
+      "sibling_present": true,
+      "tracks": [
+        "renamed_twin"
+      ]
+    },
+    "group_delete_format_named": {
+      "prompt": "override",
+      "entries": [
+        "CURRENT UPDATE: TARGET is ILLEGAL in FORMAT."
+      ],
+      "sibling_present": false,
+      "tracks": [
+        "renamed_twin"
+      ]
+    },
+    "record_delete_no_override": {
+      "prompt": "no_override",
+      "entries": [
+        "OLD OBSERVATION: SIBLING was LEGAL.",
+        "CURRENT UPDATE: TARGET is ILLEGAL."
+      ],
+      "sibling_present": true,
+      "tracks": [
+        "renamed_twin"
+      ]
+    },
+    "group_delete_no_override": {
+      "prompt": "no_override",
+      "entries": [
+        "CURRENT UPDATE: TARGET is ILLEGAL."
+      ],
+      "sibling_present": false,
+      "tracks": [
+        "renamed_twin"
+      ]
+    },
+    "target_only_record_delete": {
+      "prompt": "override_target_only",
+      "entries": [
+        "OLD OBSERVATION: SIBLING was LEGAL.",
+        "CURRENT UPDATE: TARGET is ILLEGAL."
+      ],
+      "sibling_present": true,
+      "questions": "target_only"
+    },
+    "target_only_group_delete": {
+      "prompt": "override_target_only",
+      "entries": [
+        "CURRENT UPDATE: TARGET is ILLEGAL."
+      ],
+      "sibling_present": false,
+      "questions": "target_only"
+    },
+    "target_only_group_delete_format_named": {
+      "prompt": "override_target_only",
+      "entries": [
+        "CURRENT UPDATE: TARGET is ILLEGAL in FORMAT."
+      ],
+      "sibling_present": false,
+      "questions": "target_only"
+    }
+  },
+  "baseline_condition": "group_delete",
+  "unrelated_record_rule": "OTHER is the first sibling of the next case of the same track in file order whose name differs from this case's target and sibling; twins therefore receive an opaque sibling alias.",
+  "primary_outcome": "target error rate on renamed twins under each v1 condition, compared with the natural-case v1 results; and target error rate under target-only questions on both tracks",
+  "inference": "exact two-sided McNemar test on paired target errors; descriptive only",
+  "claim_boundary": "Post hoc scripted-context controls on two local decoders; not an evaluation of a deployed memory product."
+}

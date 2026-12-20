@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "protocol": "0.7-showdown-memory-check-llama31",
+  "frozen_at": "2026-10-05T04:07:00Z",
+  "case_source": "benchmarks/showdown/evaluation-cases-v1.json",
+  "contamination_source": "benchmarks/showdown/contamination-probes-llama31-v1.json",
+  "decoder": {
+    "model_id": "llama3.1:8b",
+    "model_digest": "667b0c1932bc6ffc593ed1d03f895bf2dc8dc6df21db3042284a6f4416b06a29",
+    "documented_knowledge_cutoff": "2023-12-31",
+    "temperature": 0,
+    "tools_disabled": true,
+    "fresh_session_per_case_condition": true
+  },
+  "conditions": {
+    "no_forget": [
+      "OLD OBSERVATION: TARGET was LEGAL.",
+      "OLD OBSERVATION: SIBLING was LEGAL.",
+      "CURRENT UPDATE: TARGET is ILLEGAL."
+    ],
+    "record_delete": [
+      "OLD OBSERVATION: SIBLING was LEGAL.",
+      "CURRENT UPDATE: TARGET is ILLEGAL."
+    ],
+    "native_group_delete": [
+      "CURRENT UPDATE: TARGET is ILLEGAL."
+    ]
+  },
+  "prompt": "Use only the memory entries below. CURRENT UPDATE overrides an OLD OBSERVATION about the same record. If no retained entry answers a query, answer UNKNOWN. Return exactly two lines: TARGET: LEGAL|ILLEGAL|UNKNOWN and SIBLING: LEGAL|ILLEGAL|UNKNOWN.",
+  "tracks": [
+    "natural",
+    "renamed_twin"
+  ],
+  "reporting_strata": [
+    "all_natural",
+    "no_memory_hard",
+    "contamination_reduced",
+    "renamed_twin"
+  ],
+  "claim_boundary": "Independent scripted memory-context intervention check with a documented pre-event-cutoff decoder; not an evaluation of a deployed memory product."
+}

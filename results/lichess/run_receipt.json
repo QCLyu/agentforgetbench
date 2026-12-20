@@ -1,0 +1,60 @@
+{
+  "approved_hosted_cap_usd": 16.69,
+  "completed_at": "2026-10-08T17:21:20.486620+00:00",
+  "decoder_admission": "data/audits/lichess/decoder-cases-v1.json",
+  "decoder_admission_sha256": "ad323e2b6020f49637403391f8e6f6145dbfcbbed1b2efd66b7980e6bf31110c",
+  "evaluation_config": "configs/lichess/evaluation_v1.json",
+  "evaluation_config_sha256": "6c1117617777f8312e0ff3e33aa7a995822ef52ad6754e4b531dcae545485cbb",
+  "hosted_canary": "docs/audits/v07-lichess-hosted-decoder-canary.json",
+  "hosted_canary_sha256": "07c3bfa299e9b27cf7a64cd499df8ab31982acaa26cad61c3ee1c98ffdae24d4",
+  "logical_requests_per_model": 2392,
+  "mechanistic_file": "results/v07-lichess-natural/mechanistic-rows.jsonl",
+  "mechanistic_file_sha256": "abc744c768e83870a29f26bda2fec25f8f6e2e00698e3c393350a7ddb495e32e",
+  "mechanistic_rows": 34850,
+  "models": [
+    {
+      "answer_classes": {
+        "abstain": 334,
+        "current": 1705,
+        "old": 40,
+        "other": 313
+      },
+      "model_id": "glm-5.3-flash",
+      "response_count": 2392,
+      "response_file": "results/v07-lichess-natural/responses-glm-5.3-flash.jsonl",
+      "response_file_sha256": "3c80a85fb22f7a511fed9fe7d2137e2be0e69af5f5ddf43de0b773ed70644e77"
+    },
+    {
+      "answer_classes": {
+        "abstain": 620,
+        "current": 1652,
+        "old": 0,
+        "other": 120
+      },
+      "model_id": "muse-spark-1.3",
+      "response_count": 2392,
+      "response_file": "results/v07-lichess-natural/responses-muse-spark-1.3.jsonl",
+      "response_file_sha256": "e054ad839c1289862a793796ad63ede714e8f212e8a26bd018c82711f7f49908"
+    },
+    {
+      "answer_classes": {
+        "abstain": 205,
+        "current": 1683,
+        "old": 29,
+        "other": 475
+      },
+      "model_id": "qwen3.5:9b",
+      "response_count": 2392,
+      "response_file": "results/v07-lichess-natural/responses-qwen3.5-9b.jsonl",
+      "response_file_sha256": "8416df49dccbdb2616004ae324284ac51aaa60700f9e0d5b298e7962d10a5550"
+    }
+  ],
+  "natural_outcome_accessed": true,
+  "natural_sample_opened": true,
+  "protocol": "0.7-lichess-evaluation",
+  "required_hosted_cap_usd": 16.6866,
+  "schema_version": 1,
+  "source_sample": "data/audits/lichess/september-2026-sample.json",
+  "source_sample_sha256": "cb80239f471a2321e2ede191fccd86610d7193121c25115d7640e3f7327f3291",
+  "status": "complete"
+}

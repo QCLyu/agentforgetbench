@@ -1,0 +1,123 @@
+{
+  "manifest_version": 1,
+  "protocol_version": "0.6",
+  "output_root": "results/v06",
+  "required_synthetic_seeds": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
+  "required": {
+    "answerer": "symbolic",
+    "action_space_version": 2,
+    "latency_min_support": 5
+  },
+  "policy_aliases": {
+    "keyed_revoke": "tepa",
+    "durable_fifo": "dual_buffer",
+    "utility_prune": "mem0_lite"
+  },
+  "oracle_design": {
+    "core": [
+      {"id": "conservative_tau1", "mode": "conservative", "tau": 1.0},
+      {"id": "eager", "mode": "eager", "tau": 1.0},
+      {"id": "utility_default", "mode": "utility", "tau": 1.0}
+    ],
+    "tau_sweep": {
+      "granularities": ["episode", "skill"],
+      "values": [0.2, 0.4, 0.6, 0.8, 1.0]
+    },
+    "utility_grid": {
+      "granularities": ["episode", "skill"],
+      "obsolete_benefit": 1.0,
+      "valid_cost_ratios": [0.25, 1.0, 4.0],
+      "unlabeled_cost": 1.0,
+      "action_costs": [0.0, 0.5, 2.0],
+      "selection": "prespecified full frontier; never select a best cell on evaluation outcomes"
+    }
+  },
+  "panels": [
+    {
+      "id": "factual_m5_partial",
+      "config": "benchmarks/synthetic/v06_factual_m5.json",
+      "granularities": ["token", "episode", "skill"],
+      "policy_granularities": {
+        "no_forget": ["token"],
+        "fifo": ["token", "episode", "skill"],
+        "lww": ["token"],
+        "keyed_revoke": ["token", "episode", "skill"],
+        "durable_fifo": ["token", "episode", "skill"],
+        "utility_prune": ["token", "episode", "skill"]
+      },
+      "omissions": [
+        {"policy": "no_forget", "granularities": ["episode", "skill"], "reason": "no deletion proposal exists, so grain is algebraically inactive"},
+        {"policy": "lww", "granularities": ["episode", "skill"], "reason": "LWW changes answer selection but emits no deletion proposal"}
+      ]
+    },
+    {
+      "id": "api_m3_mixed",
+      "config": "benchmarks/synthetic/v06_api_m3.json",
+      "granularities": ["token", "episode", "skill"],
+      "policy_granularities": {
+        "no_forget": ["token"],
+        "fifo": ["token", "episode", "skill"],
+        "lww": ["token"],
+        "keyed_revoke": ["token", "episode", "skill"],
+        "durable_fifo": ["token", "episode", "skill"],
+        "utility_prune": ["token", "episode", "skill"]
+      },
+      "omissions": [
+        {"policy": "no_forget", "granularities": ["episode", "skill"], "reason": "no deletion proposal exists, so grain is algebraically inactive"},
+        {"policy": "lww", "granularities": ["episode", "skill"], "reason": "LWW changes answer selection but emits no deletion proposal"}
+      ]
+    },
+    {
+      "id": "remap_edge_m3",
+      "config": "benchmarks/synthetic/v06_remap_edge_m3.json",
+      "granularities": ["token", "episode", "skill"],
+      "policy_granularities": {
+        "no_forget": ["token"],
+        "fifo": ["token", "episode", "skill"],
+        "lww": ["token"],
+        "keyed_revoke": ["token", "episode", "skill"],
+        "durable_fifo": ["token", "episode", "skill"],
+        "utility_prune": ["token", "episode", "skill"]
+      },
+      "omissions": [
+        {"policy": "no_forget", "granularities": ["episode", "skill"], "reason": "no deletion proposal exists, so grain is algebraically inactive"},
+        {"policy": "lww", "granularities": ["episode", "skill"], "reason": "LWW changes answer selection but emits no deletion proposal"}
+      ]
+    },
+    {
+      "id": "remap_region_skill",
+      "config": "benchmarks/synthetic/v06_remap_region_skill.json",
+      "granularities": ["token", "skill"],
+      "policy_granularities": {
+        "no_forget": ["token"],
+        "fifo": ["token", "skill"],
+        "lww": ["token"],
+        "keyed_revoke": ["token", "skill"],
+        "durable_fifo": ["token", "skill"],
+        "utility_prune": ["token", "skill"]
+      },
+      "omissions": [
+        {"policy": "*", "granularities": ["episode"], "reason": "region-only panel isolates declared skill alignment; episode packing is not the intervention"},
+        {"policy": "no_forget", "granularities": ["skill"], "reason": "no deletion proposal exists, so grain is algebraically inactive"},
+        {"policy": "lww", "granularities": ["skill"], "reason": "LWW changes answer selection but emits no deletion proposal"}
+      ]
+    },
+    {
+      "id": "longmemeval_reviewed",
+      "config": "benchmarks/synthetic/v06_longmemeval_reviewed.json",
+      "granularities": ["token", "episode", "skill"],
+      "policy_granularities": {
+        "no_forget": ["token"],
+        "lww": ["token"],
+        "keyed_revoke": ["token", "episode", "skill"]
+      },
+      "omissions": [
+        {"policy": "fifo", "granularities": ["token", "episode", "skill"], "reason": "the nonbinding reviewed-panel capacity makes FIFO identical to no-forget"},
+        {"policy": "durable_fifo", "granularities": ["token", "episode", "skill"], "reason": "the nonbinding reviewed-panel capacity makes durable eviction degenerate"},
+        {"policy": "utility_prune", "granularities": ["token", "episode", "skill"], "reason": "the nonbinding reviewed-panel budget prevents utility pruning"},
+        {"policy": "no_forget", "granularities": ["episode", "skill"], "reason": "no deletion proposal exists, so grain is algebraically inactive"},
+        {"policy": "lww", "granularities": ["episode", "skill"], "reason": "LWW emits no deletion proposal"}
+      ]
+    }
+  ]
+}

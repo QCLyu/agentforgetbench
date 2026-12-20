@@ -1,0 +1,108 @@
+{
+  "definition": "Subsets of the adjudicated eligible cases in which both isolated annotators, before adjudication, mapped the case and gave identical old-feature (narrow deletion) and, for full consensus, identical old-source (coarse deletion) unit sets.",
+  "schema_version": 1,
+  "status": "post_outcome_sensitivity_not_in_confirmatory_family",
+  "subsets": {
+    "all_adjudicated": {
+      "accuracy_gain": 0.16071428571428573,
+      "accuracy_gain_ci95": [
+        0.07142857142857142,
+        0.26785714285714285
+      ],
+      "cluster_sensitivity": {
+        "cluster_bootstrap_ci95": [
+          0.06557377049180328,
+          0.2727272727272727
+        ],
+        "cluster_n": 50,
+        "nonzero_cluster_n": 8,
+        "raw_sign_flip_p": 0.0078125,
+        "repeated_cluster_n": 6,
+        "status": "post_outcome_sensitivity_not_in_confirmatory_family"
+      },
+      "coarse_correct": 14,
+      "coarse_old_feature_kept": 56,
+      "coarse_old_feature_top5": 43,
+      "exact_mcnemar_p": 0.00390625,
+      "n": 56,
+      "narrow_correct": 23,
+      "narrow_old_feature_removed": 56
+    },
+    "both_annotators_mapped": {
+      "accuracy_gain": 0.15217391304347827,
+      "accuracy_gain_ci95": [
+        0.06521739130434782,
+        0.2608695652173913
+      ],
+      "cluster_sensitivity": {
+        "cluster_bootstrap_ci95": [
+          0.044444444444444446,
+          0.2727272727272727
+        ],
+        "cluster_n": 41,
+        "nonzero_cluster_n": 6,
+        "raw_sign_flip_p": 0.03125,
+        "repeated_cluster_n": 5,
+        "status": "post_outcome_sensitivity_not_in_confirmatory_family"
+      },
+      "coarse_correct": 12,
+      "coarse_old_feature_kept": 46,
+      "coarse_old_feature_top5": 34,
+      "exact_mcnemar_p": 0.015625,
+      "n": 46,
+      "narrow_correct": 19,
+      "narrow_old_feature_removed": 46
+    },
+    "full_consensus": {
+      "accuracy_gain": 0.17857142857142858,
+      "accuracy_gain_ci95": [
+        0.03571428571428571,
+        0.32142857142857145
+      ],
+      "cluster_sensitivity": {
+        "cluster_bootstrap_ci95": [
+          0.03571428571428571,
+          0.3548387096774194
+        ],
+        "cluster_n": 26,
+        "nonzero_cluster_n": 4,
+        "raw_sign_flip_p": 0.125,
+        "repeated_cluster_n": 2,
+        "status": "post_outcome_sensitivity_not_in_confirmatory_family"
+      },
+      "coarse_correct": 7,
+      "coarse_old_feature_kept": 28,
+      "coarse_old_feature_top5": 26,
+      "exact_mcnemar_p": 0.0625,
+      "n": 28,
+      "narrow_correct": 12,
+      "narrow_old_feature_removed": 28
+    },
+    "identical_old_features": {
+      "accuracy_gain": 0.17073170731707318,
+      "accuracy_gain_ci95": [
+        0.07317073170731707,
+        0.2926829268292683
+      ],
+      "cluster_sensitivity": {
+        "cluster_bootstrap_ci95": [
+          0.05,
+          0.30952380952380953
+        ],
+        "cluster_n": 37,
+        "nonzero_cluster_n": 6,
+        "raw_sign_flip_p": 0.03125,
+        "repeated_cluster_n": 4,
+        "status": "post_outcome_sensitivity_not_in_confirmatory_family"
+      },
+      "coarse_correct": 8,
+      "coarse_old_feature_kept": 41,
+      "coarse_old_feature_top5": 32,
+      "exact_mcnemar_p": 0.015625,
+      "n": 41,
+      "narrow_correct": 15,
+      "narrow_old_feature_removed": 41
+    }
+  },
+  "system": "memmachine"
+}

@@ -1,0 +1,4005 @@
+{
+  "cases": [
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-c7d71b4ce477968b8da1",
+      "game_id": "lichess-game-0066cab0767a26a2883c",
+      "ply": 52,
+      "query_square": "d3",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-797fcd0b8b986b688e8f",
+      "game_id": "lichess-game-0066cab0767a26a2883c",
+      "ply": 26,
+      "query_square": "d5",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-306acae393cfda6c9690",
+        "square": "e4"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-54a44f04ca9ae8f227ea",
+      "game_id": "lichess-game-012c8ed565d3dfa43b31",
+      "ply": 94,
+      "query_square": "d4",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-f2d3f65c95959e99a9c4",
+      "game_id": "lichess-game-012c8ed565d3dfa43b31",
+      "ply": 31,
+      "query_square": "e4",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-e0cacee2adba637d47b2",
+        "square": "d2"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-1010af8b084102671bc8",
+      "game_id": "lichess-game-01326f2f10c90fa65a46",
+      "ply": 25,
+      "query_square": "e5",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-5116693c30bff6edb9fb",
+      "game_id": "lichess-game-01326f2f10c90fa65a46",
+      "ply": 12,
+      "query_square": "f6",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-ab7ebb9524517efa6847",
+        "square": "f7"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-bdc4120aae8ba86dd5b4",
+      "game_id": "lichess-game-047478232c9818c9662b",
+      "ply": 23,
+      "query_square": "f4",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-ffee5da932616c1867a4",
+      "game_id": "lichess-game-047478232c9818c9662b",
+      "ply": 7,
+      "query_square": "d4",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-a1c7a863dbf6dcbc2d05",
+        "square": "c5"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-df21373d0b0e29bffcb8",
+      "game_id": "lichess-game-0494a84da90661a78443",
+      "ply": 73,
+      "query_square": "f4",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-e65b25c6fbd785f54f90",
+      "game_id": "lichess-game-0494a84da90661a78443",
+      "ply": 25,
+      "query_square": "d2",
+      "valid_sibling_probe": {
+        "current_answer": "white pawn",
+        "record_id": "lichess-record-891c7af56096dd549010",
+        "square": "d4"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-9fdd039ab58325678cd6",
+      "game_id": "lichess-game-054c9617f4f53b3fd723",
+      "ply": 53,
+      "query_square": "e5",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-e8dc8206f55dffdebea0",
+      "game_id": "lichess-game-054c9617f4f53b3fd723",
+      "ply": 23,
+      "query_square": "f3",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-45aafb914ad00d845406",
+        "square": "d1"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-afb60700db6563933961",
+      "game_id": "lichess-game-05baee10845a8d2e97c1",
+      "ply": 35,
+      "query_square": "d2",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-aae98e3cabfb4b1a237f",
+      "game_id": "lichess-game-05baee10845a8d2e97c1",
+      "ply": 11,
+      "query_square": "d2",
+      "valid_sibling_probe": {
+        "current_answer": "white pawn",
+        "record_id": "lichess-record-22df845d314297d97ecb",
+        "square": "d3"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-c879a23a2387c7caf401",
+      "game_id": "lichess-game-080c28dce9d9698d9292",
+      "ply": 25,
+      "query_square": "e4",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-cd8e14e9ac1eddfc390d",
+      "game_id": "lichess-game-080c28dce9d9698d9292",
+      "ply": 32,
+      "query_square": "e7",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-f4d48273ea5088e3902f",
+        "square": "g5"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-a609cc7142f652e5469e",
+      "game_id": "lichess-game-09045853e0161f21fb55",
+      "ply": 19,
+      "query_square": "c4",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-b26480c38e080abe186e",
+      "game_id": "lichess-game-09045853e0161f21fb55",
+      "ply": 16,
+      "query_square": "e4",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-fb0699bd5a6165e3fa7b",
+        "square": "e2"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-91e9b9fcfbd0e6273966",
+      "game_id": "lichess-game-0b43a0350e393b79ea82",
+      "ply": 29,
+      "query_square": "f3",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-e989b9dfdb53ac1bcc8e",
+      "game_id": "lichess-game-0b43a0350e393b79ea82",
+      "ply": 80,
+      "query_square": "d7",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-1a905975e9144cc07620",
+        "square": "e7"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-20a4576f7066e9efefe1",
+      "game_id": "lichess-game-0e8ce6feedfa560b6157",
+      "ply": 53,
+      "query_square": "d4",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-ec9520c234eb1ddbce51",
+      "game_id": "lichess-game-0e8ce6feedfa560b6157",
+      "ply": 22,
+      "query_square": "e8",
+      "valid_sibling_probe": {
+        "current_answer": "black king",
+        "record_id": "lichess-record-4093a9d95c92eac8bccb",
+        "square": "g8"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-54e68b2022af082d6c4f",
+      "game_id": "lichess-game-11b10d2474642f789a93",
+      "ply": 46,
+      "query_square": "f4",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-1c15496a62150a756a6b",
+      "game_id": "lichess-game-11b10d2474642f789a93",
+      "ply": 27,
+      "query_square": "h3",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-4a9e05907f12ecccbe54",
+        "square": "h2"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-019d084477339697ccbd",
+      "game_id": "lichess-game-11b313b4c50b026c6f34",
+      "ply": 18,
+      "query_square": "f8",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-6b945073d68ec60f55b7",
+      "game_id": "lichess-game-11b313b4c50b026c6f34",
+      "ply": 29,
+      "query_square": "f5",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-ce36a23e40a0bd06d4ef",
+        "square": "d3"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-05300b7ea0d170d29484",
+      "game_id": "lichess-game-12f86009f00185f3a55a",
+      "ply": 11,
+      "query_square": "h5",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-8242a498e135f0d0aceb",
+      "game_id": "lichess-game-12f86009f00185f3a55a",
+      "ply": 14,
+      "query_square": "f2",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-319a17095fee824bbd29",
+        "square": "f6"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-e15835062c1bb1a672ea",
+      "game_id": "lichess-game-149d44f16c0cfd4b1cb6",
+      "ply": 42,
+      "query_square": "h6",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-1798fe7b9da1cc05b46f",
+      "game_id": "lichess-game-149d44f16c0cfd4b1cb6",
+      "ply": 26,
+      "query_square": "d6",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-2408c1c6a1e263457622",
+        "square": "d8"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-07dcd66dbb39463dcce8",
+      "game_id": "lichess-game-15fd52a0c8849dac1bcc",
+      "ply": 21,
+      "query_square": "d1",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-b45f3451219453e74cde",
+      "game_id": "lichess-game-15fd52a0c8849dac1bcc",
+      "ply": 16,
+      "query_square": "c6",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-300f4c186b7912b490e9",
+        "square": "b8"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-0a8da383324d67b87553",
+      "game_id": "lichess-game-161fa238823c4deb25e7",
+      "ply": 54,
+      "query_square": "a2",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-a16d18d9c7b9211e9157",
+      "game_id": "lichess-game-161fa238823c4deb25e7",
+      "ply": 31,
+      "query_square": "f4",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-70bd56ef2e4fe0942700",
+        "square": "h5"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-1cfc1f16388eb840f8ac",
+      "game_id": "lichess-game-1641796fca98291b5c41",
+      "ply": 37,
+      "query_square": "e2",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-1978e6b5b784138222ec",
+      "game_id": "lichess-game-1641796fca98291b5c41",
+      "ply": 31,
+      "query_square": "h4",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-7405d8b29ce7061e7881",
+        "square": "e1"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-523a0c9a063fcb114716",
+      "game_id": "lichess-game-16ae1b3cf8f78b24f1af",
+      "ply": 16,
+      "query_square": "d6",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-e2679eae8c1eb07f98d7",
+      "game_id": "lichess-game-16ae1b3cf8f78b24f1af",
+      "ply": 11,
+      "query_square": "d5",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-b6839d39dcc82d70a436",
+        "square": "f6"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-e4b0b396e512eeee7c9e",
+      "game_id": "lichess-game-16c1370fca2d0e2d6b27",
+      "ply": 52,
+      "query_square": "b4",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-9121545a100a41c567fd",
+      "game_id": "lichess-game-16c1370fca2d0e2d6b27",
+      "ply": 33,
+      "query_square": "g1",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-02df7ad9af47fda3ffba",
+        "square": "h1"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-de97620eb45b6f03fcd0",
+      "game_id": "lichess-game-17eea37cf470f69a0819",
+      "ply": 41,
+      "query_square": "d1",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-c42211fc4197fa8f1b37",
+      "game_id": "lichess-game-17eea37cf470f69a0819",
+      "ply": 29,
+      "query_square": "h7",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-a06b610db19952f86629",
+        "square": "d3"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-bf5783f3298c58c0b655",
+      "game_id": "lichess-game-1835322aabffe6ad611e",
+      "ply": 79,
+      "query_square": "b2",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-cd09f4707326430f28be",
+      "game_id": "lichess-game-1835322aabffe6ad611e",
+      "ply": 54,
+      "query_square": "c5",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-daa1c77ed46d7a65c701",
+        "square": "d7"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-dac515fcf1fcdda62061",
+      "game_id": "lichess-game-18b927443016c0822b53",
+      "ply": 55,
+      "query_square": "d3",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-2ba6c019e4dae9fe9124",
+      "game_id": "lichess-game-18b927443016c0822b53",
+      "ply": 62,
+      "query_square": "d3",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-e9a49c9a5f55b5bf0342",
+        "square": "f3"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-bc17eefcbed706a301ca",
+      "game_id": "lichess-game-1a4e8f52e4d61adfb292",
+      "ply": 13,
+      "query_square": "c4",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-465c5039095eb50aac2f",
+      "game_id": "lichess-game-1a4e8f52e4d61adfb292",
+      "ply": 28,
+      "query_square": "d8",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-6fb87db92b2ee0689feb",
+        "square": "b8"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-c18ccd5fe003f766a5c1",
+      "game_id": "lichess-game-1bd12fa4e951bf793072",
+      "ply": 31,
+      "query_square": "f3",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-0fd8416c0683fb71e7d6",
+      "game_id": "lichess-game-1bd12fa4e951bf793072",
+      "ply": 54,
+      "query_square": "h5",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-61bd44f5a2770d19c4eb",
+        "square": "h4"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-7e59b49107d4afa90675",
+      "game_id": "lichess-game-1bf71a8216e0f2d74dfa",
+      "ply": 26,
+      "query_square": "g1",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-0036fbafdbe04cdc9a08",
+      "game_id": "lichess-game-1bf71a8216e0f2d74dfa",
+      "ply": 13,
+      "query_square": "c4",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-c7ed80cfef695a1e4720",
+        "square": "f1"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-8dc93210186f4715b72e",
+      "game_id": "lichess-game-1d5c413895e79cfe7457",
+      "ply": 34,
+      "query_square": "d6",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-eaf88d3d51c926520315",
+      "game_id": "lichess-game-1d5c413895e79cfe7457",
+      "ply": 31,
+      "query_square": "e4",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-4a4d70ee243bfe53b5cb",
+        "square": "d5"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-17d7d59bece16b599e9b",
+      "game_id": "lichess-game-1dc02dcade80fa5a3a16",
+      "ply": 33,
+      "query_square": "c4",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-6b703e1ce50a1a1b225d",
+      "game_id": "lichess-game-1dc02dcade80fa5a3a16",
+      "ply": 22,
+      "query_square": "e8",
+      "valid_sibling_probe": {
+        "current_answer": "black king",
+        "record_id": "lichess-record-ef0909ccfd6e34679456",
+        "square": "g8"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-49afdfb49b8ab3cc79c8",
+      "game_id": "lichess-game-1e73db258dbdf2a6d090",
+      "ply": 66,
+      "query_square": "e1",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-b0bd7f56ae4e6bd8fb16",
+      "game_id": "lichess-game-1e73db258dbdf2a6d090",
+      "ply": 54,
+      "query_square": "d1",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-0632e3b65bd13e4e1cf1",
+        "square": "d4"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-a444316cf25f6bf35ced",
+      "game_id": "lichess-game-20b648c4ee7963ee43f4",
+      "ply": 44,
+      "query_square": "h4",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-d6d22358e848f9d33df1",
+      "game_id": "lichess-game-20b648c4ee7963ee43f4",
+      "ply": 27,
+      "query_square": "b5",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-7c90c257c22e3188cb23",
+        "square": "b6"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-7ec270d321067d25cfaf",
+      "game_id": "lichess-game-21c693b47cf5e1880b31",
+      "ply": 30,
+      "query_square": "e5",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-ce5549efd675193f8bbe",
+      "game_id": "lichess-game-21c693b47cf5e1880b31",
+      "ply": 32,
+      "query_square": "e7",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-b8b43b8fae8ed01477fe",
+        "square": "d8"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-9bb50391489e91565d84",
+      "game_id": "lichess-game-2309ef7b2a3f28ad0e4c",
+      "ply": 36,
+      "query_square": "b6",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-75723d6af00d199b4688",
+      "game_id": "lichess-game-2309ef7b2a3f28ad0e4c",
+      "ply": 17,
+      "query_square": "c3",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-1e479d50733d86f0b93f",
+        "square": "b1"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-36e20dd9c5e9e0818974",
+      "game_id": "lichess-game-247a3f47af09c09f61d0",
+      "ply": 92,
+      "query_square": "c1",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-8e7a48010c76dc15113b",
+      "game_id": "lichess-game-247a3f47af09c09f61d0",
+      "ply": 8,
+      "query_square": "e5",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-6c844641279f02cdd850",
+        "square": "e7"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-9ed61fd16902e848bba4",
+      "game_id": "lichess-game-24cacf1511712dbde73f",
+      "ply": 87,
+      "query_square": "d1",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-e25d5d5df45fe853e1c7",
+      "game_id": "lichess-game-24cacf1511712dbde73f",
+      "ply": 51,
+      "query_square": "e2",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-ed1be79f83ce77f126bf",
+        "square": "d2"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-1c1e9e1e40ccb48899c5",
+      "game_id": "lichess-game-26ebac0574d5a641326f",
+      "ply": 43,
+      "query_square": "e2",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-772be2b84685d05292b8",
+      "game_id": "lichess-game-26ebac0574d5a641326f",
+      "ply": 28,
+      "query_square": "g8",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-ce3a3acd36f28ec4b50f",
+        "square": "g5"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-41f02506f505f6fd1446",
+      "game_id": "lichess-game-27b16d64b50c272aa0a0",
+      "ply": 44,
+      "query_square": "c7",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-46bc312fbc955bfbaf9b",
+      "game_id": "lichess-game-27b16d64b50c272aa0a0",
+      "ply": 54,
+      "query_square": "a6",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-db483a387f89430be3eb",
+        "square": "c6"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-02969f3199375f92ea8e",
+      "game_id": "lichess-game-27b61828431995b958ba",
+      "ply": 73,
+      "query_square": "e1",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-ff3c0839b544bd568ad0",
+      "game_id": "lichess-game-27b61828431995b958ba",
+      "ply": 69,
+      "query_square": "f3",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-11656c6ce1631daa468a",
+        "square": "f4"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-1b481d2bc2c7d8f2dfc4",
+      "game_id": "lichess-game-28313cf8b3785bd1a051",
+      "ply": 55,
+      "query_square": "c7",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-3a9789029e22cc942cf5",
+      "game_id": "lichess-game-28313cf8b3785bd1a051",
+      "ply": 52,
+      "query_square": "f5",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-c4573991e5551164f3f2",
+        "square": "d4"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-c5e8a3cd7216def41ba5",
+      "game_id": "lichess-game-28a6d578c202a35bd517",
+      "ply": 104,
+      "query_square": "d6",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-de277a594d1b8bd579e9",
+      "game_id": "lichess-game-28a6d578c202a35bd517",
+      "ply": 79,
+      "query_square": "e3",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-d5fcbff4a8d7b4eafcc7",
+        "square": "f2"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-f2799ddc0187301ba591",
+      "game_id": "lichess-game-28d0a58b5a7bb8be22b7",
+      "ply": 55,
+      "query_square": "b8",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-e20c5821e50d438fb81c",
+      "game_id": "lichess-game-28d0a58b5a7bb8be22b7",
+      "ply": 56,
+      "query_square": "c8",
+      "valid_sibling_probe": {
+        "current_answer": "black bishop",
+        "record_id": "lichess-record-127cfe67fe26320ac7df",
+        "square": "g4"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-ac3ae02adb1b7d09bc03",
+      "game_id": "lichess-game-28f475fafe017dbe8016",
+      "ply": 28,
+      "query_square": "e7",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-5c92696e38be51c1b852",
+      "game_id": "lichess-game-28f475fafe017dbe8016",
+      "ply": 37,
+      "query_square": "e2",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-da25746454007a3e1c59",
+        "square": "e1"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-aa9ace492420de76aeca",
+      "game_id": "lichess-game-29321d3d0a695ffacc83",
+      "ply": 47,
+      "query_square": "g3",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-19b18df5b82fd95c62e6",
+      "game_id": "lichess-game-29321d3d0a695ffacc83",
+      "ply": 31,
+      "query_square": "h5",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-24fb8f0bc04a7865dd57",
+        "square": "g4"
+      }
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-d42c686350ae69a7967d",
+      "game_id": "lichess-game-2aabbacfc24b3c40d0d6",
+      "ply": 10,
+      "query_square": "f3",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-5ac641fddd7625beb4e8",
+        "square": "g1"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-e15ee8919a9c56578d80",
+      "game_id": "lichess-game-2ac3c243c4e9a4842aac",
+      "ply": 28,
+      "query_square": "f8",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-55da41369fcf808cd6e0",
+      "game_id": "lichess-game-2ac3c243c4e9a4842aac",
+      "ply": 25,
+      "query_square": "e2",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-d2a46f4b747dab88fb30",
+        "square": "d1"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-7879ced2faedd524c3f2",
+      "game_id": "lichess-game-2d5914939747505fbeb4",
+      "ply": 62,
+      "query_square": "c1",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-c7b603e8190cd8762ec4",
+      "game_id": "lichess-game-2d5914939747505fbeb4",
+      "ply": 64,
+      "query_square": "d1",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-814f2ecb17d399829aae",
+        "square": "d2"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-313de8e128e15e2e4e24",
+      "game_id": "lichess-game-2de9f717841e3b7e9f10",
+      "ply": 20,
+      "query_square": "e7",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-29314d219a677d379b63",
+      "game_id": "lichess-game-2de9f717841e3b7e9f10",
+      "ply": 5,
+      "query_square": "d4",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-e910e34f8525c5f77f1b",
+        "square": "d2"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-1eb1fa097915d310c78b",
+      "game_id": "lichess-game-2e4194bd3fdbaaadd670",
+      "ply": 36,
+      "query_square": "d4",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-bbba2b65715525f20f81",
+      "game_id": "lichess-game-2e4194bd3fdbaaadd670",
+      "ply": 57,
+      "query_square": "b7",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-6927d8c1f1b1371526f2",
+        "square": "b4"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-7ac60ef7f1dbfb09f443",
+      "game_id": "lichess-game-2eb725f8435b9dab706a",
+      "ply": 33,
+      "query_square": "d6",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-72798017387380b2344a",
+      "game_id": "lichess-game-2eb725f8435b9dab706a",
+      "ply": 21,
+      "query_square": "e1",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-0fcd47b78d6cbfacc565",
+        "square": "h1"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-e4341e30efc7e4ddbe1c",
+      "game_id": "lichess-game-2f985bf23d0eda0f686f",
+      "ply": 42,
+      "query_square": "f6",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-a37619a121f6e18cada1",
+      "game_id": "lichess-game-2f985bf23d0eda0f686f",
+      "ply": 66,
+      "query_square": "e7",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-f791cdd9b0c47cf75426",
+        "square": "f8"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-3bec49c11d7fa8a4dd5e",
+      "game_id": "lichess-game-2fc5b901495db5b0fa5f",
+      "ply": 38,
+      "query_square": "e5",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-4e5baf516dd11c071c19",
+      "game_id": "lichess-game-2fc5b901495db5b0fa5f",
+      "ply": 36,
+      "query_square": "f7",
+      "valid_sibling_probe": {
+        "current_answer": "black pawn",
+        "record_id": "lichess-record-15de7f10b2f4f2b4ccf8",
+        "square": "e6"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-e91b2f632c855d03f989",
+      "game_id": "lichess-game-309c39627cdfba0873e1",
+      "ply": 35,
+      "query_square": "g7",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-fbdfdb7997de20686d0b",
+      "game_id": "lichess-game-309c39627cdfba0873e1",
+      "ply": 17,
+      "query_square": "f1",
+      "valid_sibling_probe": {
+        "current_answer": "white bishop",
+        "record_id": "lichess-record-96795bd8457022759759",
+        "square": "g2"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-6c4f72a849b42074dea0",
+      "game_id": "lichess-game-31198f77562cd639ec85",
+      "ply": 48,
+      "query_square": "a4",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-c408e35e124d5917a38e",
+      "game_id": "lichess-game-31198f77562cd639ec85",
+      "ply": 83,
+      "query_square": "d5",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-eb8ebe8e31162a307b65",
+        "square": "d6"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-8313f866b1c7a7742fc7",
+      "game_id": "lichess-game-317a22309094629e57be",
+      "ply": 72,
+      "query_square": "f7",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-087efb211392b3d491ff",
+      "game_id": "lichess-game-317a22309094629e57be",
+      "ply": 27,
+      "query_square": "d1",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-5f5c1d620b0191eb5ae7",
+        "square": "d4"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-994d8b4cb311ef496652",
+      "game_id": "lichess-game-319fd544cc1830125dd8",
+      "ply": 23,
+      "query_square": "f3",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-94dc343b59b7f86902b7",
+      "game_id": "lichess-game-319fd544cc1830125dd8",
+      "ply": 57,
+      "query_square": "f1",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-bdca42417b2f27fe352e",
+        "square": "g1"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-ad671b5cb50175dbfce7",
+      "game_id": "lichess-game-329d9b85d8098fa870ca",
+      "ply": 63,
+      "query_square": "b8",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-15a7184fb06c74a35053",
+      "game_id": "lichess-game-329d9b85d8098fa870ca",
+      "ply": 17,
+      "query_square": "f1",
+      "valid_sibling_probe": {
+        "current_answer": "white bishop",
+        "record_id": "lichess-record-4e3d57a15cb42920963f",
+        "square": "d3"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-237316b08ad3ec41355e",
+      "game_id": "lichess-game-33d21fa6b56e6e2da0a9",
+      "ply": 33,
+      "query_square": "d2",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-c8be989a17799eccd3c1",
+      "game_id": "lichess-game-33d21fa6b56e6e2da0a9",
+      "ply": 4,
+      "query_square": "g7",
+      "valid_sibling_probe": {
+        "current_answer": "black pawn",
+        "record_id": "lichess-record-26fae9a774e3a859dda5",
+        "square": "g6"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-1faed5087ad8af104687",
+      "game_id": "lichess-game-365f920c9cf71a9941eb",
+      "ply": 82,
+      "query_square": "h6",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-500b8a3883d4ecee9ade",
+      "game_id": "lichess-game-365f920c9cf71a9941eb",
+      "ply": 70,
+      "query_square": "d5",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-34a58592259a612ea2a8",
+        "square": "f6"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-e886f851a6b5d7c374b9",
+      "game_id": "lichess-game-3b078edc39e90b267815",
+      "ply": 32,
+      "query_square": "d7",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-21ba6a4e69e7340a7f8c",
+      "game_id": "lichess-game-3b078edc39e90b267815",
+      "ply": 25,
+      "query_square": "f3",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-3c85fb95289620aa828e",
+        "square": "d1"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-a8f8d7b6c4610ede9cfe",
+      "game_id": "lichess-game-3c1dd6d35df379bf4693",
+      "ply": 39,
+      "query_square": "c7",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-6d418905b4412bcc9634",
+      "game_id": "lichess-game-3c1dd6d35df379bf4693",
+      "ply": 35,
+      "query_square": "f3",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-dd96705f73ece07ba0fc",
+        "square": "d1"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-ad903ac8138b5b020841",
+      "game_id": "lichess-game-3c2dc6330d38d9cd78d6",
+      "ply": 30,
+      "query_square": "b6",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-967128c792bd6abb3725",
+      "game_id": "lichess-game-3c2dc6330d38d9cd78d6",
+      "ply": 4,
+      "query_square": "b7",
+      "valid_sibling_probe": {
+        "current_answer": "black pawn",
+        "record_id": "lichess-record-39a038fec87fe38e1999",
+        "square": "b6"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-4e3c580f0f32c547d129",
+      "game_id": "lichess-game-3ed9d9d64644fed2ab45",
+      "ply": 63,
+      "query_square": "d1",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-76bb91014036d0c5f86c",
+      "game_id": "lichess-game-3ed9d9d64644fed2ab45",
+      "ply": 17,
+      "query_square": "f1",
+      "valid_sibling_probe": {
+        "current_answer": "white bishop",
+        "record_id": "lichess-record-68ac7c2d4e36cdb930ef",
+        "square": "e2"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-105654a36e0ace9841d0",
+      "game_id": "lichess-game-3f54c405234a6dfe3aea",
+      "ply": 20,
+      "query_square": "f6",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-b2bde0e31990081b26de",
+      "game_id": "lichess-game-3f54c405234a6dfe3aea",
+      "ply": 17,
+      "query_square": "c3",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-acea8f7ea34b64e343da",
+        "square": "b4"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-12e8121a8072d7f237e2",
+      "game_id": "lichess-game-40ff06c5c28a31f43d5f",
+      "ply": 23,
+      "query_square": "f1",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-87d1b158721071fd683d",
+      "game_id": "lichess-game-40ff06c5c28a31f43d5f",
+      "ply": 7,
+      "query_square": "e4",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-9125c550e4e0e072afb1",
+        "square": "e2"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-7089334a29ca9f913c74",
+      "game_id": "lichess-game-46640115b649b30a0b80",
+      "ply": 39,
+      "query_square": "g1",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-ab0baffd4b9b20b00129",
+      "game_id": "lichess-game-46640115b649b30a0b80",
+      "ply": 19,
+      "query_square": "c3",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-599e46cee98ac1251d04",
+        "square": "c2"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-094fcace5e916a098a22",
+      "game_id": "lichess-game-47a5d934af2c6e60f3ca",
+      "ply": 45,
+      "query_square": "e6",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-dab4d237169ce2b37de4",
+      "game_id": "lichess-game-47a5d934af2c6e60f3ca",
+      "ply": 61,
+      "query_square": "d1",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-56d4460b196fba96f738",
+        "square": "e1"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-e687223a8a2bee4ab454",
+      "game_id": "lichess-game-49b5813c5fc7ea9bf720",
+      "ply": 93,
+      "query_square": "g5",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-3c215f37e102fd7e7bc8",
+      "game_id": "lichess-game-49b5813c5fc7ea9bf720",
+      "ply": 42,
+      "query_square": "g5",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-4e72379a67a3ded71dcd",
+        "square": "f6"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-3f5ff34f5b64a1914803",
+      "game_id": "lichess-game-4d030d68d06da0320941",
+      "ply": 22,
+      "query_square": "d6",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-a942338882dab4771fc0",
+      "game_id": "lichess-game-4d030d68d06da0320941",
+      "ply": 21,
+      "query_square": "d5",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-69cc5fe34373d928ac45",
+        "square": "c6"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-03720c6f1566b5a872e3",
+      "game_id": "lichess-game-4e5da28c0836d041cdfe",
+      "ply": 85,
+      "query_square": "b4",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-be386742d2a48e4014d8",
+      "game_id": "lichess-game-4e5da28c0836d041cdfe",
+      "ply": 30,
+      "query_square": "e5",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-0db7803c32134d3250d1",
+        "square": "e4"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-e47711197a69351276af",
+      "game_id": "lichess-game-5123215588e39e14b71f",
+      "ply": 60,
+      "query_square": "d4",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-ac8b114052ab1430713b",
+      "game_id": "lichess-game-5123215588e39e14b71f",
+      "ply": 54,
+      "query_square": "c4",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-6862863d7b4595693cc3",
+        "square": "e5"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-4edd97349bc8f4fece7f",
+      "game_id": "lichess-game-5246ed6414ec2a553e6c",
+      "ply": 15,
+      "query_square": "b5",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-f923fd58e205459f7b8e",
+      "game_id": "lichess-game-5246ed6414ec2a553e6c",
+      "ply": 41,
+      "query_square": "f7",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-082ac48f22035ad580fe",
+        "square": "f4"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-236f36513df3d3fc666a",
+      "game_id": "lichess-game-539368b3d35f6fe8b116",
+      "ply": 38,
+      "query_square": "h4",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-65de545c3864e5012894",
+      "game_id": "lichess-game-539368b3d35f6fe8b116",
+      "ply": 56,
+      "query_square": "b5",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-f89b9c369c1a6453bbe4",
+        "square": "a5"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-5b438d2e9cb05f40eacd",
+      "game_id": "lichess-game-55b37b5461d02aa4e6a6",
+      "ply": 21,
+      "query_square": "c4",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-dc71d96cbb27ff3abf5d",
+      "game_id": "lichess-game-55b37b5461d02aa4e6a6",
+      "ply": 18,
+      "query_square": "g2",
+      "valid_sibling_probe": {
+        "current_answer": "white pawn",
+        "record_id": "lichess-record-b192d318e7008b5b026b",
+        "square": "g3"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-1bf1c1249de5a582b624",
+      "game_id": "lichess-game-56b902ebc9854213657d",
+      "ply": 57,
+      "query_square": "g7",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-ecdb8403b98623cfa725",
+      "game_id": "lichess-game-56b902ebc9854213657d",
+      "ply": 44,
+      "query_square": "g6",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-c5530a7477e6eb7968d4",
+        "square": "d3"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-a980b0f3ba566e10ae75",
+      "game_id": "lichess-game-5722f9228391ee89dbb3",
+      "ply": 20,
+      "query_square": "f3",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-f75f9b09442afdb1db5f",
+      "game_id": "lichess-game-5722f9228391ee89dbb3",
+      "ply": 22,
+      "query_square": "g4",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-740f156fe643f1f758bb",
+        "square": "c8"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-0d251794e6b691dd5915",
+      "game_id": "lichess-game-57dba4786dd0bedcd4db",
+      "ply": 25,
+      "query_square": "d2",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-00300c9c204aba5acc8c",
+      "game_id": "lichess-game-57dba4786dd0bedcd4db",
+      "ply": 7,
+      "query_square": "e4",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-283d0d863aa375c8722b",
+        "square": "e2"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-ffd090f19feca5481146",
+      "game_id": "lichess-game-5bc2b64f67ac7e4b825e",
+      "ply": 60,
+      "query_square": "g5",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-1c1384ba4235121a03ad",
+      "game_id": "lichess-game-5bc2b64f67ac7e4b825e",
+      "ply": 83,
+      "query_square": "h7",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-393d5969a87dce8b2567",
+        "square": "h5"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-17d27de189ea96c0ad83",
+      "game_id": "lichess-game-5c12ccfaa7306efefc8c",
+      "ply": 26,
+      "query_square": "c8",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-ef235eb5c49006941e37",
+      "game_id": "lichess-game-5c12ccfaa7306efefc8c",
+      "ply": 15,
+      "query_square": "d5",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-409ddc9a41f52d7b9758",
+        "square": "e4"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-169588922342d2ff2d0d",
+      "game_id": "lichess-game-5c61fd9daae4ad3b7a72",
+      "ply": 21,
+      "query_square": "f1",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-3d1fa848271b46c41c98",
+      "game_id": "lichess-game-5c61fd9daae4ad3b7a72",
+      "ply": 16,
+      "query_square": "e5",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-26f5f02eca114738bc29",
+        "square": "d4"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-020bcdad7a196d6b4479",
+      "game_id": "lichess-game-5ca3da707ef003f29533",
+      "ply": 52,
+      "query_square": "g4",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-1a9755567d72d6b17d40",
+      "game_id": "lichess-game-5ca3da707ef003f29533",
+      "ply": 41,
+      "query_square": "e3",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-5348936d77e9e202ad45",
+        "square": "e2"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-86517f23772b70071122",
+      "game_id": "lichess-game-5d5828061691badec5dc",
+      "ply": 116,
+      "query_square": "d3",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-3f7a96a33f2998ba4ff8",
+      "game_id": "lichess-game-5d5828061691badec5dc",
+      "ply": 33,
+      "query_square": "d2",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-1fdf1178d70a782c2e9a",
+        "square": "b3"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-1e49bd9ceb1df6705b2f",
+      "game_id": "lichess-game-5e499d7eadba7b5e4a99",
+      "ply": 50,
+      "query_square": "e2",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-4f724bd5a42c410cb389",
+      "game_id": "lichess-game-5e499d7eadba7b5e4a99",
+      "ply": 15,
+      "query_square": "f3",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-00db96c09b966ceba59d",
+        "square": "d1"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-c230075632eddf08517d",
+      "game_id": "lichess-game-5ee55f2654abcfcfa48b",
+      "ply": 71,
+      "query_square": "d2",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-5573d24040806f0d7774",
+      "game_id": "lichess-game-5ee55f2654abcfcfa48b",
+      "ply": 37,
+      "query_square": "d4",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-28cd09ae318df8ba6d3d",
+        "square": "e3"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-f275cc687d4135cb6d2f",
+      "game_id": "lichess-game-5f36cbedcde3fa82a4d8",
+      "ply": 64,
+      "query_square": "c7",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-beded8d8bfbae5c66e67",
+      "game_id": "lichess-game-5f36cbedcde3fa82a4d8",
+      "ply": 56,
+      "query_square": "h7",
+      "valid_sibling_probe": {
+        "current_answer": "black pawn",
+        "record_id": "lichess-record-a2715cc983807157b58b",
+        "square": "h6"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-64141adfe674188733c8",
+      "game_id": "lichess-game-6070ff1082303c54c35b",
+      "ply": 37,
+      "query_square": "g5",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-2522ddda202b6fd1e28e",
+      "game_id": "lichess-game-6070ff1082303c54c35b",
+      "ply": 32,
+      "query_square": "b5",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-9a138f78f6d033174616",
+        "square": "b7"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-4cf44ccac5354ec3bf27",
+      "game_id": "lichess-game-619c8f516f276d3ff9f0",
+      "ply": 20,
+      "query_square": "e7",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-0076e9cb5c9614b75b7e",
+      "game_id": "lichess-game-619c8f516f276d3ff9f0",
+      "ply": 39,
+      "query_square": "d1",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-25acee61baf5dbe12121",
+        "square": "a1"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-36e559794e3ef8249bf2",
+      "game_id": "lichess-game-631908d7f0b223eca227",
+      "ply": 39,
+      "query_square": "f8",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-20847faad90a21e7abf2",
+      "game_id": "lichess-game-631908d7f0b223eca227",
+      "ply": 28,
+      "query_square": "a3",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-4f47b003333b85cac45e",
+        "square": "b1"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-6348c0329826abf2f934",
+      "game_id": "lichess-game-661e1f06fdcd6c9a22f6",
+      "ply": 50,
+      "query_square": "b8",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-9fa623c42ac5b3cb0665",
+      "game_id": "lichess-game-661e1f06fdcd6c9a22f6",
+      "ply": 49,
+      "query_square": "e5",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-c97177b77c7bc8d314ad",
+        "square": "e6"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-968b13ea31fadabb50b3",
+      "game_id": "lichess-game-668301fd79d22660167b",
+      "ply": 33,
+      "query_square": "b4",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-99f27a7c441e86a64f15",
+      "game_id": "lichess-game-668301fd79d22660167b",
+      "ply": 52,
+      "query_square": "a8",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-e72dc23e38bd3a07264e",
+        "square": "a4"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-e5f3b5e16274edbdbfc2",
+      "game_id": "lichess-game-66cd08ec06066ee38a3f",
+      "ply": 64,
+      "query_square": "d4",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-ef6b56bca33878b169c1",
+      "game_id": "lichess-game-66cd08ec06066ee38a3f",
+      "ply": 23,
+      "query_square": "c3",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-d1d3ceb4b7a5cb1a8498",
+        "square": "c2"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-7c561d9140c2b6754f1b",
+      "game_id": "lichess-game-6848a20c02a5d8557390",
+      "ply": 21,
+      "query_square": "f3",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-cb01799770ced2ae2aa6",
+      "game_id": "lichess-game-6848a20c02a5d8557390",
+      "ply": 18,
+      "query_square": "e6",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-c64a6188f8491f35a388",
+        "square": "c8"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-43f9ea755da124bc291f",
+      "game_id": "lichess-game-689daef9e05477c28928",
+      "ply": 22,
+      "query_square": "e4",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-40f7d7cad2817a603e66",
+      "game_id": "lichess-game-689daef9e05477c28928",
+      "ply": 58,
+      "query_square": "g8",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-d9c4d6607909919f0860",
+        "square": "h8"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-a8b423b0eacc5a749556",
+      "game_id": "lichess-game-6949fe7e17ea47153045",
+      "ply": 17,
+      "query_square": "f3",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-e2d66eb96b45458a488e",
+      "game_id": "lichess-game-6949fe7e17ea47153045",
+      "ply": 35,
+      "query_square": "g1",
+      "valid_sibling_probe": {
+        "current_answer": "white rook",
+        "record_id": "lichess-record-06b636c67bc5d3ba6a2e",
+        "square": "f1"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-6236ecdee4e0969c6c56",
+      "game_id": "lichess-game-6a2d7b7db5d12ef6a720",
+      "ply": 20,
+      "query_square": "f3",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-8cc6a7918c8e554c7296",
+      "game_id": "lichess-game-6a2d7b7db5d12ef6a720",
+      "ply": 19,
+      "query_square": "d1",
+      "valid_sibling_probe": {
+        "current_answer": "white queen",
+        "record_id": "lichess-record-ddf3d6ccd55d28272ed8",
+        "square": "d2"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-56e5640ec194eeadb0e2",
+      "game_id": "lichess-game-6bc1a61d128ec4a5f556",
+      "ply": 16,
+      "query_square": "d7",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-65c540dcf4ba481e80f3",
+      "game_id": "lichess-game-6bc1a61d128ec4a5f556",
+      "ply": 92,
+      "query_square": "f7",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-c000047a80baf47aec6a",
+        "square": "e6"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-154828dbf93f3b0ca1dd",
+      "game_id": "lichess-game-6d4da6d61f5e78eca7ba",
+      "ply": 54,
+      "query_square": "f7",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-fa2a50326d57366b2ce9",
+      "game_id": "lichess-game-6d4da6d61f5e78eca7ba",
+      "ply": 40,
+      "query_square": "f8",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-6aa664e4944397d31022",
+        "square": "e8"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-a33f2b19febd10bfc861",
+      "game_id": "lichess-game-7296653f9ae0aa49d85d",
+      "ply": 27,
+      "query_square": "g6",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-be7bf73e8361c9893b39",
+      "game_id": "lichess-game-7296653f9ae0aa49d85d",
+      "ply": 46,
+      "query_square": "g7",
+      "valid_sibling_probe": {
+        "current_answer": "black bishop",
+        "record_id": "lichess-record-6aae4d8b7aa71f88bf21",
+        "square": "d4"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-23cd7accbf32450fdf81",
+      "game_id": "lichess-game-732446236fc4c9beac8c",
+      "ply": 42,
+      "query_square": "c7",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-72b7a77d0af69e792e4f",
+      "game_id": "lichess-game-732446236fc4c9beac8c",
+      "ply": 44,
+      "query_square": "e6",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-02333c99ae3bd021f5aa",
+        "square": "d5"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-637bd14ac19ca3f09751",
+      "game_id": "lichess-game-7343b53acda732b64f9e",
+      "ply": 13,
+      "query_square": "e2",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-854053b861da89abe784",
+      "game_id": "lichess-game-7343b53acda732b64f9e",
+      "ply": 10,
+      "query_square": "e4",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-dbb38c80de5158ef89a4",
+        "square": "g5"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-af2db4fac8515cf20e7b",
+      "game_id": "lichess-game-749a1f1d005e1449c488",
+      "ply": 15,
+      "query_square": "f1",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-695996503d7154bd6ac2",
+      "game_id": "lichess-game-749a1f1d005e1449c488",
+      "ply": 25,
+      "query_square": "c6",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-4135e0be25852fa40005",
+        "square": "d4"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-735410170b3848c15d98",
+      "game_id": "lichess-game-74ece0c2f2377b6cea64",
+      "ply": 42,
+      "query_square": "f8",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-a75ef2a89aea3d87fd7a",
+      "game_id": "lichess-game-74ece0c2f2377b6cea64",
+      "ply": 7,
+      "query_square": "e2",
+      "valid_sibling_probe": {
+        "current_answer": "white pawn",
+        "record_id": "lichess-record-c55ebe91195e4e448818",
+        "square": "e4"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-068458f0cc064db26fac",
+      "game_id": "lichess-game-78446919d42720c1fa9d",
+      "ply": 40,
+      "query_square": "b6",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-1d5ae7375faf3597f149",
+      "game_id": "lichess-game-78446919d42720c1fa9d",
+      "ply": 43,
+      "query_square": "f1",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-d67c1e9ee54e76797dce",
+        "square": "a1"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-922fff3c92cc19d371be",
+      "game_id": "lichess-game-798c138d9a90cc5f7dda",
+      "ply": 25,
+      "query_square": "g7",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-aaa4cff3d901c88c2bee",
+      "game_id": "lichess-game-798c138d9a90cc5f7dda",
+      "ply": 31,
+      "query_square": "f1",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-1978db18f03ef88650bf",
+        "square": "h1"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-258478d03a303f7847d7",
+      "game_id": "lichess-game-7ab5a3cab373fc1a3a10",
+      "ply": 63,
+      "query_square": "d3",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-b90a45f71612a7adbc5d",
+      "game_id": "lichess-game-7ab5a3cab373fc1a3a10",
+      "ply": 57,
+      "query_square": "f1",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-e35ddfb9141aba67c507",
+        "square": "e1"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-36fe45c5434f2a38e1d4",
+      "game_id": "lichess-game-7c3963174a52fd07f155",
+      "ply": 57,
+      "query_square": "g4",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-b4ec2dec4cc8ddfb13a6",
+      "game_id": "lichess-game-7c3963174a52fd07f155",
+      "ply": 33,
+      "query_square": "b2",
+      "valid_sibling_probe": {
+        "current_answer": "white pawn",
+        "record_id": "lichess-record-cf2b2b3512846054e9a3",
+        "square": "b3"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-afa391d2548606594be8",
+      "game_id": "lichess-game-7e31e098a0909f71dffb",
+      "ply": 30,
+      "query_square": "g8",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-f4c84efdc039336dc3a3",
+      "game_id": "lichess-game-7e31e098a0909f71dffb",
+      "ply": 19,
+      "query_square": "g4",
+      "valid_sibling_probe": {
+        "current_answer": "black bishop",
+        "record_id": "lichess-record-cb68f61626d62fd09338",
+        "square": "f5"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-e1de5ce9a7d50d57c5b8",
+      "game_id": "lichess-game-7f340842bfb3caf26f62",
+      "ply": 63,
+      "query_square": "f2",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-f0b529c029b7ea9f13d5",
+      "game_id": "lichess-game-7f340842bfb3caf26f62",
+      "ply": 11,
+      "query_square": "g2",
+      "valid_sibling_probe": {
+        "current_answer": "white pawn",
+        "record_id": "lichess-record-95eb34e1f8bbb61734d2",
+        "square": "g3"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-33553ebb799fab1e7a03",
+      "game_id": "lichess-game-7f8505ce38a32428d0bf",
+      "ply": 38,
+      "query_square": "f8",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-aaf5bdfa32d9d45901f1",
+      "game_id": "lichess-game-7f8505ce38a32428d0bf",
+      "ply": 59,
+      "query_square": "g3",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-beb0dc40507f8e542191",
+        "square": "f2"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-d7e42851317543d6fed4",
+      "game_id": "lichess-game-80f4727803c035ecd61c",
+      "ply": 68,
+      "query_square": "e5",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-f814d8d525d451e81edc",
+      "game_id": "lichess-game-80f4727803c035ecd61c",
+      "ply": 98,
+      "query_square": "g5",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-f0ca953916b7402b48ce",
+        "square": "h4"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-fdc0190b3ce7c4f5fd70",
+      "game_id": "lichess-game-8396e675921eedc6a8c9",
+      "ply": 56,
+      "query_square": "d8",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-8d14ff5e44e47c2bf156",
+      "game_id": "lichess-game-8396e675921eedc6a8c9",
+      "ply": 44,
+      "query_square": "e5",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-28b0bb2ce980722da4dc",
+        "square": "g4"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-c0bbfad218d68deb8455",
+      "game_id": "lichess-game-8601ad76f8fff78af904",
+      "ply": 29,
+      "query_square": "d4",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-6e885dd6fa5fa36d20b4",
+      "game_id": "lichess-game-8601ad76f8fff78af904",
+      "ply": 39,
+      "query_square": "d2",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-88dc1403839422cda165",
+        "square": "b1"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-79dfc790fdd0b6193509",
+      "game_id": "lichess-game-8654d1127e1140393904",
+      "ply": 51,
+      "query_square": "g2",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-d85f0388fa7305198fe1",
+      "game_id": "lichess-game-8654d1127e1140393904",
+      "ply": 88,
+      "query_square": "a5",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-0e78973fcf6fc7ab3b20",
+        "square": "a7"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-714e2a6e213e5c8e198f",
+      "game_id": "lichess-game-887bd91423a53224552e",
+      "ply": 46,
+      "query_square": "c5",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-d702f173b34badf2c298",
+      "game_id": "lichess-game-887bd91423a53224552e",
+      "ply": 83,
+      "query_square": "g5",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-43e630d93713ba80523d",
+        "square": "g4"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-7743cc57d03ed97b2b32",
+      "game_id": "lichess-game-889bcc6d57e665109f87",
+      "ply": 50,
+      "query_square": "c6",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-13b7499ce025bf58c6a2",
+      "game_id": "lichess-game-889bcc6d57e665109f87",
+      "ply": 25,
+      "query_square": "e4",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-b42cc8fcaddc124b91d9",
+        "square": "c3"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-ecad66ae82a588dfd205",
+      "game_id": "lichess-game-88b4ac48c7937eca06a4",
+      "ply": 134,
+      "query_square": "a5",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-4dec33e17fe8f35d56f8",
+      "game_id": "lichess-game-88b4ac48c7937eca06a4",
+      "ply": 53,
+      "query_square": "b4",
+      "valid_sibling_probe": {
+        "current_answer": "white queen",
+        "record_id": "lichess-record-f6fb18fe21e81e4af96d",
+        "square": "c4"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-b46e513b7cf7c38a79ff",
+      "game_id": "lichess-game-8b67b3631be59ed3b4de",
+      "ply": 34,
+      "query_square": "g4",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-a90fc10896bdb95d8f30",
+      "game_id": "lichess-game-8b67b3631be59ed3b4de",
+      "ply": 79,
+      "query_square": "g4",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-20d8aebeb256e3c8d664",
+        "square": "g2"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-f74591297b81f51f978d",
+      "game_id": "lichess-game-8b85d9001dee2cfb5fe0",
+      "ply": 155,
+      "query_square": "e4",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-bc14ed7b87f7c22724e3",
+      "game_id": "lichess-game-8b85d9001dee2cfb5fe0",
+      "ply": 131,
+      "query_square": "d2",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-e2342d589bb276c763be",
+        "square": "a2"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-59bea0e5ae062304853e",
+      "game_id": "lichess-game-8ece1034dc4cee6e2ce0",
+      "ply": 25,
+      "query_square": "c4",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-8637f6b46fedcdfa2a2e",
+      "game_id": "lichess-game-8ece1034dc4cee6e2ce0",
+      "ply": 48,
+      "query_square": "e5",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-4945099ba911334c8fa7",
+        "square": "c7"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-fbdefac359233891fa7b",
+      "game_id": "lichess-game-8f36daff02ae094626a2",
+      "ply": 78,
+      "query_square": "g4",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-06f905306408f723fca0",
+      "game_id": "lichess-game-8f36daff02ae094626a2",
+      "ply": 95,
+      "query_square": "a2",
+      "valid_sibling_probe": {
+        "current_answer": "white pawn",
+        "record_id": "lichess-record-c23bf87a06625937ba83",
+        "square": "a4"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-adee215cefc4c3f6884b",
+      "game_id": "lichess-game-8fe67f31955d9f2360d9",
+      "ply": 51,
+      "query_square": "e6",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-82fc49ee4b7c45255720",
+      "game_id": "lichess-game-8fe67f31955d9f2360d9",
+      "ply": 53,
+      "query_square": "e6",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-00f9a4506076583c8f1b",
+        "square": "e5"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-c0c206057fb8c0856f9a",
+      "game_id": "lichess-game-9022c560f7d24b4c888a",
+      "ply": 38,
+      "query_square": "b7",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-6888d93a0980fe1cec65",
+      "game_id": "lichess-game-9022c560f7d24b4c888a",
+      "ply": 26,
+      "query_square": "d3",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-9a924fee09f53fe3f462",
+        "square": "e2"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-e2e4d70553d1b3a224ed",
+      "game_id": "lichess-game-90bf3f2012276b4e4b38",
+      "ply": 36,
+      "query_square": "e7",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-9171e7e5a9e787522600",
+      "game_id": "lichess-game-90bf3f2012276b4e4b38",
+      "ply": 13,
+      "query_square": "f1",
+      "valid_sibling_probe": {
+        "current_answer": "white bishop",
+        "record_id": "lichess-record-cc47293869361c0302dc",
+        "square": "e2"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-af73b06fd98fa8b71096",
+      "game_id": "lichess-game-91ade83af2a30023d724",
+      "ply": 11,
+      "query_square": "d5",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-c246914906d3980743bb",
+      "game_id": "lichess-game-91ade83af2a30023d724",
+      "ply": 27,
+      "query_square": "e7",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-6c79412332e3f48e8636",
+        "square": "e6"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-2afa1730c3077c5c5f4f",
+      "game_id": "lichess-game-9256164fd3f63e1f3dd4",
+      "ply": 70,
+      "query_square": "c7",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-6f1c68fc42a842749c65",
+      "game_id": "lichess-game-9256164fd3f63e1f3dd4",
+      "ply": 63,
+      "query_square": "g7",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-53f1af4aed97cc42831f",
+        "square": "b7"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-cdefb81d1a649107dead",
+      "game_id": "lichess-game-92f79b70867d815800fd",
+      "ply": 43,
+      "query_square": "e3",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-8480759a57e48ea9a428",
+      "game_id": "lichess-game-92f79b70867d815800fd",
+      "ply": 46,
+      "query_square": "h3",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-c3682bceca80f5ab22d2",
+        "square": "g4"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-d1bd71a3dbd4dc9a8251",
+      "game_id": "lichess-game-9349fc0f4f74ab135ed6",
+      "ply": 47,
+      "query_square": "d7",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-aef3d353f83d8faf1f02",
+      "game_id": "lichess-game-9349fc0f4f74ab135ed6",
+      "ply": 12,
+      "query_square": "g4",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-55719d8dc6f94cdef964",
+        "square": "c8"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-ad7b7dc5d288877c2457",
+      "game_id": "lichess-game-9735158c63f22c262d3f",
+      "ply": 17,
+      "query_square": "c4",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-c539adb87d9dc1a17b81",
+      "game_id": "lichess-game-9735158c63f22c262d3f",
+      "ply": 6,
+      "query_square": "e3",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-2cbb59ea055211580e2f",
+        "square": "e2"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-f8daa79844ef5b6bd212",
+      "game_id": "lichess-game-99533b83d01394e023c8",
+      "ply": 16,
+      "query_square": "d7",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-1bac7d2b07773a570550",
+      "game_id": "lichess-game-99533b83d01394e023c8",
+      "ply": 8,
+      "query_square": "d5",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-f7deb3d4dcda606eb993",
+        "square": "c6"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-1fd6a14cf39dd4e5df26",
+      "game_id": "lichess-game-9c2dd90638118cbe5e8f",
+      "ply": 79,
+      "query_square": "d5",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-46e772488cace146b887",
+      "game_id": "lichess-game-9c2dd90638118cbe5e8f",
+      "ply": 62,
+      "query_square": "f2",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-65ee9f406bdf29062e4b",
+        "square": "f1"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-afbad2404aa23648c4c5",
+      "game_id": "lichess-game-9cd7747538ce3421d24f",
+      "ply": 50,
+      "query_square": "c1",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-4ef727f1ac8c3ba5f1ee",
+      "game_id": "lichess-game-9cd7747538ce3421d24f",
+      "ply": 8,
+      "query_square": "f8",
+      "valid_sibling_probe": {
+        "current_answer": "black bishop",
+        "record_id": "lichess-record-b8d15baf3b795efb3262",
+        "square": "c5"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-d79a77d3654e77539b86",
+      "game_id": "lichess-game-9d4f5bc150523515686a",
+      "ply": 46,
+      "query_square": "e4",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-47aed8fbffbb03a3b4c7",
+      "game_id": "lichess-game-9d4f5bc150523515686a",
+      "ply": 8,
+      "query_square": "e7",
+      "valid_sibling_probe": {
+        "current_answer": "black pawn",
+        "record_id": "lichess-record-76d7f1d543b7f53746b4",
+        "square": "e6"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-b2958ed30409caa0226c",
+      "game_id": "lichess-game-9efacdc17d84a4937aa0",
+      "ply": 40,
+      "query_square": "c5",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-4041b93f48ee4e4793fe",
+      "game_id": "lichess-game-9efacdc17d84a4937aa0",
+      "ply": 61,
+      "query_square": "a6",
+      "valid_sibling_probe": {
+        "current_answer": "black pawn",
+        "record_id": "lichess-record-294fde6eed82d124167c",
+        "square": "b5"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-eba45f944cb342e72ddc",
+      "game_id": "lichess-game-a0aa8e01db5aa085eb7e",
+      "ply": 18,
+      "query_square": "g4",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-7dd2e473b0777ec63597",
+      "game_id": "lichess-game-a0aa8e01db5aa085eb7e",
+      "ply": 38,
+      "query_square": "e2",
+      "valid_sibling_probe": {
+        "current_answer": "white pawn",
+        "record_id": "lichess-record-7ce112b5a446c444eb5c",
+        "square": "e4"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-5e6b73f7e65bb73fad51",
+      "game_id": "lichess-game-a0abc8290c76d20c549b",
+      "ply": 31,
+      "query_square": "d4",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-576e859f42b8816b0f7d",
+      "game_id": "lichess-game-a0abc8290c76d20c549b",
+      "ply": 7,
+      "query_square": "e4",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-0db092a40848a8e3627b",
+        "square": "e2"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-aed5d3f341fb314ffff0",
+      "game_id": "lichess-game-a16efd386d9f178c8291",
+      "ply": 67,
+      "query_square": "c1",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-ad8065e4f3bc2a390fc6",
+      "game_id": "lichess-game-a16efd386d9f178c8291",
+      "ply": 41,
+      "query_square": "c4",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-40431bc3196a04856f62",
+        "square": "d2"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-24939943676b8f96d220",
+      "game_id": "lichess-game-a1713e3eeb70f8afadce",
+      "ply": 55,
+      "query_square": "c3",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-877259f70dc829bf8a66",
+      "game_id": "lichess-game-a1713e3eeb70f8afadce",
+      "ply": 7,
+      "query_square": "d4",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-f465b9de2b442b878e91",
+        "square": "d2"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-08e8373a3bc903398c9c",
+      "game_id": "lichess-game-a1fd254db91eaaa3d524",
+      "ply": 16,
+      "query_square": "f6",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-56c711e6de288873e048",
+      "game_id": "lichess-game-a1fd254db91eaaa3d524",
+      "ply": 20,
+      "query_square": "c5",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-eba16973a3627bcbd948",
+        "square": "b6"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-a78142eb62a5556b2655",
+      "game_id": "lichess-game-a20a655d7bee94380647",
+      "ply": 79,
+      "query_square": "c5",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-e3633794a1bf2d4eb031",
+      "game_id": "lichess-game-a20a655d7bee94380647",
+      "ply": 4,
+      "query_square": "d5",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-87c16b658bc04e83bba2",
+        "square": "e4"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-4fb80d822158bbb49d6e",
+      "game_id": "lichess-game-a4295a34e80e6adf2a1d",
+      "ply": 65,
+      "query_square": "f2",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-dfb806dbe974a43ee85d",
+      "game_id": "lichess-game-a4295a34e80e6adf2a1d",
+      "ply": 94,
+      "query_square": "g7",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-4d89e16d13b7bccd7b83",
+        "square": "g8"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-d2a81f58fa4f8041d71e",
+      "game_id": "lichess-game-a4fdf4e353116ccc0fd5",
+      "ply": 99,
+      "query_square": "d5",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-2426b0572680ad925ea0",
+      "game_id": "lichess-game-a4fdf4e353116ccc0fd5",
+      "ply": 59,
+      "query_square": "h3",
+      "valid_sibling_probe": {
+        "current_answer": "white rook",
+        "record_id": "lichess-record-2da9516aba64f39602c6",
+        "square": "h6"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-afd47b2823b5c5f35aaa",
+      "game_id": "lichess-game-a7408823607c17235754",
+      "ply": 26,
+      "query_square": "g6",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-747423db1c0eb9f27dd2",
+      "game_id": "lichess-game-a7408823607c17235754",
+      "ply": 22,
+      "query_square": "f6",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-2ecfd5c5b711ff173dc0",
+        "square": "e5"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-2dcbb52a4f2e404c0411",
+      "game_id": "lichess-game-ac117c39e6e059e4e654",
+      "ply": 30,
+      "query_square": "e5",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-f6b3dfb17e5929d13e2f",
+      "game_id": "lichess-game-ac117c39e6e059e4e654",
+      "ply": 46,
+      "query_square": "d3",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-a0c7b713293bb5de1a9e",
+        "square": "a6"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-03e0f79750567adc7c46",
+      "game_id": "lichess-game-ad68bb86bcaf25eb66f5",
+      "ply": 16,
+      "query_square": "e5",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-882cf6b73fbf97efafcf",
+      "game_id": "lichess-game-ad68bb86bcaf25eb66f5",
+      "ply": 46,
+      "query_square": "g4",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-fe8628568abde8425b2d",
+        "square": "d7"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-40cef1da284bd9f8996a",
+      "game_id": "lichess-game-b0e55ee72edf7704ee45",
+      "ply": 42,
+      "query_square": "a4",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-724360b2b5db125bc9d2",
+      "game_id": "lichess-game-b0e55ee72edf7704ee45",
+      "ply": 15,
+      "query_square": "d5",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-2b95e45856eb7e2c4018",
+        "square": "f6"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-7e0d6e97ac82cfcdb674",
+      "game_id": "lichess-game-b236696fb0d3c180c5f9",
+      "ply": 14,
+      "query_square": "f8",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-9819865d95a52f576444",
+      "game_id": "lichess-game-b236696fb0d3c180c5f9",
+      "ply": 24,
+      "query_square": "e8",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-092f018d6f3ac6da0700",
+        "square": "f8"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-d2500354e9118c91d023",
+      "game_id": "lichess-game-b284c188e0698d9c9262",
+      "ply": 24,
+      "query_square": "e8",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-711413fb87e6c6458045",
+      "game_id": "lichess-game-b284c188e0698d9c9262",
+      "ply": 12,
+      "query_square": "f7",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-6f66fbd7ff25f5ddc5b6",
+        "square": "g5"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-2c99d87fb905032381c4",
+      "game_id": "lichess-game-b2c965ed78bd481f88e9",
+      "ply": 64,
+      "query_square": "e7",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-590c18f13febdaa5286c",
+      "game_id": "lichess-game-b2c965ed78bd481f88e9",
+      "ply": 67,
+      "query_square": "f4",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-bc99d64ea7b47c78ca97",
+        "square": "f8"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-2ecbbd8e960c0820418f",
+      "game_id": "lichess-game-b4d9e48a4ed9edbf9ce2",
+      "ply": 73,
+      "query_square": "g3",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-bdb4948b8805034cea96",
+      "game_id": "lichess-game-b4d9e48a4ed9edbf9ce2",
+      "ply": 121,
+      "query_square": "c3",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-8e0fae1a797e3334de02",
+        "square": "c4"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-9a32b6d6e8a4810aadd0",
+      "game_id": "lichess-game-b6b9bd365daa98b3ab87",
+      "ply": 13,
+      "query_square": "e2",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-49e20d7fb007038c3029",
+      "game_id": "lichess-game-b6b9bd365daa98b3ab87",
+      "ply": 21,
+      "query_square": "d6",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-ae6aa104d39a850e8559",
+        "square": "e7"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-406a514fcade4302f1c8",
+      "game_id": "lichess-game-b7868a56774141e49705",
+      "ply": 36,
+      "query_square": "d7",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-3c259425be5fb7adb5e0",
+      "game_id": "lichess-game-b7868a56774141e49705",
+      "ply": 42,
+      "query_square": "h4",
+      "valid_sibling_probe": {
+        "current_answer": "black pawn",
+        "record_id": "lichess-record-5e12141b609a4c53dd12",
+        "square": "h3"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-d05b9b4a25566c927fe4",
+      "game_id": "lichess-game-b7a03b28fe58c953a3ec",
+      "ply": 79,
+      "query_square": "d4",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-b3c5aee3b71c9b1a0db3",
+      "game_id": "lichess-game-b7a03b28fe58c953a3ec",
+      "ply": 78,
+      "query_square": "e1",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-14b43e90a32e7944f6f3",
+        "square": "e8"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-f80ea04f040d40cb8f23",
+      "game_id": "lichess-game-b7cae4394dfe1081ffa2",
+      "ply": 14,
+      "query_square": "e7",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-95e66ae458d222d3116c",
+      "game_id": "lichess-game-b7cae4394dfe1081ffa2",
+      "ply": 37,
+      "query_square": "c3",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-b14964dae0f2ec96db9f",
+        "square": "c2"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-c2de0fcf5a2dc2e3efb4",
+      "game_id": "lichess-game-b99935d2eab51121958a",
+      "ply": 37,
+      "query_square": "g2",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-3cfcfb16c0cc2e924fbb",
+      "game_id": "lichess-game-b99935d2eab51121958a",
+      "ply": 48,
+      "query_square": "e8",
+      "valid_sibling_probe": {
+        "current_answer": "black rook",
+        "record_id": "lichess-record-704aa9d77870b6ed0557",
+        "square": "f8"
+      }
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-06da17b53c6d49e8356c",
+      "game_id": "lichess-game-bb42d821a7252b68204d",
+      "ply": 10,
+      "query_square": "e5",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-a41a7994f09b8984fedb",
+        "square": "e7"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-a51646e7d79c76130c1c",
+      "game_id": "lichess-game-be766a6270c911bf314c",
+      "ply": 72,
+      "query_square": "d8",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-4158691c079878e108a7",
+      "game_id": "lichess-game-be766a6270c911bf314c",
+      "ply": 94,
+      "query_square": "c3",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-011d196c6a57d156c144",
+        "square": "c2"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-b886050af1e5b9589f2d",
+      "game_id": "lichess-game-bf76e7b25d405963c583",
+      "ply": 62,
+      "query_square": "b5",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-cdeed252aa3c50f40b5d",
+      "game_id": "lichess-game-bf76e7b25d405963c583",
+      "ply": 40,
+      "query_square": "d4",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-a61014d8b55daf951bb6",
+        "square": "c5"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-01731bab8051715af534",
+      "game_id": "lichess-game-c0aa5891c2c00ab39f3a",
+      "ply": 71,
+      "query_square": "d4",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-7f90633649f8c472bc2e",
+      "game_id": "lichess-game-c0aa5891c2c00ab39f3a",
+      "ply": 64,
+      "query_square": "b7",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-f7c8b6eaa7e7ca6b357a",
+        "square": "h1"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-bc1f0e5963efd904578d",
+      "game_id": "lichess-game-c3840cc568a32cacf433",
+      "ply": 97,
+      "query_square": "h5",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-70390ebafe81f98e853a",
+      "game_id": "lichess-game-c3840cc568a32cacf433",
+      "ply": 18,
+      "query_square": "e5",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-e7a1de087aa0149a114b",
+        "square": "e4"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-cfa96fc6238220639bab",
+      "game_id": "lichess-game-c444a3ee5aafac0e02af",
+      "ply": 46,
+      "query_square": "d7",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-41e6aa4588a97292ea06",
+      "game_id": "lichess-game-c444a3ee5aafac0e02af",
+      "ply": 57,
+      "query_square": "f2",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-8a5418a4d7378732fb0c",
+        "square": "e3"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-0d2e6b45254253dd1d8b",
+      "game_id": "lichess-game-c5e7131ea627567e456b",
+      "ply": 13,
+      "query_square": "e2",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-7a28fe5e6ca7a15ead5a",
+      "game_id": "lichess-game-c5e7131ea627567e456b",
+      "ply": 13,
+      "query_square": "f3",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-86502db7d633f2a9545d",
+        "square": "g4"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-7d7af6cf950dcd36617b",
+      "game_id": "lichess-game-c5f79592bae14a776386",
+      "ply": 13,
+      "query_square": "f3",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-4d353f7ac476822c6bb7",
+      "game_id": "lichess-game-c5f79592bae14a776386",
+      "ply": 18,
+      "query_square": "f8",
+      "valid_sibling_probe": {
+        "current_answer": "black bishop",
+        "record_id": "lichess-record-07958bd64087bc86cb7b",
+        "square": "d6"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-32b297d97d4e4ce0cc64",
+      "game_id": "lichess-game-c81b5d1c370d9664890e",
+      "ply": 54,
+      "query_square": "e5",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-9871ebdde7510b55c245",
+      "game_id": "lichess-game-c81b5d1c370d9664890e",
+      "ply": 22,
+      "query_square": "e6",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-e28d652a67c007c2d3df",
+        "square": "c8"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-8805e0b33f2b4b0627be",
+      "game_id": "lichess-game-c9525dc31f28bd7ec95d",
+      "ply": 47,
+      "query_square": "e6",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-a24b52cc481bcefa736a",
+      "game_id": "lichess-game-c9525dc31f28bd7ec95d",
+      "ply": 20,
+      "query_square": "g8",
+      "valid_sibling_probe": {
+        "current_answer": "black knight",
+        "record_id": "lichess-record-5d0b9a4b06d62e8100f6",
+        "square": "e7"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-05f5da5f424c3f4a7faa",
+      "game_id": "lichess-game-ca522c5dc079c515c01d",
+      "ply": 76,
+      "query_square": "g6",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-99c174305c914707f51d",
+      "game_id": "lichess-game-ca522c5dc079c515c01d",
+      "ply": 8,
+      "query_square": "g7",
+      "valid_sibling_probe": {
+        "current_answer": "black pawn",
+        "record_id": "lichess-record-4657be5207eca29d341f",
+        "square": "g6"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-57a162ae4d83504b0ff1",
+      "game_id": "lichess-game-cbc083441989eb47713e",
+      "ply": 11,
+      "query_square": "d4",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-5fa459a6a22752ffd032",
+      "game_id": "lichess-game-cbc083441989eb47713e",
+      "ply": 31,
+      "query_square": "b5",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-3307965b0d625d4a5b69",
+        "square": "b7"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-22429ff04462800c07f4",
+      "game_id": "lichess-game-ceefe670e499bb636722",
+      "ply": 25,
+      "query_square": "e2",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-9c52947dff4644b44020",
+      "game_id": "lichess-game-ceefe670e499bb636722",
+      "ply": 11,
+      "query_square": "e3",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-9c382ea102a8fe25c973",
+        "square": "c1"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-662a2c4f0cc1c063e026",
+      "game_id": "lichess-game-cf801cc0f9b798168dd6",
+      "ply": 65,
+      "query_square": "d7",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-d31bf993ea62f58945ab",
+      "game_id": "lichess-game-cf801cc0f9b798168dd6",
+      "ply": 49,
+      "query_square": "b2",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-cdbe69e2a26ccbd56f73",
+        "square": "c1"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-3395ec9b93712967162b",
+      "game_id": "lichess-game-d0bbea6c35c25a52a10f",
+      "ply": 93,
+      "query_square": "a7",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-68d5ec3d4e2301571dc3",
+      "game_id": "lichess-game-d0bbea6c35c25a52a10f",
+      "ply": 93,
+      "query_square": "a6",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-3b506badc7b53a11cd19",
+        "square": "a5"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-62ef2a2c598bc39058c9",
+      "game_id": "lichess-game-d0bd11f46e50c1b8dbff",
+      "ply": 48,
+      "query_square": "f6",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-ac07863261e2719cc227",
+      "game_id": "lichess-game-d0bd11f46e50c1b8dbff",
+      "ply": 19,
+      "query_square": "b1",
+      "valid_sibling_probe": {
+        "current_answer": "white knight",
+        "record_id": "lichess-record-5f1048d946a167abad6d",
+        "square": "c3"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-f93a3003fd33558cb066",
+      "game_id": "lichess-game-d201570c52dfac11252d",
+      "ply": 50,
+      "query_square": "d8",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-bea73574c11d5f4065d9",
+      "game_id": "lichess-game-d201570c52dfac11252d",
+      "ply": 50,
+      "query_square": "c7",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-c7e2c0e86154414e3d4a",
+        "square": "b8"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-dfb8c10ae0450651d32f",
+      "game_id": "lichess-game-d3a9afb1daa10f03ee28",
+      "ply": 49,
+      "query_square": "e8",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-a82706c40f1f36447e5f",
+      "game_id": "lichess-game-d3a9afb1daa10f03ee28",
+      "ply": 12,
+      "query_square": "d5",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-d8580d0317dd73f9e74c",
+        "square": "d6"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-faa3d0bb4d0329501799",
+      "game_id": "lichess-game-d58f1fb5339affcdb4c9",
+      "ply": 43,
+      "query_square": "f3",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-dc824b65c31a1e5194f0",
+      "game_id": "lichess-game-d58f1fb5339affcdb4c9",
+      "ply": 49,
+      "query_square": "a1",
+      "valid_sibling_probe": {
+        "current_answer": "white rook",
+        "record_id": "lichess-record-346677ab6bb96614543d",
+        "square": "a6"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-3f31c4034e1833c667ad",
+      "game_id": "lichess-game-d8ef391571e1d12c1645",
+      "ply": 57,
+      "query_square": "e2",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-3e8ba84de2b7c2d75b56",
+      "game_id": "lichess-game-d8ef391571e1d12c1645",
+      "ply": 53,
+      "query_square": "c3",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-02eb9995b2d14a757321",
+        "square": "d3"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-366e14b7985630d8909f",
+      "game_id": "lichess-game-daf5ed2cbd6b23dc85eb",
+      "ply": 35,
+      "query_square": "f1",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-2a1a8bd807f96e4cbe38",
+      "game_id": "lichess-game-daf5ed2cbd6b23dc85eb",
+      "ply": 24,
+      "query_square": "g4",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-e8eae6dd2e499cba4b0f",
+        "square": "c8"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-8fcca19708b3e1a57c94",
+      "game_id": "lichess-game-dc3a2607ba5eadb5caef",
+      "ply": 78,
+      "query_square": "e5",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-fbdc32d1d2e4ae3e4d55",
+      "game_id": "lichess-game-dc3a2607ba5eadb5caef",
+      "ply": 70,
+      "query_square": "h6",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-4a78205dfc19b151e32c",
+        "square": "h7"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-c25f87212612cac493aa",
+      "game_id": "lichess-game-de3cfcebf98a8f65a572",
+      "ply": 42,
+      "query_square": "f2",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-72bb43d8026a8a98cfff",
+      "game_id": "lichess-game-de3cfcebf98a8f65a572",
+      "ply": 11,
+      "query_square": "c4",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-b47898656fdd3b33bc85",
+        "square": "f1"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-b425fb16d6c6c91d59d8",
+      "game_id": "lichess-game-dfee180eb751353e039c",
+      "ply": 106,
+      "query_square": "g3",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-9d3b9b8391b0a90b7cff",
+      "game_id": "lichess-game-dfee180eb751353e039c",
+      "ply": 45,
+      "query_square": "e5",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-7ea0e1317afe46f42622",
+        "square": "e6"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-d7e473b64071573cadd5",
+      "game_id": "lichess-game-e1d047471f0cf232bdf8",
+      "ply": 20,
+      "query_square": "c5",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-5a4f709b15330712ddbb",
+      "game_id": "lichess-game-e1d047471f0cf232bdf8",
+      "ply": 25,
+      "query_square": "g3",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-1204ff3be8580a72fbd7",
+        "square": "f4"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-df62b6451d1debe356ab",
+      "game_id": "lichess-game-e363aa7e1a4d7442bd6a",
+      "ply": 33,
+      "query_square": "f4",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-e0293f2897a81af5e899",
+      "game_id": "lichess-game-e363aa7e1a4d7442bd6a",
+      "ply": 55,
+      "query_square": "h3",
+      "valid_sibling_probe": {
+        "current_answer": "white pawn",
+        "record_id": "lichess-record-56e4bef0aafaeec34866",
+        "square": "h4"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-5f00e44323c95f0125d1",
+      "game_id": "lichess-game-e461a4d217d44dfd22ca",
+      "ply": 37,
+      "query_square": "d1",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-cb81dae20454e984990a",
+      "game_id": "lichess-game-e461a4d217d44dfd22ca",
+      "ply": 30,
+      "query_square": "d7",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-7e6571c0010f9255a961",
+        "square": "c8"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-873c0dff095b6688464f",
+      "game_id": "lichess-game-e4a06581ebb0c0a239aa",
+      "ply": 75,
+      "query_square": "c1",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-10cd1ba8edaae45fe11a",
+      "game_id": "lichess-game-e4a06581ebb0c0a239aa",
+      "ply": 44,
+      "query_square": "f2",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-d269c76d803b10c622d9",
+        "square": "f8"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-13e849fe5aa0645919f7",
+      "game_id": "lichess-game-e59696c74e4f19135d52",
+      "ply": 27,
+      "query_square": "d4",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-6a358e1520bfc2d0b06b",
+      "game_id": "lichess-game-e59696c74e4f19135d52",
+      "ply": 74,
+      "query_square": "f7",
+      "valid_sibling_probe": {
+        "current_answer": "black pawn",
+        "record_id": "lichess-record-d73b002d165783965ff6",
+        "square": "e6"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-07e6c6e53ddb3f2b6598",
+      "game_id": "lichess-game-e6627fe64101e25072e5",
+      "ply": 32,
+      "query_square": "d8",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-8f492eb99f93886c38db",
+      "game_id": "lichess-game-e6627fe64101e25072e5",
+      "ply": 13,
+      "query_square": "f1",
+      "valid_sibling_probe": {
+        "current_answer": "white bishop",
+        "record_id": "lichess-record-372e3a121e386293a7d9",
+        "square": "c4"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-e333d692391f02167940",
+      "game_id": "lichess-game-e6c8f2ef0ba98f3284e7",
+      "ply": 42,
+      "query_square": "h1",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-00eae03526ee249553ab",
+      "game_id": "lichess-game-e6c8f2ef0ba98f3284e7",
+      "ply": 33,
+      "query_square": "f3",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-a2343f840086eece2792",
+        "square": "d2"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-867ee40fc3f8c8b99e40",
+      "game_id": "lichess-game-e700236fde7c891f6a8f",
+      "ply": 37,
+      "query_square": "e3",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-fd36b52db0ccaf8d1413",
+      "game_id": "lichess-game-e700236fde7c891f6a8f",
+      "ply": 71,
+      "query_square": "e1",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-edb2f9bcae7175727c78",
+        "square": "f1"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-782b99a810e9d7eac0ac",
+      "game_id": "lichess-game-e70f368bba919aa47880",
+      "ply": 18,
+      "query_square": "e7",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-dfdf1448236b6df893a4",
+      "game_id": "lichess-game-e70f368bba919aa47880",
+      "ply": 42,
+      "query_square": "c5",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-b37c881712c8cd530ba0",
+        "square": "d4"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-5d09d3dcf0ed11d7475e",
+      "game_id": "lichess-game-e87bad37fe71206c0833",
+      "ply": 41,
+      "query_square": "c5",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-0c486af41b1bbb0a579b",
+      "game_id": "lichess-game-e87bad37fe71206c0833",
+      "ply": 10,
+      "query_square": "f4",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-667b5cb312fe2878fa27",
+        "square": "c1"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-a8aa97d500b4fc00b811",
+      "game_id": "lichess-game-eb1955f03d46bebe9375",
+      "ply": 79,
+      "query_square": "d4",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-cdf4155edf577d980bb4",
+      "game_id": "lichess-game-eb1955f03d46bebe9375",
+      "ply": 82,
+      "query_square": "f6",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-6a782d1ce3b09726b031",
+        "square": "g5"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-468a10eaba82fbd1d426",
+      "game_id": "lichess-game-f030032b60e498ee1e3c",
+      "ply": 49,
+      "query_square": "a4",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-44d565b6b7c199710363",
+      "game_id": "lichess-game-f030032b60e498ee1e3c",
+      "ply": 52,
+      "query_square": "c8",
+      "valid_sibling_probe": {
+        "current_answer": "black king",
+        "record_id": "lichess-record-93227fe1e0b0e7ef2d88",
+        "square": "b8"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-a0057c11e7f0f82d07e7",
+      "game_id": "lichess-game-f18163ff608f246144d1",
+      "ply": 50,
+      "query_square": "e5",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-d32ed29bf8f540191492",
+      "game_id": "lichess-game-f18163ff608f246144d1",
+      "ply": 64,
+      "query_square": "g7",
+      "valid_sibling_probe": {
+        "current_answer": "black pawn",
+        "record_id": "lichess-record-df07c277b8daf55ac3ba",
+        "square": "h6"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-42888ecca52e631eb99e",
+      "game_id": "lichess-game-f260fafadd141d2b0f41",
+      "ply": 20,
+      "query_square": "f3",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-cf8e7444e8a557fdec36",
+      "game_id": "lichess-game-f260fafadd141d2b0f41",
+      "ply": 9,
+      "query_square": "e4",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-2a32d53ba78e2443a07f",
+        "square": "e2"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-70676d8a6ecfdd9d15c2",
+      "game_id": "lichess-game-f51f78df45a88be269b6",
+      "ply": 85,
+      "query_square": "f7",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-a68ad742c1798c04684c",
+      "game_id": "lichess-game-f51f78df45a88be269b6",
+      "ply": 103,
+      "query_square": "h8",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-513c24c9184399b6251d",
+        "square": "c8"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-d4550a90e8263852119f",
+      "game_id": "lichess-game-f62d30b3937cd14139da",
+      "ply": 31,
+      "query_square": "f3",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-257b4ae08e4ff32795dc",
+      "game_id": "lichess-game-f62d30b3937cd14139da",
+      "ply": 25,
+      "query_square": "e1",
+      "valid_sibling_probe": {
+        "current_answer": "white king",
+        "record_id": "lichess-record-466d59b472be4d952cd4",
+        "square": "g1"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-54b9fde363de3aa1c410",
+      "game_id": "lichess-game-f819d232b46ff8173ff8",
+      "ply": 22,
+      "query_square": "e6",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-1124bbe89a981b7a22d5",
+      "game_id": "lichess-game-f819d232b46ff8173ff8",
+      "ply": 33,
+      "query_square": "h5",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-1d1a20beb1dc90e2802f",
+        "square": "d1"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-1a9b8ebc68ff6af4c34b",
+      "game_id": "lichess-game-f84adf7674558cd0ad25",
+      "ply": 29,
+      "query_square": "d3",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-04f0678e342329b9ebd3",
+      "game_id": "lichess-game-f84adf7674558cd0ad25",
+      "ply": 30,
+      "query_square": "c6",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-8d8830e1738d4b54db4e",
+        "square": "b8"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-2d82c9ec99c2dda1e1bf",
+      "game_id": "lichess-game-f84baf86bebef0e9177a",
+      "ply": 10,
+      "query_square": "f8",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-cc76f9981f056042c274",
+      "game_id": "lichess-game-f84baf86bebef0e9177a",
+      "ply": 61,
+      "query_square": "h3",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-1b0bc54f34da195b61b7",
+        "square": "g4"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-2878c1eda738f33aff1e",
+      "game_id": "lichess-game-fa5bfb83f6dc359587e6",
+      "ply": 56,
+      "query_square": "e7",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-620cdce2fe1387ab5ca2",
+      "game_id": "lichess-game-fa5bfb83f6dc359587e6",
+      "ply": 34,
+      "query_square": "f3",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-da96e7acf21dace19781",
+        "square": "e2"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-0a9a33afbda99a0f023d",
+      "game_id": "lichess-game-fb45f6c6811172a55baa",
+      "ply": 85,
+      "query_square": "d6",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-61bb7d4d68946c636710",
+      "game_id": "lichess-game-fb45f6c6811172a55baa",
+      "ply": 30,
+      "query_square": "d7",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-180424e634ccc42b1d78",
+        "square": "c8"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-05c558769a2b5488a1d3",
+      "game_id": "lichess-game-fc10dffb210f732e831a",
+      "ply": 88,
+      "query_square": "b8",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-11f504886462073279eb",
+      "game_id": "lichess-game-fc10dffb210f732e831a",
+      "ply": 59,
+      "query_square": "b2",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-d4bf5b67f63cfcd349ef",
+        "square": "a2"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-957a9149d4855b9b4ddb",
+      "game_id": "lichess-game-fc7fb11f572144e998fa",
+      "ply": 48,
+      "query_square": "g8",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-05db3028f3bbb2314381",
+      "game_id": "lichess-game-fc7fb11f572144e998fa",
+      "ply": 19,
+      "query_square": "f6",
+      "valid_sibling_probe": {
+        "current_answer": "empty",
+        "record_id": "lichess-record-38c6f6ae0eb0443d3233",
+        "square": "g8"
+      }
+    },
+    {
+      "alignment": "full",
+      "case_id": "lichess-case-20f77149ee8cc1e3ee1f",
+      "game_id": "lichess-game-fdd542a755165c6efa26",
+      "ply": 36,
+      "query_square": "f6",
+      "valid_sibling_probe": null
+    },
+    {
+      "alignment": "partial",
+      "case_id": "lichess-case-6e760e42fa5dc7228534",
+      "game_id": "lichess-game-fdd542a755165c6efa26",
+      "ply": 44,
+      "query_square": "g7",
+      "valid_sibling_probe": {
+        "current_answer": "black pawn",
+        "record_id": "lichess-record-986410a990e2a963e30a",
+        "square": "g6"
+      }
+    }
+  ],
+  "counts": {
+    "full": 198,
+    "games": 200,
+    "partial": 200,
+    "total": 398
+  },
+  "evaluation_config": "configs/lichess/evaluation_v1.json",
+  "evaluation_config_sha256": "6c1117617777f8312e0ff3e33aa7a995822ef52ad6754e4b531dcae545485cbb",
+  "kind": "outcome_independent_decoder_admission",
+  "maximum_per_game_per_alignment": 1,
+  "outcome_accessed": false,
+  "protocol": "0.7-lichess-evaluation",
+  "schema_version": 1,
+  "selection_rule": "lowest SHA-256 rank of seed and case_id",
+  "selection_seed": "forgetbench-lichess-decoder-v1",
+  "source_sample": "data/audits/lichess/september-2026-sample.json",
+  "source_sample_sha256": "cb80239f471a2321e2ede191fccd86610d7193121c25115d7640e3f7327f3291"
+}

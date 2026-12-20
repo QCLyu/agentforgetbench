@@ -1,0 +1,29 @@
+{
+  "world": "remap",
+  "n_rooms": 48,
+  "n_regions": 4,
+  "n_exits_per_room": 2,
+  "T": 2000,
+  "drift_rate": 0.02,
+  "scheduled_frac": 0.7,
+  "capacity": 256,
+  "top_k": 5,
+  "relearn_delay": 3,
+  "n_protected_regions": 1,
+  "edges_per_episode": 3,
+  "region_remap_frac": 0.0,
+  "granularity": "token",
+  "policies": [
+    "no_forget",
+    "oracle"
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "probe_budget_frac": 0.5,
+  "note": "Paper-scale World C episode coarseness: M=3, edge-only (partial) remap. 3 seeds."
+}

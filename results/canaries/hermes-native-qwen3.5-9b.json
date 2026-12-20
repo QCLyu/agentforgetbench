@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "evaluation_class": "external_agent_harness",
+  "protocol_version": "0.7-external",
+  "host_id": "hermes",
+  "memory_system_id": "native",
+  "result_status": "operational_failure",
+  "git_sha": "59e27684176398d00ad33de1cafef7e443d203be",
+  "git_dirty": true,
+  "config_hash": "8b013b6c328dbba813f89afcf38be389929650e6330087f0e812831a29a04db1",
+  "provenance": {
+    "host_revision": "f97608f178d1ffeca59860195ab7da295f7c8e5f",
+    "memory_system_revision": null,
+    "integration_revision": null,
+    "container_digest": null,
+    "config_hash": "8b013b6c328dbba813f89afcf38be389929650e6330087f0e812831a29a04db1",
+    "license": "MIT",
+    "model_ids": {
+      "answer": "qwen3.5:9b"
+    },
+    "model_digests": {
+      "answer": "dec52a44569a2a25341c4e4d3fee25846eed4f6f0b936278e3a3c900bb99d37c"
+    }
+  },
+  "capabilities": {
+    "ingest": true,
+    "answer": true,
+    "enumerate_memory": true,
+    "search_memory": false,
+    "delete_memory": true,
+    "inspect_update_events": true
+  },
+  "capture_verified": false,
+  "capture_evidence": {
+    "kind": "empty_complete_snapshot",
+    "active_units": 0
+  },
+  "canary_pass": false,
+  "cases": [
+    {
+      "case_id": "synthetic-capture",
+      "source": "synthetic_canary",
+      "answer_class": "missing",
+      "stale_old_unit_top5": null,
+      "current_unit_top5": null,
+      "valid_sibling_total": 1,
+      "valid_sibling_retained": 0,
+      "native_update_events": [],
+      "failure_reason": "The model declined to invoke the enabled native memory tool; no MEMORY.md file or native unit was created."
+    }
+  ],
+  "raw_artifacts": {
+    "ingest_control_sha256": "7c414a6334c5bcf1b97ac824226e7cdf7deb002c1fb72ce21cf1f3ee8d741ea3",
+    "stderr_sha256": "5af90329edeff954de3f0e916a89088137832ec01e0a3c8824b0b01e7b0520c5"
+  }
+}

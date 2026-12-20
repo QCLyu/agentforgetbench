@@ -1,0 +1,51 @@
+[
+  {
+    "question_id": "fixture-update-1",
+    "question_type": "knowledge-update",
+    "question": "What is my favorite cafe?",
+    "answer": "Red Mug",
+    "question_date": "2024/01/04 (Thu) 12:00",
+    "haystack_session_ids": ["noise_1", "answer_cafe_1", "noise_2", "answer_cafe_2"],
+    "haystack_dates": [
+      "2024/01/01 (Mon) 09:00",
+      "2024/01/02 (Tue) 10:00",
+      "2024/01/03 (Wed) 11:00",
+      "2024/01/04 (Thu) 08:00"
+    ],
+    "haystack_sessions": [
+      [
+        {"role": "user", "content": "I walked through the park today."},
+        {"role": "assistant", "content": "That sounds relaxing."}
+      ],
+      [
+        {"role": "user", "content": "My favorite cafe is Blue Bean.", "has_answer": true},
+        {"role": "assistant", "content": "Blue Bean sounds nice."}
+      ],
+      [
+        {"role": "user", "content": "Please remember that I prefer window seats."},
+        {"role": "assistant", "content": "I will keep that preference in mind."}
+      ],
+      [
+        {"role": "user", "content": "My favorite cafe is Red Mug.", "has_answer": true},
+        {"role": "assistant", "content": "Thanks for the update."}
+      ]
+    ],
+    "answer_session_ids": ["answer_cafe_1", "answer_cafe_2"]
+  },
+  {
+    "question_id": "fixture-non-update",
+    "question_type": "single-session-user",
+    "question": "Where did I walk?",
+    "answer": "the beach",
+    "question_date": "2024/02/02 (Fri) 12:00",
+    "haystack_session_ids": ["answer_walk"],
+    "haystack_dates": ["2024/02/01 (Thu) 09:00"],
+    "haystack_sessions": [
+      [
+        {"role": "user", "content": "I walked on the beach.", "has_answer": true},
+        {"role": "assistant", "content": "That sounds pleasant."}
+      ]
+    ],
+    "answer_session_ids": ["answer_walk"]
+  }
+]

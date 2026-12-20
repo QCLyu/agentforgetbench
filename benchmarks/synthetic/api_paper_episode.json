@@ -1,0 +1,27 @@
+{
+  "world": "api",
+  "n_tools": 20,
+  "T": 2000,
+  "drift_rate": 0.1,
+  "scheduled_frac": 0.7,
+  "capacity": 128,
+  "top_k": 5,
+  "relearn_delay": 3,
+  "n_protected": 3,
+  "tools_per_episode": 3,
+  "granularity": "token",
+  "policies": [
+    "no_forget",
+    "tepa",
+    "oracle"
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "probe_budget_frac": 0.5,
+  "note": "Paper-scale M>1 episode coarseness-cost panel (fewer policies/seeds)."
+}

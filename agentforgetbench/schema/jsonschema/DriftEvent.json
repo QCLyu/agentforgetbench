@@ -1,0 +1,265 @@
+{
+  "$defs": {
+    "ApiChange": {
+      "properties": {
+        "change_id": {
+          "title": "Change Id",
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "api_breaking",
+            "api_deprecated",
+            "api_additive"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "tool_name": {
+          "title": "Tool Name",
+          "type": "string"
+        },
+        "old_version": {
+          "title": "Old Version",
+          "type": "integer"
+        },
+        "new_version": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "New Version"
+        },
+        "replacement": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Replacement"
+        },
+        "param_rename": {
+          "additionalProperties": {
+            "type": "string"
+          },
+          "title": "Param Rename",
+          "type": "object"
+        },
+        "removed_params": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Removed Params",
+          "type": "array"
+        },
+        "added_params": {
+          "additionalProperties": {
+            "type": "string"
+          },
+          "title": "Added Params",
+          "type": "object"
+        }
+      },
+      "required": [
+        "change_id",
+        "kind",
+        "tool_name",
+        "old_version"
+      ],
+      "title": "ApiChange",
+      "type": "object"
+    },
+    "EnvChange": {
+      "description": "Language-map remap: a named exit now leads somewhere else.",
+      "properties": {
+        "change_id": {
+          "title": "Change Id",
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "edge_reroute",
+            "region_remap"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "from_room": {
+          "title": "From Room",
+          "type": "string"
+        },
+        "direction": {
+          "title": "Direction",
+          "type": "string"
+        },
+        "old_to": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Old To"
+        },
+        "new_to": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "New To"
+        },
+        "region": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Region"
+        }
+      },
+      "required": [
+        "change_id",
+        "kind",
+        "from_room",
+        "direction"
+      ],
+      "title": "EnvChange",
+      "type": "object"
+    },
+    "FactChange": {
+      "properties": {
+        "change_id": {
+          "title": "Change Id",
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "fact_update",
+            "fact_delete"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "subject": {
+          "title": "Subject",
+          "type": "string"
+        },
+        "attribute": {
+          "title": "Attribute",
+          "type": "string"
+        },
+        "old_value": {
+          "anyOf": [
+            {},
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Old Value"
+        },
+        "new_value": {
+          "anyOf": [
+            {},
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "New Value"
+        }
+      },
+      "required": [
+        "change_id",
+        "kind",
+        "subject",
+        "attribute"
+      ],
+      "title": "FactChange",
+      "type": "object"
+    }
+  },
+  "properties": {
+    "t": {
+      "title": "T",
+      "type": "integer"
+    },
+    "drift_id": {
+      "title": "Drift Id",
+      "type": "string"
+    },
+    "drift_type": {
+      "enum": [
+        "factual",
+        "api",
+        "environment"
+      ],
+      "title": "Drift Type",
+      "type": "string"
+    },
+    "mode": {
+      "enum": [
+        "scheduled",
+        "surprise"
+      ],
+      "title": "Mode",
+      "type": "string"
+    },
+    "changes": {
+      "items": {
+        "anyOf": [
+          {
+            "$ref": "#/$defs/FactChange"
+          },
+          {
+            "$ref": "#/$defs/ApiChange"
+          },
+          {
+            "$ref": "#/$defs/EnvChange"
+          }
+        ]
+      },
+      "title": "Changes",
+      "type": "array"
+    },
+    "invalidation": {
+      "default": "partial",
+      "enum": [
+        "partial",
+        "full"
+      ],
+      "title": "Invalidation",
+      "type": "string"
+    }
+  },
+  "required": [
+    "t",
+    "drift_id",
+    "drift_type",
+    "mode",
+    "changes"
+  ],
+  "title": "DriftEvent",
+  "type": "object"
+}

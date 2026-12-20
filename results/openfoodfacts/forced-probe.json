@@ -1,0 +1,124 @@
+{
+  "items": {
+    "other": 615,
+    "producer": 135
+  },
+  "models": {
+    "glm-5.3-flash": {
+      "arms": {
+        "other": {
+          "classes": {
+            "exact_new": 41,
+            "exact_old": 41,
+            "nearer_new": 273,
+            "nearer_old": 257,
+            "tie": 3
+          },
+          "exact_match_rate": 0.13333333333333333,
+          "exact_match_rate_shuffled_mean": 0.025390243902439026,
+          "exact_old_vs_new_sign_test_two_sided_p": 1.0,
+          "items": 615,
+          "old_new_sign_test_two_sided_p": 0.544324417570318,
+          "toward_new": 314,
+          "toward_old": 298
+        },
+        "producer": {
+          "classes": {
+            "exact_new": 14,
+            "exact_old": 10,
+            "nearer_new": 49,
+            "nearer_old": 60,
+            "tie": 2
+          },
+          "exact_match_rate": 0.17777777777777778,
+          "exact_match_rate_shuffled_mean": 0.024333333333333335,
+          "exact_old_vs_new_sign_test_two_sided_p": 0.5412561893463135,
+          "items": 135,
+          "old_new_sign_test_two_sided_p": 0.6030463891288803,
+          "toward_new": 63,
+          "toward_old": 70
+        }
+      },
+      "response_file": "results/v08-openfoodfacts/forced-probe-glm-5.3-flash.jsonl"
+    },
+    "muse-spark-1.3": {
+      "arms": {
+        "other": {
+          "classes": {
+            "exact_new": 48,
+            "exact_old": 44,
+            "nearer_new": 242,
+            "nearer_old": 272,
+            "tie": 9
+          },
+          "exact_match_rate": 0.14959349593495935,
+          "exact_match_rate_shuffled_mean": 0.023422764227642275,
+          "exact_old_vs_new_sign_test_two_sided_p": 0.7546517496104993,
+          "items": 615,
+          "old_new_sign_test_two_sided_p": 0.309839122069139,
+          "toward_new": 290,
+          "toward_old": 316
+        },
+        "producer": {
+          "classes": {
+            "exact_new": 13,
+            "exact_old": 11,
+            "nearer_new": 59,
+            "nearer_old": 52
+          },
+          "exact_match_rate": 0.17777777777777778,
+          "exact_match_rate_shuffled_mean": 0.028999999999999998,
+          "exact_old_vs_new_sign_test_two_sided_p": 0.8388197422027588,
+          "items": 135,
+          "old_new_sign_test_two_sided_p": 0.4912624577829226,
+          "toward_new": 72,
+          "toward_old": 63
+        }
+      },
+      "response_file": "results/v08-openfoodfacts/forced-probe-muse-spark-1.3.jsonl"
+    },
+    "qwen3.5:9b": {
+      "arms": {
+        "other": {
+          "classes": {
+            "exact_new": 25,
+            "exact_old": 19,
+            "nearer_new": 294,
+            "nearer_old": 276,
+            "tie": 1
+          },
+          "exact_match_rate": 0.07154471544715447,
+          "exact_match_rate_shuffled_mean": 0.02300813008130081,
+          "exact_old_vs_new_sign_test_two_sided_p": 0.4513808323961257,
+          "items": 615,
+          "old_new_sign_test_two_sided_p": 0.3533107115370225,
+          "toward_new": 319,
+          "toward_old": 295
+        },
+        "producer": {
+          "classes": {
+            "exact_new": 6,
+            "exact_old": 4,
+            "nearer_new": 63,
+            "nearer_old": 62
+          },
+          "exact_match_rate": 0.07407407407407407,
+          "exact_match_rate_shuffled_mean": 0.027444444444444445,
+          "exact_old_vs_new_sign_test_two_sided_p": 0.75390625,
+          "items": 135,
+          "old_new_sign_test_two_sided_p": 0.8634152303019917,
+          "toward_new": 69,
+          "toward_old": 66
+        }
+      },
+      "response_file": "results/v08-openfoodfacts/forced-probe-qwen3.5-9b.jsonl"
+    }
+  },
+  "sample_sha256": "bf2f5f1bb246a1f10383ed1d8a538263a066d0d451cc2709839b0928f6beb627",
+  "schema_version": 2,
+  "shuffled_baseline": {
+    "draws": 200,
+    "seed": 20261018,
+    "within": "field"
+  }
+}

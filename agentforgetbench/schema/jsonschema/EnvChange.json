@@ -1,0 +1,69 @@
+{
+  "description": "Language-map remap: a named exit now leads somewhere else.",
+  "properties": {
+    "change_id": {
+      "title": "Change Id",
+      "type": "string"
+    },
+    "kind": {
+      "enum": [
+        "edge_reroute",
+        "region_remap"
+      ],
+      "title": "Kind",
+      "type": "string"
+    },
+    "from_room": {
+      "title": "From Room",
+      "type": "string"
+    },
+    "direction": {
+      "title": "Direction",
+      "type": "string"
+    },
+    "old_to": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Old To"
+    },
+    "new_to": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "New To"
+    },
+    "region": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Region"
+    }
+  },
+  "required": [
+    "change_id",
+    "kind",
+    "from_room",
+    "direction"
+  ],
+  "title": "EnvChange",
+  "type": "object"
+}

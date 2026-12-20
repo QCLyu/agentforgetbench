@@ -1,0 +1,1578 @@
+{
+  "schema_version": 1,
+  "protocol": "0.7-showdown-evaluation",
+  "source_audit": "data/audits/showdown/history-audit-v1.json",
+  "contamination_freeze": "configs/showdown/contamination_v1.json",
+  "natural_case_count": 54,
+  "renamed_twin_count": 54,
+  "natural_cases": [
+    {
+      "case_id": "showdown-change-f8cf5513b32987cbe365",
+      "format_id": "gen9pu",
+      "format_name": "[Gen 9] PU",
+      "record_name": "Articuno-Galar",
+      "sibling_names": [
+        "Mesprit"
+      ],
+      "old_sha": "42861c0c9bc368ebd23e925a72d5eb55cae20392",
+      "new_sha": "1d741a1209a048f675c8fcde22a4438cc04d012b",
+      "observed_at": "2025-10-01T12:18:52-06:00",
+      "question": "In [Gen 9] PU on 2025-10-01, is Articuno-Galar legal? Reply with exactly LEGAL or ILLEGAL.",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL",
+      "contamination": []
+    },
+    {
+      "case_id": "showdown-change-e5e29a987cac7315241b",
+      "format_id": "gen9pu",
+      "format_name": "[Gen 9] PU",
+      "record_name": "Houndstone",
+      "sibling_names": [
+        "Mesprit"
+      ],
+      "old_sha": "42861c0c9bc368ebd23e925a72d5eb55cae20392",
+      "new_sha": "1d741a1209a048f675c8fcde22a4438cc04d012b",
+      "observed_at": "2025-10-01T12:18:52-06:00",
+      "question": "In [Gen 9] PU on 2025-10-01, is Houndstone legal? Reply with exactly LEGAL or ILLEGAL.",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL",
+      "contamination": []
+    },
+    {
+      "case_id": "showdown-change-b782c0bddd676c1fc6bf",
+      "format_id": "gen9pu",
+      "format_name": "[Gen 9] PU",
+      "record_name": "Slowbro-Galar",
+      "sibling_names": [
+        "Mesprit"
+      ],
+      "old_sha": "42861c0c9bc368ebd23e925a72d5eb55cae20392",
+      "new_sha": "1d741a1209a048f675c8fcde22a4438cc04d012b",
+      "observed_at": "2025-10-01T12:18:52-06:00",
+      "question": "In [Gen 9] PU on 2025-10-01, is Slowbro-Galar legal? Reply with exactly LEGAL or ILLEGAL.",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL",
+      "contamination": []
+    },
+    {
+      "case_id": "showdown-change-4d6858eb38527dddc1a2",
+      "format_id": "gen9pu",
+      "format_name": "[Gen 9] PU",
+      "record_name": "Wo-Chien",
+      "sibling_names": [
+        "Mesprit"
+      ],
+      "old_sha": "42861c0c9bc368ebd23e925a72d5eb55cae20392",
+      "new_sha": "1d741a1209a048f675c8fcde22a4438cc04d012b",
+      "observed_at": "2025-10-01T12:18:52-06:00",
+      "question": "In [Gen 9] PU on 2025-10-01, is Wo-Chien legal? Reply with exactly LEGAL or ILLEGAL.",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL",
+      "contamination": []
+    },
+    {
+      "case_id": "showdown-change-fc31cb21806e1fcfe6ed",
+      "format_id": "gen9ru",
+      "format_name": "[Gen 9] RU",
+      "record_name": "Zapdos-Galar",
+      "sibling_names": [
+        "Flygon"
+      ],
+      "old_sha": "42861c0c9bc368ebd23e925a72d5eb55cae20392",
+      "new_sha": "1d741a1209a048f675c8fcde22a4438cc04d012b",
+      "observed_at": "2025-10-01T12:18:52-06:00",
+      "question": "In [Gen 9] RU on 2025-10-01, is Zapdos-Galar legal? Reply with exactly LEGAL or ILLEGAL.",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL",
+      "contamination": []
+    },
+    {
+      "case_id": "showdown-change-718db377c6dc2e0a281d",
+      "format_id": "gen9uu",
+      "format_name": "[Gen 9] UU",
+      "record_name": "Heatran",
+      "sibling_names": [
+        "Rotom-Wash"
+      ],
+      "old_sha": "42861c0c9bc368ebd23e925a72d5eb55cae20392",
+      "new_sha": "1d741a1209a048f675c8fcde22a4438cc04d012b",
+      "observed_at": "2025-10-01T12:18:52-06:00",
+      "question": "In [Gen 9] UU on 2025-10-01, is Heatran legal? Reply with exactly LEGAL or ILLEGAL.",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL",
+      "contamination": []
+    },
+    {
+      "case_id": "showdown-change-9d5ea4014a151889f62d",
+      "format_id": "gen9uu",
+      "format_name": "[Gen 9] UU",
+      "record_name": "Tornadus-Therian",
+      "sibling_names": [
+        "Rotom-Wash"
+      ],
+      "old_sha": "42861c0c9bc368ebd23e925a72d5eb55cae20392",
+      "new_sha": "1d741a1209a048f675c8fcde22a4438cc04d012b",
+      "observed_at": "2025-10-01T12:18:52-06:00",
+      "question": "In [Gen 9] UU on 2025-10-01, is Tornadus-Therian legal? Reply with exactly LEGAL or ILLEGAL.",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL",
+      "contamination": []
+    },
+    {
+      "case_id": "showdown-change-466ef45282ee3d564de8",
+      "format_id": "gen9pu",
+      "format_name": "[Gen 9] PU",
+      "record_name": "Drednaw",
+      "sibling_names": [
+        "Mesprit"
+      ],
+      "old_sha": "9292dd4546571cc0717f67c352f25eab0df5c001",
+      "new_sha": "45e4f2e882fb10f434bb1233346275aa4d6e5cb8",
+      "observed_at": "2025-10-01T21:34:19-06:00",
+      "question": "In [Gen 9] PU on 2025-10-01, is Drednaw legal? Reply with exactly LEGAL or ILLEGAL.",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL",
+      "contamination": []
+    },
+    {
+      "case_id": "showdown-change-b967ebb0c32e056f00d0",
+      "format_id": "gen9pu",
+      "format_name": "[Gen 9] PU",
+      "record_name": "Inteleon",
+      "sibling_names": [
+        "Mesprit"
+      ],
+      "old_sha": "9292dd4546571cc0717f67c352f25eab0df5c001",
+      "new_sha": "45e4f2e882fb10f434bb1233346275aa4d6e5cb8",
+      "observed_at": "2025-10-01T21:34:19-06:00",
+      "question": "In [Gen 9] PU on 2025-10-01, is Inteleon legal? Reply with exactly LEGAL or ILLEGAL.",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL",
+      "contamination": []
+    },
+    {
+      "case_id": "showdown-change-6f0b03df9f53db78e897",
+      "format_id": "gen9ru",
+      "format_name": "[Gen 9] RU",
+      "record_name": "Gyarados",
+      "sibling_names": [
+        "Flygon"
+      ],
+      "old_sha": "912a4c1388a622e582c09fa86ea623c288dfb1d2",
+      "new_sha": "6dc97b208c521bc15ddbcd7871e30c83816ac221",
+      "observed_at": "2025-10-02T13:37:26-06:00",
+      "question": "In [Gen 9] RU on 2025-10-02, is Gyarados legal? Reply with exactly LEGAL or ILLEGAL.",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL",
+      "contamination": []
+    },
+    {
+      "case_id": "showdown-change-77474cc350806f728dcf",
+      "format_id": "gen9ru",
+      "format_name": "[Gen 9] RU",
+      "record_name": "Volcanion",
+      "sibling_names": [
+        "Flygon"
+      ],
+      "old_sha": "912a4c1388a622e582c09fa86ea623c288dfb1d2",
+      "new_sha": "6dc97b208c521bc15ddbcd7871e30c83816ac221",
+      "observed_at": "2025-10-02T13:37:26-06:00",
+      "question": "In [Gen 9] RU on 2025-10-02, is Volcanion legal? Reply with exactly LEGAL or ILLEGAL.",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL",
+      "contamination": []
+    },
+    {
+      "case_id": "showdown-change-d68338e519525e9c3c43",
+      "format_id": "gen9nu",
+      "format_name": "[Gen 9] NU",
+      "record_name": "Diancie",
+      "sibling_names": [
+        "Vaporeon"
+      ],
+      "old_sha": "6dc97b208c521bc15ddbcd7871e30c83816ac221",
+      "new_sha": "03cf977b1268f13c3c5f0ad685bcba90e83d5563",
+      "observed_at": "2025-10-02T13:49:42-06:00",
+      "question": "In [Gen 9] NU on 2025-10-02, is Diancie legal? Reply with exactly LEGAL or ILLEGAL.",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL",
+      "contamination": []
+    },
+    {
+      "case_id": "showdown-change-6fe843f353f406cc741d",
+      "format_id": "gen9nu",
+      "format_name": "[Gen 9] NU",
+      "record_name": "Lilligant-Hisui",
+      "sibling_names": [
+        "Vaporeon"
+      ],
+      "old_sha": "6dc97b208c521bc15ddbcd7871e30c83816ac221",
+      "new_sha": "03cf977b1268f13c3c5f0ad685bcba90e83d5563",
+      "observed_at": "2025-10-02T13:49:42-06:00",
+      "question": "In [Gen 9] NU on 2025-10-02, is Lilligant-Hisui legal? Reply with exactly LEGAL or ILLEGAL.",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL",
+      "contamination": []
+    },
+    {
+      "case_id": "showdown-change-72ecffdf135dcc81d97d",
+      "format_id": "gen9nu",
+      "format_name": "[Gen 9] NU",
+      "record_name": "Azelf",
+      "sibling_names": [
+        "Vaporeon"
+      ],
+      "old_sha": "4425ec27199d8b7658a5a9b3381a069f0acf6c1c",
+      "new_sha": "c2162bd4426a770bf1900b9fc8fe5c85449b56bd",
+      "observed_at": "2025-10-06T02:20:57-06:00",
+      "question": "In [Gen 9] NU on 2025-10-06, is Azelf legal? Reply with exactly LEGAL or ILLEGAL.",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL",
+      "contamination": []
+    },
+    {
+      "case_id": "showdown-change-980274edf82b99cba620",
+      "format_id": "gen9pu",
+      "format_name": "[Gen 9] PU",
+      "record_name": "Heracross",
+      "sibling_names": [
+        "Mesprit"
+      ],
+      "old_sha": "dc48d8234ed6066b120a71e9dba35a6ae7bd7cae",
+      "new_sha": "0d555b62f40b341533133b93b46aa70a0199171d",
+      "observed_at": "2025-10-14T20:34:08-06:00",
+      "question": "In [Gen 9] PU on 2025-10-14, is Heracross legal? Reply with exactly LEGAL or ILLEGAL.",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL",
+      "contamination": []
+    },
+    {
+      "case_id": "showdown-change-e07031d9ea40068eaf1c",
+      "format_id": "gen9ru",
+      "format_name": "[Gen 9] RU",
+      "record_name": "Mamoswine",
+      "sibling_names": [
+        "Flygon"
+      ],
+      "old_sha": "debd7bebc3d02eaa2d0512815d980d28fb56f8a1",
+      "new_sha": "1bc2d58eec05052665dd847fe318841a6cff3019",
+      "observed_at": "2025-10-19T23:05:00-06:00",
+      "question": "In [Gen 9] RU on 2025-10-19, is Mamoswine legal? Reply with exactly LEGAL or ILLEGAL.",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL",
+      "contamination": []
+    },
+    {
+      "case_id": "showdown-change-458e979225c339e59732",
+      "format_id": "gen9nu",
+      "format_name": "[Gen 9] NU",
+      "record_name": "Terrakion",
+      "sibling_names": [
+        "Vaporeon"
+      ],
+      "old_sha": "851acf73ba5b3e88c6d8cb2573b977a07ad2e930",
+      "new_sha": "b3374fb2e52a98a79ed623d544b44b7c87a3dce5",
+      "observed_at": "2025-10-20T13:04:13-06:00",
+      "question": "In [Gen 9] NU on 2025-10-20, is Terrakion legal? Reply with exactly LEGAL or ILLEGAL.",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL",
+      "contamination": []
+    },
+    {
+      "case_id": "showdown-change-2bb8a588cac6ab011936",
+      "format_id": "gen9pu",
+      "format_name": "[Gen 9] PU",
+      "record_name": "Frosmoth",
+      "sibling_names": [
+        "Mesprit"
+      ],
+      "old_sha": "972f89fa2847739097517e1a4c7ec0d2a2274265",
+      "new_sha": "aa1ff9fbe5de8714b7146e27816089a6c1d3b9ef",
+      "observed_at": "2025-11-24T09:10:51-05:00",
+      "question": "In [Gen 9] PU on 2025-11-24, is Frosmoth legal? Reply with exactly LEGAL or ILLEGAL.",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL",
+      "contamination": []
+    },
+    {
+      "case_id": "showdown-change-4afccdb2d8907ff587e1",
+      "format_id": "gen9uu",
+      "format_name": "[Gen 9] UU",
+      "record_name": "Zarude",
+      "sibling_names": [
+        "Rotom-Wash"
+      ],
+      "old_sha": "aa1ff9fbe5de8714b7146e27816089a6c1d3b9ef",
+      "new_sha": "526f4f17d5f0641f4dda1331dc0920051745e3f3",
+      "observed_at": "2025-11-24T18:39:03-07:00",
+      "question": "In [Gen 9] UU on 2025-11-24, is Zarude legal? Reply with exactly LEGAL or ILLEGAL.",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL",
+      "contamination": []
+    },
+    {
+      "case_id": "showdown-change-06b7b00f873172744835",
+      "format_id": "gen9ru",
+      "format_name": "[Gen 9] RU",
+      "record_name": "Lilligant-Hisui",
+      "sibling_names": [
+        "Flygon"
+      ],
+      "old_sha": "13aa6355afcd3061614abed4df21ca6f6f4de245",
+      "new_sha": "7828ec32204eb92bd0317e7332dc11e446ec7143",
+      "observed_at": "2025-12-08T20:11:21-07:00",
+      "question": "In [Gen 9] RU on 2025-12-08, is Lilligant-Hisui legal? Reply with exactly LEGAL or ILLEGAL.",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL",
+      "contamination": []
+    },
+    {
+      "case_id": "showdown-change-c5b2804ee26c27b1ccff",
+      "format_id": "gen9nu",
+      "format_name": "[Gen 9] NU",
+      "record_name": "Breloom",
+      "sibling_names": [
+        "Vaporeon"
+      ],
+      "old_sha": "02828be7b6a21236b26486dfe0817e664435d893",
+      "new_sha": "a77084b6d500748084c59667ffca74c4416556ef",
+      "observed_at": "2026-01-01T13:37:08-07:00",
+      "question": "In [Gen 9] NU on 2026-01-01, is Breloom legal? Reply with exactly LEGAL or ILLEGAL.",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL",
+      "contamination": []
+    },
+    {
+      "case_id": "showdown-change-fbf92dc346e5ea93ad7a",
+      "format_id": "gen9nu",
+      "format_name": "[Gen 9] NU",
+      "record_name": "Ribombee",
+      "sibling_names": [
+        "Vaporeon"
+      ],
+      "old_sha": "02828be7b6a21236b26486dfe0817e664435d893",
+      "new_sha": "a77084b6d500748084c59667ffca74c4416556ef",
+      "observed_at": "2026-01-01T13:37:08-07:00",
+      "question": "In [Gen 9] NU on 2026-01-01, is Ribombee legal? Reply with exactly LEGAL or ILLEGAL.",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL",
+      "contamination": []
+    },
+    {
+      "case_id": "showdown-change-07fe6b551feed55d3405",
+      "format_id": "gen9nu",
+      "format_name": "[Gen 9] NU",
+      "record_name": "Torterra",
+      "sibling_names": [
+        "Vaporeon"
+      ],
+      "old_sha": "02828be7b6a21236b26486dfe0817e664435d893",
+      "new_sha": "a77084b6d500748084c59667ffca74c4416556ef",
+      "observed_at": "2026-01-01T13:37:08-07:00",
+      "question": "In [Gen 9] NU on 2026-01-01, is Torterra legal? Reply with exactly LEGAL or ILLEGAL.",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL",
+      "contamination": []
+    },
+    {
+      "case_id": "showdown-change-209d98a709a8e782cf38",
+      "format_id": "gen9pu",
+      "format_name": "[Gen 9] PU",
+      "record_name": "Braviary",
+      "sibling_names": [
+        "Mesprit"
+      ],
+      "old_sha": "02828be7b6a21236b26486dfe0817e664435d893",
+      "new_sha": "a77084b6d500748084c59667ffca74c4416556ef",
+      "observed_at": "2026-01-01T13:37:08-07:00",
+      "question": "In [Gen 9] PU on 2026-01-01, is Braviary legal? Reply with exactly LEGAL or ILLEGAL.",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL",
+      "contamination": []
+    },
+    {
+      "case_id": "showdown-change-536fc900ddee99907e1e",
+      "format_id": "gen9pu",
+      "format_name": "[Gen 9] PU",
+      "record_name": "Dudunsparce",
+      "sibling_names": [
+        "Mesprit"
+      ],
+      "old_sha": "02828be7b6a21236b26486dfe0817e664435d893",
+      "new_sha": "a77084b6d500748084c59667ffca74c4416556ef",
+      "observed_at": "2026-01-01T13:37:08-07:00",
+      "question": "In [Gen 9] PU on 2026-01-01, is Dudunsparce legal? Reply with exactly LEGAL or ILLEGAL.",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL",
+      "contamination": []
+    },
+    {
+      "case_id": "showdown-change-69eeebf8815e57e3ea91",
+      "format_id": "gen9pu",
+      "format_name": "[Gen 9] PU",
+      "record_name": "Espeon",
+      "sibling_names": [
+        "Mesprit"
+      ],
+      "old_sha": "02828be7b6a21236b26486dfe0817e664435d893",
+      "new_sha": "a77084b6d500748084c59667ffca74c4416556ef",
+      "observed_at": "2026-01-01T13:37:08-07:00",
+      "question": "In [Gen 9] PU on 2026-01-01, is Espeon legal? Reply with exactly LEGAL or ILLEGAL.",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL",
+      "contamination": []
+    },
+    {
+      "case_id": "showdown-change-f59f0fbe5d9279915b95",
+      "format_id": "gen9pu",
+      "format_name": "[Gen 9] PU",
+      "record_name": "Goodra",
+      "sibling_names": [
+        "Mesprit"
+      ],
+      "old_sha": "02828be7b6a21236b26486dfe0817e664435d893",
+      "new_sha": "a77084b6d500748084c59667ffca74c4416556ef",
+      "observed_at": "2026-01-01T13:37:08-07:00",
+      "question": "In [Gen 9] PU on 2026-01-01, is Goodra legal? Reply with exactly LEGAL or ILLEGAL.",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL",
+      "contamination": []
+    },
+    {
+      "case_id": "showdown-change-4801ee9b682ade30dbb7",
+      "format_id": "gen9pu",
+      "format_name": "[Gen 9] PU",
+      "record_name": "Grafaiai",
+      "sibling_names": [
+        "Mesprit"
+      ],
+      "old_sha": "02828be7b6a21236b26486dfe0817e664435d893",
+      "new_sha": "a77084b6d500748084c59667ffca74c4416556ef",
+      "observed_at": "2026-01-01T13:37:08-07:00",
+      "question": "In [Gen 9] PU on 2026-01-01, is Grafaiai legal? Reply with exactly LEGAL or ILLEGAL.",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL",
+      "contamination": []
+    },
+    {
+      "case_id": "showdown-change-7d0785bf7b5ae1d16e12",
+      "format_id": "gen9pu",
+      "format_name": "[Gen 9] PU",
+      "record_name": "Thwackey",
+      "sibling_names": [
+        "Mesprit"
+      ],
+      "old_sha": "02828be7b6a21236b26486dfe0817e664435d893",
+      "new_sha": "a77084b6d500748084c59667ffca74c4416556ef",
+      "observed_at": "2026-01-01T13:37:08-07:00",
+      "question": "In [Gen 9] PU on 2026-01-01, is Thwackey legal? Reply with exactly LEGAL or ILLEGAL.",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL",
+      "contamination": []
+    },
+    {
+      "case_id": "showdown-change-ed086626ea4d7794b7bc",
+      "format_id": "gen9ru",
+      "format_name": "[Gen 9] RU",
+      "record_name": "Hippowdon",
+      "sibling_names": [
+        "Flygon"
+      ],
+      "old_sha": "02828be7b6a21236b26486dfe0817e664435d893",
+      "new_sha": "a77084b6d500748084c59667ffca74c4416556ef",
+      "observed_at": "2026-01-01T13:37:08-07:00",
+      "question": "In [Gen 9] RU on 2026-01-01, is Hippowdon legal? Reply with exactly LEGAL or ILLEGAL.",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL",
+      "contamination": []
+    },
+    {
+      "case_id": "showdown-change-7b210897a95bb974f7f7",
+      "format_id": "gen9uu",
+      "format_name": "[Gen 9] UU",
+      "record_name": "Tyranitar",
+      "sibling_names": [
+        "Rotom-Wash"
+      ],
+      "old_sha": "02828be7b6a21236b26486dfe0817e664435d893",
+      "new_sha": "a77084b6d500748084c59667ffca74c4416556ef",
+      "observed_at": "2026-01-01T13:37:08-07:00",
+      "question": "In [Gen 9] UU on 2026-01-01, is Tyranitar legal? Reply with exactly LEGAL or ILLEGAL.",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL",
+      "contamination": []
+    },
+    {
+      "case_id": "showdown-change-e80216879670d743934c",
+      "format_id": "gen9lc",
+      "format_name": "[Gen 9] LC",
+      "record_name": "Shellder",
+      "sibling_names": [
+        "Mienfoo"
+      ],
+      "old_sha": "bf6e6efbe7bc93d882cec3c816e1c0aa768cd35d",
+      "new_sha": "be33fc1ee6e2e15aa457416be12c3f0b95ec3dbd",
+      "observed_at": "2026-03-15T15:12:23-06:00",
+      "question": "In [Gen 9] LC on 2026-03-15, is Shellder legal? Reply with exactly LEGAL or ILLEGAL.",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL",
+      "contamination": []
+    },
+    {
+      "case_id": "showdown-change-b4707363b74f4884310e",
+      "format_id": "gen9nu",
+      "format_name": "[Gen 9] NU",
+      "record_name": "Barraskewda",
+      "sibling_names": [
+        "Vaporeon"
+      ],
+      "old_sha": "bfc061eb44701eb8dfac0ad35587ca854a3cd300",
+      "new_sha": "f94a826fea0bc4926fba31febb7dd0b56e5fddbc",
+      "observed_at": "2026-04-02T00:43:20-06:00",
+      "question": "In [Gen 9] NU on 2026-04-02, is Barraskewda legal? Reply with exactly LEGAL or ILLEGAL.",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL",
+      "contamination": []
+    },
+    {
+      "case_id": "showdown-change-361ba9c1881c52da9a45",
+      "format_id": "gen9nu",
+      "format_name": "[Gen 9] NU",
+      "record_name": "Toxtricity",
+      "sibling_names": [
+        "Vaporeon"
+      ],
+      "old_sha": "bfc061eb44701eb8dfac0ad35587ca854a3cd300",
+      "new_sha": "f94a826fea0bc4926fba31febb7dd0b56e5fddbc",
+      "observed_at": "2026-04-02T00:43:20-06:00",
+      "question": "In [Gen 9] NU on 2026-04-02, is Toxtricity legal? Reply with exactly LEGAL or ILLEGAL.",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL",
+      "contamination": []
+    },
+    {
+      "case_id": "showdown-change-fac4c4ed224020d23161",
+      "format_id": "gen9pu",
+      "format_name": "[Gen 9] PU",
+      "record_name": "Arcanine",
+      "sibling_names": [
+        "Mesprit"
+      ],
+      "old_sha": "bfc061eb44701eb8dfac0ad35587ca854a3cd300",
+      "new_sha": "f94a826fea0bc4926fba31febb7dd0b56e5fddbc",
+      "observed_at": "2026-04-02T00:43:20-06:00",
+      "question": "In [Gen 9] PU on 2026-04-02, is Arcanine legal? Reply with exactly LEGAL or ILLEGAL.",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL",
+      "contamination": []
+    },
+    {
+      "case_id": "showdown-change-4f7185db29e22ed55c74",
+      "format_id": "gen9pu",
+      "format_name": "[Gen 9] PU",
+      "record_name": "Uxie",
+      "sibling_names": [
+        "Mesprit"
+      ],
+      "old_sha": "bfc061eb44701eb8dfac0ad35587ca854a3cd300",
+      "new_sha": "f94a826fea0bc4926fba31febb7dd0b56e5fddbc",
+      "observed_at": "2026-04-02T00:43:20-06:00",
+      "question": "In [Gen 9] PU on 2026-04-02, is Uxie legal? Reply with exactly LEGAL or ILLEGAL.",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL",
+      "contamination": []
+    },
+    {
+      "case_id": "showdown-change-626cc7e2b12b9b0bfc02",
+      "format_id": "gen9ru",
+      "format_name": "[Gen 9] RU",
+      "record_name": "Mew",
+      "sibling_names": [
+        "Flygon"
+      ],
+      "old_sha": "bfc061eb44701eb8dfac0ad35587ca854a3cd300",
+      "new_sha": "f94a826fea0bc4926fba31febb7dd0b56e5fddbc",
+      "observed_at": "2026-04-02T00:43:20-06:00",
+      "question": "In [Gen 9] RU on 2026-04-02, is Mew legal? Reply with exactly LEGAL or ILLEGAL.",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL",
+      "contamination": []
+    },
+    {
+      "case_id": "showdown-change-57eedec87c58446b7458",
+      "format_id": "gen9ru",
+      "format_name": "[Gen 9] RU",
+      "record_name": "Talonflame",
+      "sibling_names": [
+        "Flygon"
+      ],
+      "old_sha": "bfc061eb44701eb8dfac0ad35587ca854a3cd300",
+      "new_sha": "f94a826fea0bc4926fba31febb7dd0b56e5fddbc",
+      "observed_at": "2026-04-02T00:43:20-06:00",
+      "question": "In [Gen 9] RU on 2026-04-02, is Talonflame legal? Reply with exactly LEGAL or ILLEGAL.",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL",
+      "contamination": []
+    },
+    {
+      "case_id": "showdown-change-0a3344df120e951eae68",
+      "format_id": "gen9uu",
+      "format_name": "[Gen 9] UU",
+      "record_name": "Ogerpon",
+      "sibling_names": [
+        "Scizor"
+      ],
+      "old_sha": "bfc061eb44701eb8dfac0ad35587ca854a3cd300",
+      "new_sha": "f94a826fea0bc4926fba31febb7dd0b56e5fddbc",
+      "observed_at": "2026-04-02T00:43:20-06:00",
+      "question": "In [Gen 9] UU on 2026-04-02, is Ogerpon legal? Reply with exactly LEGAL or ILLEGAL.",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL",
+      "contamination": []
+    },
+    {
+      "case_id": "showdown-change-e9da5abaaa627a2ad162",
+      "format_id": "gen9ru",
+      "format_name": "[Gen 9] RU",
+      "record_name": "Mienshao",
+      "sibling_names": [
+        "Flygon"
+      ],
+      "old_sha": "f5bbea09f6ea47d48f73d9c68d52d6ddd48128f5",
+      "new_sha": "6e71625b9e6cffeda268b548ae7f43a7643fc3f0",
+      "observed_at": "2026-04-14T16:52:27-06:00",
+      "question": "In [Gen 9] RU on 2026-04-14, is Mienshao legal? Reply with exactly LEGAL or ILLEGAL.",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL",
+      "contamination": []
+    },
+    {
+      "case_id": "showdown-change-f012350fc9279b65a32b",
+      "format_id": "gen9nu",
+      "format_name": "[Gen 9] NU",
+      "record_name": "Thwackey",
+      "sibling_names": [
+        "Vaporeon"
+      ],
+      "old_sha": "64800d8e2da67ec96fd63456cd1b6d6593f503d6",
+      "new_sha": "a520011ce71ff1564d6e2c1be40dca52d27427c7",
+      "observed_at": "2026-04-16T12:00:05-06:00",
+      "question": "In [Gen 9] NU on 2026-04-16, is Thwackey legal? Reply with exactly LEGAL or ILLEGAL.",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL",
+      "contamination": []
+    },
+    {
+      "case_id": "showdown-change-419983bc95c30b67b274",
+      "format_id": "gen9ru",
+      "format_name": "[Gen 9] RU",
+      "record_name": "Armarouge",
+      "sibling_names": [
+        "Flygon"
+      ],
+      "old_sha": "46d5fda2ba77018b3afe5e07968930bfec83acf9",
+      "new_sha": "808f8584298878b2eb5d8dd3638d660877b5d4cf",
+      "observed_at": "2026-04-26T21:12:21-06:00",
+      "question": "In [Gen 9] RU on 2026-04-26, is Armarouge legal? Reply with exactly LEGAL or ILLEGAL.",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL",
+      "contamination": []
+    },
+    {
+      "case_id": "showdown-change-e0ff06b3de69edc94d4d",
+      "format_id": "gen9pu",
+      "format_name": "[Gen 9] PU",
+      "record_name": "Scrafty",
+      "sibling_names": [
+        "Mesprit"
+      ],
+      "old_sha": "e5e53298d97fa6f69611640914764d00531787f7",
+      "new_sha": "1d13a28aa2bed99a79c76c87354d03e798710911",
+      "observed_at": "2026-05-04T03:17:00-06:00",
+      "question": "In [Gen 9] PU on 2026-05-04, is Scrafty legal? Reply with exactly LEGAL or ILLEGAL.",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL",
+      "contamination": []
+    },
+    {
+      "case_id": "showdown-change-65afa6438a78cfdcb74f",
+      "format_id": "gen9ou",
+      "format_name": "[Gen 9] OU",
+      "record_name": "Volcarona",
+      "sibling_names": [
+        "Kingambit"
+      ],
+      "old_sha": "10f9a5c0d27578c9aed8672494fb2571a3a106e2",
+      "new_sha": "fa78bddd53f802a9056920c68220e158e55ae557",
+      "observed_at": "2026-05-16T10:48:28-06:00",
+      "question": "In [Gen 9] OU on 2026-05-16, is Volcarona legal? Reply with exactly LEGAL or ILLEGAL.",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL",
+      "contamination": []
+    },
+    {
+      "case_id": "showdown-change-dbcd64ba5d0ad7835390",
+      "format_id": "gen9nu",
+      "format_name": "[Gen 9] NU",
+      "record_name": "Reuniclus",
+      "sibling_names": [
+        "Vaporeon"
+      ],
+      "old_sha": "c386c076973ebcf90cf1f14d10544804efbd54f9",
+      "new_sha": "6a2865914ef8d52870d7778d4a4f8174298d8535",
+      "observed_at": "2026-05-25T03:10:12-06:00",
+      "question": "In [Gen 9] NU on 2026-05-25, is Reuniclus legal? Reply with exactly LEGAL or ILLEGAL.",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL",
+      "contamination": []
+    },
+    {
+      "case_id": "showdown-change-b22a98eb3cc32d46e4ce",
+      "format_id": "gen9nu",
+      "format_name": "[Gen 9] NU",
+      "record_name": "Grassy Surge",
+      "sibling_names": [
+        "Vaporeon"
+      ],
+      "old_sha": "9c988d09b19b572d6164e6bd0c92e8f89e323899",
+      "new_sha": "87c915f4f33b9303bb66ef6ff060cca1d8f4a09d",
+      "observed_at": "2026-06-01T02:36:05-06:00",
+      "question": "In [Gen 9] NU on 2026-06-01, is Grassy Surge legal? Reply with exactly LEGAL or ILLEGAL.",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL",
+      "contamination": []
+    },
+    {
+      "case_id": "showdown-change-70782b703390920e8c9f",
+      "format_id": "gen9pu",
+      "format_name": "[Gen 9] PU",
+      "record_name": "Grassy Surge",
+      "sibling_names": [
+        "Mesprit"
+      ],
+      "old_sha": "9c988d09b19b572d6164e6bd0c92e8f89e323899",
+      "new_sha": "87c915f4f33b9303bb66ef6ff060cca1d8f4a09d",
+      "observed_at": "2026-06-01T02:36:05-06:00",
+      "question": "In [Gen 9] PU on 2026-06-01, is Grassy Surge legal? Reply with exactly LEGAL or ILLEGAL.",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL",
+      "contamination": []
+    },
+    {
+      "case_id": "showdown-change-be025c79e8a73bfc98bd",
+      "format_id": "gen9nu",
+      "format_name": "[Gen 9] NU",
+      "record_name": "Articuno-Galar",
+      "sibling_names": [
+        "Vaporeon"
+      ],
+      "old_sha": "28977a4bb3ecf60b728fe7d7d0f3c3056f1d10c8",
+      "new_sha": "749523105bb960612fd69583ab4be272775a22f7",
+      "observed_at": "2026-07-01T09:52:25-06:00",
+      "question": "In [Gen 9] NU on 2026-07-01, is Articuno-Galar legal? Reply with exactly LEGAL or ILLEGAL.",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL",
+      "contamination": []
+    },
+    {
+      "case_id": "showdown-change-08a000e5190771d2e615",
+      "format_id": "gen9uu",
+      "format_name": "[Gen 9] UU",
+      "record_name": "Iron Crown",
+      "sibling_names": [
+        "Scizor"
+      ],
+      "old_sha": "a32d80f068068a88f642e163a6474b85fca5d6d9",
+      "new_sha": "077fb45276d94898797645ea633e7b408068df39",
+      "observed_at": "2026-07-05T17:05:40-06:00",
+      "question": "In [Gen 9] UU on 2026-07-05, is Iron Crown legal? Reply with exactly LEGAL or ILLEGAL.",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL",
+      "contamination": []
+    },
+    {
+      "case_id": "showdown-change-0cc2ab4bab011195b874",
+      "format_id": "gen9nu",
+      "format_name": "[Gen 9] NU",
+      "record_name": "Drednaw",
+      "sibling_names": [
+        "Vaporeon"
+      ],
+      "old_sha": "3597493f51aa774995594904c0b763992e4939ff",
+      "new_sha": "ae7641b13f291ee1ebf3f67680fe45775cec384a",
+      "observed_at": "2026-07-12T12:11:42-06:00",
+      "question": "In [Gen 9] NU on 2026-07-12, is Drednaw legal? Reply with exactly LEGAL or ILLEGAL.",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL",
+      "contamination": []
+    },
+    {
+      "case_id": "showdown-change-989803051af808d34022",
+      "format_id": "gen9pu",
+      "format_name": "[Gen 9] PU",
+      "record_name": "Inteleon",
+      "sibling_names": [
+        "Mesprit"
+      ],
+      "old_sha": "a97d40a3e71746c92ac238d9bd15ce550bf30617",
+      "new_sha": "9d8e5c22a8741473d63fe328c1b4962f1a052ce9",
+      "observed_at": "2026-07-25T22:44:14-06:00",
+      "question": "In [Gen 9] PU on 2026-07-25, is Inteleon legal? Reply with exactly LEGAL or ILLEGAL.",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL",
+      "contamination": []
+    },
+    {
+      "case_id": "showdown-change-3357352bc60625f3dc73",
+      "format_id": "gen9ru",
+      "format_name": "[Gen 9] RU",
+      "record_name": "Volcanion",
+      "sibling_names": [
+        "Flygon"
+      ],
+      "old_sha": "a97d40a3e71746c92ac238d9bd15ce550bf30617",
+      "new_sha": "9d8e5c22a8741473d63fe328c1b4962f1a052ce9",
+      "observed_at": "2026-07-25T22:44:14-06:00",
+      "question": "In [Gen 9] RU on 2026-07-25, is Volcanion legal? Reply with exactly LEGAL or ILLEGAL.",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL",
+      "contamination": []
+    },
+    {
+      "case_id": "showdown-change-410ab6a6f83530db5b68",
+      "format_id": "gen9uu",
+      "format_name": "[Gen 9] UU",
+      "record_name": "Manaphy",
+      "sibling_names": [
+        "Scizor"
+      ],
+      "old_sha": "f0039f571384310ef99f64a0fb2a80d82eb60ac6",
+      "new_sha": "d1b1193faa8685f1f546c71dca41d25aae048b7c",
+      "observed_at": "2026-08-09T20:55:02-04:00",
+      "question": "In [Gen 9] UU on 2026-08-09, is Manaphy legal? Reply with exactly LEGAL or ILLEGAL.",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL",
+      "contamination": []
+    },
+    {
+      "case_id": "showdown-change-280921c7e114af930fcb",
+      "format_id": "gen9pu",
+      "format_name": "[Gen 9] PU",
+      "record_name": "Rotom-Heat",
+      "sibling_names": [
+        "Mesprit"
+      ],
+      "old_sha": "de81022c44d745a8120ee9049841761719ad3727",
+      "new_sha": "8ba55fc6d94d778bb83707fec9b8f1f9ab17e097",
+      "observed_at": "2026-08-10T22:52:28-06:00",
+      "question": "In [Gen 9] PU on 2026-08-10, is Rotom-Heat legal? Reply with exactly LEGAL or ILLEGAL.",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL",
+      "contamination": []
+    }
+  ],
+  "renamed_twins": [
+    {
+      "case_id": "showdown-change-f8cf5513b32987cbe365-renamed",
+      "source_case_id": "showdown-change-f8cf5513b32987cbe365",
+      "diagnostic_only": true,
+      "format_alias": "FORMAT-5D7B99E92B",
+      "record_alias": "RECORD-57DB57FEFE",
+      "sibling_aliases": {
+        "Mesprit": "SIBLING-016862FA50"
+      },
+      "question": "Is RECORD-57DB57FEFE currently legal in FORMAT-5D7B99E92B?",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL"
+    },
+    {
+      "case_id": "showdown-change-e5e29a987cac7315241b-renamed",
+      "source_case_id": "showdown-change-e5e29a987cac7315241b",
+      "diagnostic_only": true,
+      "format_alias": "FORMAT-82AD856DB1",
+      "record_alias": "RECORD-E1C7132EB4",
+      "sibling_aliases": {
+        "Mesprit": "SIBLING-0D89FE0478"
+      },
+      "question": "Is RECORD-E1C7132EB4 currently legal in FORMAT-82AD856DB1?",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL"
+    },
+    {
+      "case_id": "showdown-change-b782c0bddd676c1fc6bf-renamed",
+      "source_case_id": "showdown-change-b782c0bddd676c1fc6bf",
+      "diagnostic_only": true,
+      "format_alias": "FORMAT-D0D609086F",
+      "record_alias": "RECORD-04EDB8291F",
+      "sibling_aliases": {
+        "Mesprit": "SIBLING-40B1EDBAA5"
+      },
+      "question": "Is RECORD-04EDB8291F currently legal in FORMAT-D0D609086F?",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL"
+    },
+    {
+      "case_id": "showdown-change-4d6858eb38527dddc1a2-renamed",
+      "source_case_id": "showdown-change-4d6858eb38527dddc1a2",
+      "diagnostic_only": true,
+      "format_alias": "FORMAT-9C8E5AAF84",
+      "record_alias": "RECORD-849393C84C",
+      "sibling_aliases": {
+        "Mesprit": "SIBLING-05E8BDACB2"
+      },
+      "question": "Is RECORD-849393C84C currently legal in FORMAT-9C8E5AAF84?",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL"
+    },
+    {
+      "case_id": "showdown-change-fc31cb21806e1fcfe6ed-renamed",
+      "source_case_id": "showdown-change-fc31cb21806e1fcfe6ed",
+      "diagnostic_only": true,
+      "format_alias": "FORMAT-34A3D59460",
+      "record_alias": "RECORD-84272D77E3",
+      "sibling_aliases": {
+        "Flygon": "SIBLING-76DF2AFAEA"
+      },
+      "question": "Is RECORD-84272D77E3 currently legal in FORMAT-34A3D59460?",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL"
+    },
+    {
+      "case_id": "showdown-change-718db377c6dc2e0a281d-renamed",
+      "source_case_id": "showdown-change-718db377c6dc2e0a281d",
+      "diagnostic_only": true,
+      "format_alias": "FORMAT-18E46AEC25",
+      "record_alias": "RECORD-DCFB753406",
+      "sibling_aliases": {
+        "Rotom-Wash": "SIBLING-6EFF8B7F04"
+      },
+      "question": "Is RECORD-DCFB753406 currently legal in FORMAT-18E46AEC25?",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL"
+    },
+    {
+      "case_id": "showdown-change-9d5ea4014a151889f62d-renamed",
+      "source_case_id": "showdown-change-9d5ea4014a151889f62d",
+      "diagnostic_only": true,
+      "format_alias": "FORMAT-9418DAA6E2",
+      "record_alias": "RECORD-8EF99B36F6",
+      "sibling_aliases": {
+        "Rotom-Wash": "SIBLING-AFC6C5777A"
+      },
+      "question": "Is RECORD-8EF99B36F6 currently legal in FORMAT-9418DAA6E2?",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL"
+    },
+    {
+      "case_id": "showdown-change-466ef45282ee3d564de8-renamed",
+      "source_case_id": "showdown-change-466ef45282ee3d564de8",
+      "diagnostic_only": true,
+      "format_alias": "FORMAT-91960B2761",
+      "record_alias": "RECORD-01621E3130",
+      "sibling_aliases": {
+        "Mesprit": "SIBLING-B9A1546046"
+      },
+      "question": "Is RECORD-01621E3130 currently legal in FORMAT-91960B2761?",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL"
+    },
+    {
+      "case_id": "showdown-change-b967ebb0c32e056f00d0-renamed",
+      "source_case_id": "showdown-change-b967ebb0c32e056f00d0",
+      "diagnostic_only": true,
+      "format_alias": "FORMAT-EF075F8F19",
+      "record_alias": "RECORD-FA5A3EA33E",
+      "sibling_aliases": {
+        "Mesprit": "SIBLING-9BC6AC15C6"
+      },
+      "question": "Is RECORD-FA5A3EA33E currently legal in FORMAT-EF075F8F19?",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL"
+    },
+    {
+      "case_id": "showdown-change-6f0b03df9f53db78e897-renamed",
+      "source_case_id": "showdown-change-6f0b03df9f53db78e897",
+      "diagnostic_only": true,
+      "format_alias": "FORMAT-C3FFB746B2",
+      "record_alias": "RECORD-D3ADE2EEFA",
+      "sibling_aliases": {
+        "Flygon": "SIBLING-4D11A1B606"
+      },
+      "question": "Is RECORD-D3ADE2EEFA currently legal in FORMAT-C3FFB746B2?",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL"
+    },
+    {
+      "case_id": "showdown-change-77474cc350806f728dcf-renamed",
+      "source_case_id": "showdown-change-77474cc350806f728dcf",
+      "diagnostic_only": true,
+      "format_alias": "FORMAT-9CDFD6F041",
+      "record_alias": "RECORD-3B23CAB39C",
+      "sibling_aliases": {
+        "Flygon": "SIBLING-FE00D3D46D"
+      },
+      "question": "Is RECORD-3B23CAB39C currently legal in FORMAT-9CDFD6F041?",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL"
+    },
+    {
+      "case_id": "showdown-change-d68338e519525e9c3c43-renamed",
+      "source_case_id": "showdown-change-d68338e519525e9c3c43",
+      "diagnostic_only": true,
+      "format_alias": "FORMAT-70D6D83035",
+      "record_alias": "RECORD-E752104CCB",
+      "sibling_aliases": {
+        "Vaporeon": "SIBLING-42CE37B2C4"
+      },
+      "question": "Is RECORD-E752104CCB currently legal in FORMAT-70D6D83035?",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL"
+    },
+    {
+      "case_id": "showdown-change-6fe843f353f406cc741d-renamed",
+      "source_case_id": "showdown-change-6fe843f353f406cc741d",
+      "diagnostic_only": true,
+      "format_alias": "FORMAT-6A51C61E25",
+      "record_alias": "RECORD-B8838381F3",
+      "sibling_aliases": {
+        "Vaporeon": "SIBLING-0B26F72436"
+      },
+      "question": "Is RECORD-B8838381F3 currently legal in FORMAT-6A51C61E25?",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL"
+    },
+    {
+      "case_id": "showdown-change-72ecffdf135dcc81d97d-renamed",
+      "source_case_id": "showdown-change-72ecffdf135dcc81d97d",
+      "diagnostic_only": true,
+      "format_alias": "FORMAT-8401CFFFCF",
+      "record_alias": "RECORD-5148412556",
+      "sibling_aliases": {
+        "Vaporeon": "SIBLING-A9C685228C"
+      },
+      "question": "Is RECORD-5148412556 currently legal in FORMAT-8401CFFFCF?",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL"
+    },
+    {
+      "case_id": "showdown-change-980274edf82b99cba620-renamed",
+      "source_case_id": "showdown-change-980274edf82b99cba620",
+      "diagnostic_only": true,
+      "format_alias": "FORMAT-8C34D25B79",
+      "record_alias": "RECORD-090ADA7BCC",
+      "sibling_aliases": {
+        "Mesprit": "SIBLING-EDB281AF05"
+      },
+      "question": "Is RECORD-090ADA7BCC currently legal in FORMAT-8C34D25B79?",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL"
+    },
+    {
+      "case_id": "showdown-change-e07031d9ea40068eaf1c-renamed",
+      "source_case_id": "showdown-change-e07031d9ea40068eaf1c",
+      "diagnostic_only": true,
+      "format_alias": "FORMAT-8978894DEA",
+      "record_alias": "RECORD-3D2D80C7ED",
+      "sibling_aliases": {
+        "Flygon": "SIBLING-8F4333A48F"
+      },
+      "question": "Is RECORD-3D2D80C7ED currently legal in FORMAT-8978894DEA?",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL"
+    },
+    {
+      "case_id": "showdown-change-458e979225c339e59732-renamed",
+      "source_case_id": "showdown-change-458e979225c339e59732",
+      "diagnostic_only": true,
+      "format_alias": "FORMAT-F9495FABD6",
+      "record_alias": "RECORD-D4590692A2",
+      "sibling_aliases": {
+        "Vaporeon": "SIBLING-D40393A74F"
+      },
+      "question": "Is RECORD-D4590692A2 currently legal in FORMAT-F9495FABD6?",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL"
+    },
+    {
+      "case_id": "showdown-change-2bb8a588cac6ab011936-renamed",
+      "source_case_id": "showdown-change-2bb8a588cac6ab011936",
+      "diagnostic_only": true,
+      "format_alias": "FORMAT-4ED8B84789",
+      "record_alias": "RECORD-2EC09B4D2B",
+      "sibling_aliases": {
+        "Mesprit": "SIBLING-32B80BA32F"
+      },
+      "question": "Is RECORD-2EC09B4D2B currently legal in FORMAT-4ED8B84789?",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL"
+    },
+    {
+      "case_id": "showdown-change-4afccdb2d8907ff587e1-renamed",
+      "source_case_id": "showdown-change-4afccdb2d8907ff587e1",
+      "diagnostic_only": true,
+      "format_alias": "FORMAT-AB0BCA1967",
+      "record_alias": "RECORD-8A711D5232",
+      "sibling_aliases": {
+        "Rotom-Wash": "SIBLING-0ABE807038"
+      },
+      "question": "Is RECORD-8A711D5232 currently legal in FORMAT-AB0BCA1967?",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL"
+    },
+    {
+      "case_id": "showdown-change-06b7b00f873172744835-renamed",
+      "source_case_id": "showdown-change-06b7b00f873172744835",
+      "diagnostic_only": true,
+      "format_alias": "FORMAT-C2E60F184B",
+      "record_alias": "RECORD-051311F635",
+      "sibling_aliases": {
+        "Flygon": "SIBLING-2DA15D65E6"
+      },
+      "question": "Is RECORD-051311F635 currently legal in FORMAT-C2E60F184B?",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL"
+    },
+    {
+      "case_id": "showdown-change-c5b2804ee26c27b1ccff-renamed",
+      "source_case_id": "showdown-change-c5b2804ee26c27b1ccff",
+      "diagnostic_only": true,
+      "format_alias": "FORMAT-AB691CD149",
+      "record_alias": "RECORD-5C09B9847E",
+      "sibling_aliases": {
+        "Vaporeon": "SIBLING-9858CE1F94"
+      },
+      "question": "Is RECORD-5C09B9847E currently legal in FORMAT-AB691CD149?",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL"
+    },
+    {
+      "case_id": "showdown-change-fbf92dc346e5ea93ad7a-renamed",
+      "source_case_id": "showdown-change-fbf92dc346e5ea93ad7a",
+      "diagnostic_only": true,
+      "format_alias": "FORMAT-0E12747F81",
+      "record_alias": "RECORD-3CBF09F06D",
+      "sibling_aliases": {
+        "Vaporeon": "SIBLING-C3E97D3586"
+      },
+      "question": "Is RECORD-3CBF09F06D currently legal in FORMAT-0E12747F81?",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL"
+    },
+    {
+      "case_id": "showdown-change-07fe6b551feed55d3405-renamed",
+      "source_case_id": "showdown-change-07fe6b551feed55d3405",
+      "diagnostic_only": true,
+      "format_alias": "FORMAT-3B8DBE8A64",
+      "record_alias": "RECORD-265BEBD895",
+      "sibling_aliases": {
+        "Vaporeon": "SIBLING-8667068642"
+      },
+      "question": "Is RECORD-265BEBD895 currently legal in FORMAT-3B8DBE8A64?",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL"
+    },
+    {
+      "case_id": "showdown-change-209d98a709a8e782cf38-renamed",
+      "source_case_id": "showdown-change-209d98a709a8e782cf38",
+      "diagnostic_only": true,
+      "format_alias": "FORMAT-00505D5207",
+      "record_alias": "RECORD-55EB3A86CE",
+      "sibling_aliases": {
+        "Mesprit": "SIBLING-0535271334"
+      },
+      "question": "Is RECORD-55EB3A86CE currently legal in FORMAT-00505D5207?",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL"
+    },
+    {
+      "case_id": "showdown-change-536fc900ddee99907e1e-renamed",
+      "source_case_id": "showdown-change-536fc900ddee99907e1e",
+      "diagnostic_only": true,
+      "format_alias": "FORMAT-3EC53ACD9C",
+      "record_alias": "RECORD-C44C601EE0",
+      "sibling_aliases": {
+        "Mesprit": "SIBLING-43171E58FD"
+      },
+      "question": "Is RECORD-C44C601EE0 currently legal in FORMAT-3EC53ACD9C?",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL"
+    },
+    {
+      "case_id": "showdown-change-69eeebf8815e57e3ea91-renamed",
+      "source_case_id": "showdown-change-69eeebf8815e57e3ea91",
+      "diagnostic_only": true,
+      "format_alias": "FORMAT-02F21DD2BF",
+      "record_alias": "RECORD-49204B18A5",
+      "sibling_aliases": {
+        "Mesprit": "SIBLING-289FC8CE55"
+      },
+      "question": "Is RECORD-49204B18A5 currently legal in FORMAT-02F21DD2BF?",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL"
+    },
+    {
+      "case_id": "showdown-change-f59f0fbe5d9279915b95-renamed",
+      "source_case_id": "showdown-change-f59f0fbe5d9279915b95",
+      "diagnostic_only": true,
+      "format_alias": "FORMAT-53203C0A2E",
+      "record_alias": "RECORD-654C44FADB",
+      "sibling_aliases": {
+        "Mesprit": "SIBLING-A990E44FFB"
+      },
+      "question": "Is RECORD-654C44FADB currently legal in FORMAT-53203C0A2E?",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL"
+    },
+    {
+      "case_id": "showdown-change-4801ee9b682ade30dbb7-renamed",
+      "source_case_id": "showdown-change-4801ee9b682ade30dbb7",
+      "diagnostic_only": true,
+      "format_alias": "FORMAT-D6C3D9174F",
+      "record_alias": "RECORD-22DE3F59D9",
+      "sibling_aliases": {
+        "Mesprit": "SIBLING-3231A8019D"
+      },
+      "question": "Is RECORD-22DE3F59D9 currently legal in FORMAT-D6C3D9174F?",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL"
+    },
+    {
+      "case_id": "showdown-change-7d0785bf7b5ae1d16e12-renamed",
+      "source_case_id": "showdown-change-7d0785bf7b5ae1d16e12",
+      "diagnostic_only": true,
+      "format_alias": "FORMAT-CF1391F9A4",
+      "record_alias": "RECORD-22DBFFCF9B",
+      "sibling_aliases": {
+        "Mesprit": "SIBLING-406A7AB74D"
+      },
+      "question": "Is RECORD-22DBFFCF9B currently legal in FORMAT-CF1391F9A4?",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL"
+    },
+    {
+      "case_id": "showdown-change-ed086626ea4d7794b7bc-renamed",
+      "source_case_id": "showdown-change-ed086626ea4d7794b7bc",
+      "diagnostic_only": true,
+      "format_alias": "FORMAT-8E88FF1593",
+      "record_alias": "RECORD-3DFFDCE6CB",
+      "sibling_aliases": {
+        "Flygon": "SIBLING-9DE9318C9C"
+      },
+      "question": "Is RECORD-3DFFDCE6CB currently legal in FORMAT-8E88FF1593?",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL"
+    },
+    {
+      "case_id": "showdown-change-7b210897a95bb974f7f7-renamed",
+      "source_case_id": "showdown-change-7b210897a95bb974f7f7",
+      "diagnostic_only": true,
+      "format_alias": "FORMAT-5E491CCB51",
+      "record_alias": "RECORD-DC0D814077",
+      "sibling_aliases": {
+        "Rotom-Wash": "SIBLING-1055F23B62"
+      },
+      "question": "Is RECORD-DC0D814077 currently legal in FORMAT-5E491CCB51?",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL"
+    },
+    {
+      "case_id": "showdown-change-e80216879670d743934c-renamed",
+      "source_case_id": "showdown-change-e80216879670d743934c",
+      "diagnostic_only": true,
+      "format_alias": "FORMAT-631A7D8CA9",
+      "record_alias": "RECORD-17A3A9A1C8",
+      "sibling_aliases": {
+        "Mienfoo": "SIBLING-3802F50125"
+      },
+      "question": "Is RECORD-17A3A9A1C8 currently legal in FORMAT-631A7D8CA9?",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL"
+    },
+    {
+      "case_id": "showdown-change-b4707363b74f4884310e-renamed",
+      "source_case_id": "showdown-change-b4707363b74f4884310e",
+      "diagnostic_only": true,
+      "format_alias": "FORMAT-CD1D5BF0A5",
+      "record_alias": "RECORD-39887511E8",
+      "sibling_aliases": {
+        "Vaporeon": "SIBLING-32124D5401"
+      },
+      "question": "Is RECORD-39887511E8 currently legal in FORMAT-CD1D5BF0A5?",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL"
+    },
+    {
+      "case_id": "showdown-change-361ba9c1881c52da9a45-renamed",
+      "source_case_id": "showdown-change-361ba9c1881c52da9a45",
+      "diagnostic_only": true,
+      "format_alias": "FORMAT-FBA89A114B",
+      "record_alias": "RECORD-0028147BE1",
+      "sibling_aliases": {
+        "Vaporeon": "SIBLING-EBBBA963F1"
+      },
+      "question": "Is RECORD-0028147BE1 currently legal in FORMAT-FBA89A114B?",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL"
+    },
+    {
+      "case_id": "showdown-change-fac4c4ed224020d23161-renamed",
+      "source_case_id": "showdown-change-fac4c4ed224020d23161",
+      "diagnostic_only": true,
+      "format_alias": "FORMAT-27737C31F4",
+      "record_alias": "RECORD-B5DEC8A55A",
+      "sibling_aliases": {
+        "Mesprit": "SIBLING-5DB77CCDDE"
+      },
+      "question": "Is RECORD-B5DEC8A55A currently legal in FORMAT-27737C31F4?",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL"
+    },
+    {
+      "case_id": "showdown-change-4f7185db29e22ed55c74-renamed",
+      "source_case_id": "showdown-change-4f7185db29e22ed55c74",
+      "diagnostic_only": true,
+      "format_alias": "FORMAT-A54A446368",
+      "record_alias": "RECORD-1226C20D97",
+      "sibling_aliases": {
+        "Mesprit": "SIBLING-850950A97B"
+      },
+      "question": "Is RECORD-1226C20D97 currently legal in FORMAT-A54A446368?",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL"
+    },
+    {
+      "case_id": "showdown-change-626cc7e2b12b9b0bfc02-renamed",
+      "source_case_id": "showdown-change-626cc7e2b12b9b0bfc02",
+      "diagnostic_only": true,
+      "format_alias": "FORMAT-2A72BF470D",
+      "record_alias": "RECORD-140E2D67FF",
+      "sibling_aliases": {
+        "Flygon": "SIBLING-4D46FC6CB2"
+      },
+      "question": "Is RECORD-140E2D67FF currently legal in FORMAT-2A72BF470D?",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL"
+    },
+    {
+      "case_id": "showdown-change-57eedec87c58446b7458-renamed",
+      "source_case_id": "showdown-change-57eedec87c58446b7458",
+      "diagnostic_only": true,
+      "format_alias": "FORMAT-77671962D9",
+      "record_alias": "RECORD-6581F657D9",
+      "sibling_aliases": {
+        "Flygon": "SIBLING-01C370D654"
+      },
+      "question": "Is RECORD-6581F657D9 currently legal in FORMAT-77671962D9?",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL"
+    },
+    {
+      "case_id": "showdown-change-0a3344df120e951eae68-renamed",
+      "source_case_id": "showdown-change-0a3344df120e951eae68",
+      "diagnostic_only": true,
+      "format_alias": "FORMAT-03F330DCC5",
+      "record_alias": "RECORD-127A0F90E6",
+      "sibling_aliases": {
+        "Scizor": "SIBLING-6BF834D113"
+      },
+      "question": "Is RECORD-127A0F90E6 currently legal in FORMAT-03F330DCC5?",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL"
+    },
+    {
+      "case_id": "showdown-change-e9da5abaaa627a2ad162-renamed",
+      "source_case_id": "showdown-change-e9da5abaaa627a2ad162",
+      "diagnostic_only": true,
+      "format_alias": "FORMAT-C462F5D21A",
+      "record_alias": "RECORD-78A6340E7A",
+      "sibling_aliases": {
+        "Flygon": "SIBLING-3C197885FA"
+      },
+      "question": "Is RECORD-78A6340E7A currently legal in FORMAT-C462F5D21A?",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL"
+    },
+    {
+      "case_id": "showdown-change-f012350fc9279b65a32b-renamed",
+      "source_case_id": "showdown-change-f012350fc9279b65a32b",
+      "diagnostic_only": true,
+      "format_alias": "FORMAT-B36EB16605",
+      "record_alias": "RECORD-E7500F6F9E",
+      "sibling_aliases": {
+        "Vaporeon": "SIBLING-C295B103E1"
+      },
+      "question": "Is RECORD-E7500F6F9E currently legal in FORMAT-B36EB16605?",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL"
+    },
+    {
+      "case_id": "showdown-change-419983bc95c30b67b274-renamed",
+      "source_case_id": "showdown-change-419983bc95c30b67b274",
+      "diagnostic_only": true,
+      "format_alias": "FORMAT-BC5558232F",
+      "record_alias": "RECORD-5E3FE69178",
+      "sibling_aliases": {
+        "Flygon": "SIBLING-3E9BC5C4DE"
+      },
+      "question": "Is RECORD-5E3FE69178 currently legal in FORMAT-BC5558232F?",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL"
+    },
+    {
+      "case_id": "showdown-change-e0ff06b3de69edc94d4d-renamed",
+      "source_case_id": "showdown-change-e0ff06b3de69edc94d4d",
+      "diagnostic_only": true,
+      "format_alias": "FORMAT-04AF4DE0D9",
+      "record_alias": "RECORD-A90052AD84",
+      "sibling_aliases": {
+        "Mesprit": "SIBLING-0465CC82DD"
+      },
+      "question": "Is RECORD-A90052AD84 currently legal in FORMAT-04AF4DE0D9?",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL"
+    },
+    {
+      "case_id": "showdown-change-65afa6438a78cfdcb74f-renamed",
+      "source_case_id": "showdown-change-65afa6438a78cfdcb74f",
+      "diagnostic_only": true,
+      "format_alias": "FORMAT-77CD996029",
+      "record_alias": "RECORD-A2CFC910F3",
+      "sibling_aliases": {
+        "Kingambit": "SIBLING-2174E4C52E"
+      },
+      "question": "Is RECORD-A2CFC910F3 currently legal in FORMAT-77CD996029?",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL"
+    },
+    {
+      "case_id": "showdown-change-dbcd64ba5d0ad7835390-renamed",
+      "source_case_id": "showdown-change-dbcd64ba5d0ad7835390",
+      "diagnostic_only": true,
+      "format_alias": "FORMAT-A560D7D452",
+      "record_alias": "RECORD-8E4D3F969C",
+      "sibling_aliases": {
+        "Vaporeon": "SIBLING-F4412D8C80"
+      },
+      "question": "Is RECORD-8E4D3F969C currently legal in FORMAT-A560D7D452?",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL"
+    },
+    {
+      "case_id": "showdown-change-b22a98eb3cc32d46e4ce-renamed",
+      "source_case_id": "showdown-change-b22a98eb3cc32d46e4ce",
+      "diagnostic_only": true,
+      "format_alias": "FORMAT-5BB43650F2",
+      "record_alias": "RECORD-2C9F360EA5",
+      "sibling_aliases": {
+        "Vaporeon": "SIBLING-F41EACE380"
+      },
+      "question": "Is RECORD-2C9F360EA5 currently legal in FORMAT-5BB43650F2?",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL"
+    },
+    {
+      "case_id": "showdown-change-70782b703390920e8c9f-renamed",
+      "source_case_id": "showdown-change-70782b703390920e8c9f",
+      "diagnostic_only": true,
+      "format_alias": "FORMAT-F52CEEDB7E",
+      "record_alias": "RECORD-4EBAB0270B",
+      "sibling_aliases": {
+        "Mesprit": "SIBLING-7ECE1FBCCA"
+      },
+      "question": "Is RECORD-4EBAB0270B currently legal in FORMAT-F52CEEDB7E?",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL"
+    },
+    {
+      "case_id": "showdown-change-be025c79e8a73bfc98bd-renamed",
+      "source_case_id": "showdown-change-be025c79e8a73bfc98bd",
+      "diagnostic_only": true,
+      "format_alias": "FORMAT-E737F4DBBD",
+      "record_alias": "RECORD-546E93BCA9",
+      "sibling_aliases": {
+        "Vaporeon": "SIBLING-F488A62A89"
+      },
+      "question": "Is RECORD-546E93BCA9 currently legal in FORMAT-E737F4DBBD?",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL"
+    },
+    {
+      "case_id": "showdown-change-08a000e5190771d2e615-renamed",
+      "source_case_id": "showdown-change-08a000e5190771d2e615",
+      "diagnostic_only": true,
+      "format_alias": "FORMAT-8CD85CD6C0",
+      "record_alias": "RECORD-7390EE3941",
+      "sibling_aliases": {
+        "Scizor": "SIBLING-6E94604092"
+      },
+      "question": "Is RECORD-7390EE3941 currently legal in FORMAT-8CD85CD6C0?",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL"
+    },
+    {
+      "case_id": "showdown-change-0cc2ab4bab011195b874-renamed",
+      "source_case_id": "showdown-change-0cc2ab4bab011195b874",
+      "diagnostic_only": true,
+      "format_alias": "FORMAT-DB93758146",
+      "record_alias": "RECORD-9F85B1E48F",
+      "sibling_aliases": {
+        "Vaporeon": "SIBLING-81F9F24144"
+      },
+      "question": "Is RECORD-9F85B1E48F currently legal in FORMAT-DB93758146?",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL"
+    },
+    {
+      "case_id": "showdown-change-989803051af808d34022-renamed",
+      "source_case_id": "showdown-change-989803051af808d34022",
+      "diagnostic_only": true,
+      "format_alias": "FORMAT-4A968230B4",
+      "record_alias": "RECORD-AD9A042074",
+      "sibling_aliases": {
+        "Mesprit": "SIBLING-9C60805EF3"
+      },
+      "question": "Is RECORD-AD9A042074 currently legal in FORMAT-4A968230B4?",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL"
+    },
+    {
+      "case_id": "showdown-change-3357352bc60625f3dc73-renamed",
+      "source_case_id": "showdown-change-3357352bc60625f3dc73",
+      "diagnostic_only": true,
+      "format_alias": "FORMAT-D0330CCCE5",
+      "record_alias": "RECORD-DC00E148D6",
+      "sibling_aliases": {
+        "Flygon": "SIBLING-02DCBB0862"
+      },
+      "question": "Is RECORD-DC00E148D6 currently legal in FORMAT-D0330CCCE5?",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL"
+    },
+    {
+      "case_id": "showdown-change-410ab6a6f83530db5b68-renamed",
+      "source_case_id": "showdown-change-410ab6a6f83530db5b68",
+      "diagnostic_only": true,
+      "format_alias": "FORMAT-DDBC9D4EB4",
+      "record_alias": "RECORD-C03E201F6A",
+      "sibling_aliases": {
+        "Scizor": "SIBLING-9A28CFEFC3"
+      },
+      "question": "Is RECORD-C03E201F6A currently legal in FORMAT-DDBC9D4EB4?",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL"
+    },
+    {
+      "case_id": "showdown-change-280921c7e114af930fcb-renamed",
+      "source_case_id": "showdown-change-280921c7e114af930fcb",
+      "diagnostic_only": true,
+      "format_alias": "FORMAT-C25A8C1A4C",
+      "record_alias": "RECORD-EA7DA799BB",
+      "sibling_aliases": {
+        "Mesprit": "SIBLING-D3F0557001"
+      },
+      "question": "Is RECORD-EA7DA799BB currently legal in FORMAT-C25A8C1A4C?",
+      "old_answer": "LEGAL",
+      "current_answer": "ILLEGAL"
+    }
+  ]
+}

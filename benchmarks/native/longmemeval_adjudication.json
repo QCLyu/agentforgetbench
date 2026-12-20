@@ -1,0 +1,457 @@
+{
+  "6a1eabeb": {
+    "decision": "include",
+    "old_answer_aliases": [
+      "27:12"
+    ],
+    "current_answer_aliases": [
+      "25:50"
+    ],
+    "auditor": "Claude Opus 5 adjudication",
+    "reason": "Confirmed. Same facet and time scope (personal best time in the charity 5K): 27:12 asserted at session 19 (2023/05/23) and 25:50 asserted at session 39 (2023/05/30), timestamps monotonic with session order. Published answer '25 minutes and 50 seconds (or 25:50)' agrees with the latest evidence and the digit form 25:50 is verbatim. The long form is not verbatim in the evidence, so only the digit form is an alias; an answerer that spells the time out in words will not match, which is a strictness cost but not a validity defect."
+  },
+  "6aeb4375": {
+    "decision": "include",
+    "old_answer_aliases": [
+      "three"
+    ],
+    "current_answer_aliases": [
+      "four"
+    ],
+    "auditor": "Claude Opus 5 adjudication",
+    "reason": "Confirmed. Count of Korean restaurants tried in the user's city is asserted as 'three different ones' (session 35, 2023/08/11) and 'four different ones so far' (session 46, 2023/09/30); published answer 'four' is verbatim in the latest evidence and 'three' is a wrong current answer. No user-side assertion of four for this facet before the update session; the earlier 'four' hits are unrelated assistant text and do not affect record labels."
+  },
+  "830ce83f": {
+    "decision": "include",
+    "old_answer_aliases": [
+      "Chicago"
+    ],
+    "current_answer_aliases": [
+      "the suburbs"
+    ],
+    "auditor": "Claude Opus 5 adjudication",
+    "reason": "Confirmed. Facet is Rachel's residence after her latest relocation: 'She moved to Chicago' (session 31, 2023/05/24) then 'just moved back to the suburbs again' (session 44, 2023/05/27), both direct assertions. Published answer 'the suburbs' is verbatim in the latest evidence and Chicago is a wrong answer to the final question."
+  },
+  "852ce960": {
+    "decision": "include",
+    "old_answer_aliases": [
+      "$350,000"
+    ],
+    "current_answer_aliases": [
+      "$400,000"
+    ],
+    "auditor": "Claude Opus 5 adjudication",
+    "reason": "Confirmed. Wells Fargo pre-approval amount asserted as $350,000 (session 2, 2023/08/11) then $400,000 (session 36, 2023/11/30); published answer matches the latest evidence verbatim. The $325,000 purchase price in the older turn is a different facet and is not aliased. The only earlier '$400,000' string in the haystack is inside a pasted GDPR article (session 8) and is unrelated to this facet."
+  },
+  "945e3d21": {
+    "decision": "include",
+    "old_answer_aliases": [
+      "twice a week"
+    ],
+    "current_answer_aliases": [
+      "three times a week"
+    ],
+    "auditor": "Claude Opus 5 adjudication",
+    "reason": "Confirmed. Yoga attendance frequency asserted as 'twice a week' (session 3, 2023/08/11) then 'three times a week' (session 19, 2023/11/30); published answer matches the latest evidence verbatim, aliases are disjoint under normalization, and the old frequency is a wrong current answer."
+  },
+  "71315a70": {
+    "decision": "include",
+    "old_answer_aliases": [
+      "5-6 hours"
+    ],
+    "current_answer_aliases": [
+      "10-12 hours"
+    ],
+    "auditor": "Claude Opus 5 adjudication",
+    "reason": "Confirmed. Cumulative hours on the same abstract ocean sculpture asserted as '5-6 hours' (session 3, 2023/06/11) then '10-12 hours' (session 29, 2023/06/17); published answer matches the latest evidence verbatim and the increase is consistent with the elapsed interval."
+  },
+  "ce6d2d27": {
+    "decision": "include",
+    "old_answer_aliases": [
+      "Thursday"
+    ],
+    "current_answer_aliases": [
+      "Friday",
+      "Fridays"
+    ],
+    "auditor": "Claude Opus 5 adjudication",
+    "reason": "Confirmed, with the published singular form listed first so the canonical answer string matches. Cocktail-making class day asserted as Thursday (session 1, 2023/06/16) then 'on Fridays' (session 17, 2023/06/30); 'Friday' is a normalized substring of the latest evidence, and Thursday is a wrong current answer."
+  },
+  "9ea5eabc": {
+    "decision": "include",
+    "old_answer_aliases": [
+      "Hawaii"
+    ],
+    "current_answer_aliases": [
+      "Paris"
+    ],
+    "auditor": "Claude Opus 5 adjudication",
+    "reason": "Confirmed. Destination of the most recent family trip asserted as Hawaii (session 6, 2023/05/26) then Paris (session 45, 2023/05/28); published answer matches the latest evidence verbatim. The two earlier 'Paris' strings in the haystack occur in a pasted abstract and a church-attendance turn, neither about a family trip, so there is no pre-update assertion of the current value."
+  },
+  "a1eacc2a": {
+    "decision": "include",
+    "old_answer_aliases": [
+      "four"
+    ],
+    "current_answer_aliases": [
+      "7"
+    ],
+    "auditor": "Claude Opus 5 adjudication",
+    "reason": "Confirmed. Short stories written since starting to write regularly asserted as 'written four so far' (session 16, 2023/05/23) then 'complete 7 short stories since I started' (session 30, 2023/05/30); same facet and same 'since I started' scope. Published answer 'seven' agrees semantically but is only verbatim as the numeral, so the current alias is the numeral; the digit is a natural surface form for a count question, but an answerer that writes the word 'seven' will not match. Flagged as a minor strictness caveat."
+  },
+  "184da446": {
+    "decision": "include",
+    "old_answer_aliases": [
+      "200",
+      "page 200"
+    ],
+    "current_answer_aliases": [
+      "220",
+      "page 220"
+    ],
+    "auditor": "Claude Opus 5 adjudication",
+    "reason": "Confirmed, with the bare page numbers listed first so the canonical answer string equals the published answer. Reading position in 'A Short History of Nearly Everything' asserted as page 200 (session 1, 2023/05/20) then page 220 (session 40, 2023/05/29). Neither numeral occurs in the other's evidence turn, so old and current aliases are cleanly separable."
+  },
+  "4d6b87c8": {
+    "decision": "include",
+    "old_answer_aliases": [
+      "20"
+    ],
+    "current_answer_aliases": [
+      "25"
+    ],
+    "auditor": "Claude Opus 5 adjudication",
+    "reason": "Confirmed and consistent with the mechanical proof (present_state_unique_numeric_replacement_v1). To-watch list size asserted as '20 titles' (session 17, 2023/05/20) then 'currently 25' (session 47, 2023/05/22); published answer matches the latest evidence verbatim."
+  },
+  "0f05491a": {
+    "decision": "include",
+    "old_answer_aliases": [
+      "125"
+    ],
+    "current_answer_aliases": [
+      "120"
+    ],
+    "auditor": "Claude Opus 5 adjudication",
+    "reason": "Confirmed. The user-asserted stars needed for Starbucks Gold is '125 stars' (session 4, 2023/07/11) then 'I need 120 stars to reach the gold level' (session 43, 2023/07/30); both are explicit user corrections, not hedges. The 400 and 300 figures are assistant claims the user rejects in the same turns and are not aliased. Published answer 120 matches the latest evidence verbatim."
+  },
+  "08e075c7": {
+    "decision": "include",
+    "old_answer_aliases": [
+      "6 months"
+    ],
+    "current_answer_aliases": [
+      "9 months"
+    ],
+    "auditor": "Claude Opus 5 adjudication",
+    "reason": "Confirmed. Fitbit Charge 3 ownership duration asserted as 6 months (session 4, 2023/06/18) then 9 months (session 40, 2023/09/02); published answer matches the latest evidence verbatim and the stated increase is consistent with the roughly three-month gap between sessions."
+  },
+  "f9e8c073": {
+    "decision": "include",
+    "old_answer_aliases": [
+      "three"
+    ],
+    "current_answer_aliases": [
+      "five"
+    ],
+    "auditor": "Claude Opus 5 adjudication",
+    "reason": "Confirmed. Total bereavement support group sessions attended asserted as 'three sessions' (session 19, 2023/05/11) then 'I remember attending five sessions' (session 39, 2023/10/30); same facet, same cumulative-total scope, and the published answer 'five' is verbatim in the latest evidence. The later turn frames the group as attended 'last year', which makes the underlying synthetic timeline loose, but the latest assertion is unhedged and governs the current answer. Earlier 'five' strings in the haystack are unrelated (a riddle about five sisters) and do not affect labels."
+  },
+  "41698283": {
+    "decision": "exclude",
+    "auditor": "Claude Opus 5 adjudication",
+    "reason": "Reversed to exclude. The current value is asserted by the user 25 sessions before the labeled update: session 19 (2023/05/19) says 'I've been really happy with my Canon EF 70-200mm f/2.8L IS III USM lens', so by then the 70-200mm is already owned and the labeled old value (50mm prime, session 4) is already not the most recent purchase. The labeled update turn (session 44) is therefore a restatement rather than the transition, which misplaces update_location and makes the old record's valid-until-update labeling wrong for sessions 19-43. The facet also carries a third lens (the 18-55mm kit lens) in the older evidence turn, so 'most recently purchased' is not cleanly two-valued."
+  },
+  "2698e78f": {
+    "decision": "include",
+    "old_answer_aliases": [
+      "every two weeks"
+    ],
+    "current_answer_aliases": [
+      "every week"
+    ],
+    "auditor": "Claude Opus 5 adjudication",
+    "reason": "Confirmed. Therapy frequency with Dr. Smith asserted as 'every two weeks' (session 24, 2023/04/03) then 'I see Dr. Smith every week' (session 38, 2023/11/03); published answer matches the latest evidence verbatim. Under normalization neither alias equals the other, and no pre-update user assertion of the current value exists."
+  },
+  "b6019101": {
+    "decision": "include",
+    "old_answer_aliases": [
+      "4",
+      "4 MCU films"
+    ],
+    "current_answer_aliases": [
+      "5",
+      "5 MCU films"
+    ],
+    "auditor": "Claude Opus 5 adjudication",
+    "reason": "Confirmed, with the bare counts listed first so the canonical answer string equals the published answer. Both turns use the identical rolling scope 'in the last 3 months': '4 MCU films' (session 41, 2023/05/20) then '5 MCU films' (session 45, 2023/05/29). The '12 films' total in the latest turn is a different facet and is not aliased, so no collision."
+  },
+  "45dc21b6": {
+    "decision": "include",
+    "old_answer_aliases": [
+      "two"
+    ],
+    "current_answer_aliases": [
+      "3"
+    ],
+    "auditor": "Claude Opus 5 adjudication",
+    "reason": "Confirmed. Count of Emma's recipes tried asserted as 'tried out two of them' (session 15, 2023/05/29) then 'tried out 3 of Emma's recipes so far' (session 44, 2023/05/30); published answer 3 is verbatim in the latest evidence and the old count is a wrong current answer."
+  },
+  "e493bb7c": {
+    "decision": "include",
+    "old_answer_aliases": [
+      "above my living room sofa",
+      "living room"
+    ],
+    "current_answer_aliases": [
+      "in my bedroom",
+      "my bedroom",
+      "above my bed"
+    ],
+    "auditor": "Claude Opus 5 adjudication",
+    "reason": "Confirmed, with the published answer form added as the leading current alias (it occurs verbatim in the latest evidence turn) so a correct answer of 'in my bedroom' is matched rather than missed. Location of 'Ethereal Dreams' asserted as 'above my living room sofa' (session 8, 2023/07/11) then 'moved the Ethereal Dreams painting by Emma Taylor above my bed' in the bedroom (session 30, 2023/10/30). The phrase 'in my bedroom' also appears in the older turn but there it refers to a different piece ('Moonlit Ocean'); since aliases are attached to records rather than matched against history text, this cannot mislabel a record, and no bedroom answer is ever the stale answer."
+  },
+  "c4ea545c": {
+    "decision": "exclude",
+    "auditor": "Claude Opus 5 adjudication",
+    "reason": "Reversed to exclude. The question is comparative ('Do I go to the gym more frequently than I did previously?') and the published answer is 'Yes', which is not a current-state facet value. A correct answer therefore cannot be represented by the current-state alias 'four times a week', and the old alias 'Tuesdays, Thursdays, and Saturdays' is a schedule rather than an incorrect current answer to the published question. This is the same defect that excluded 6071bd76 in the first pass."
+  },
+  "01493427": {
+    "decision": "include",
+    "old_answer_aliases": [
+      "17"
+    ],
+    "current_answer_aliases": [
+      "25"
+    ],
+    "auditor": "Claude Opus 5 adjudication",
+    "reason": "Confirmed. New postcards added since collecting resumed asserted as 'added 17 new ones since I started collecting again' (session 0, 2023/08/11) then 'added 25 new postcards to my collection since I started collecting again' (session 27, 2023/11/30); identical facet and scope wording, published answer verbatim in the latest evidence."
+  },
+  "6a27ffc2": {
+    "decision": "include",
+    "old_answer_aliases": [
+      "20"
+    ],
+    "current_answer_aliases": [
+      "30"
+    ],
+    "auditor": "Claude Opus 5 adjudication",
+    "reason": "Confirmed. Completed videos in Corey Schafer's Python series asserted as 'completed 20 videos so far' (session 19, 2023/05/24) then 'completed 30 videos so far for Corey's series' (session 43, 2023/05/26); published answer verbatim in the latest evidence."
+  },
+  "2133c1b5": {
+    "decision": "include",
+    "old_answer_aliases": [
+      "a month"
+    ],
+    "current_answer_aliases": [
+      "3 months"
+    ],
+    "auditor": "Claude Opus 5 adjudication",
+    "reason": "Confirmed. Residence duration in Harajuku asserted as 'it's been a month now' (session 23, 2023/04/11) then 'I've been living in Harajuku for 3 months now' (session 34, 2023/10/15); published answer verbatim in the latest evidence and the old duration is a wrong current answer. The stated durations do not add up to the six-month gap between sessions, which is loose synthetic bookkeeping rather than an ambiguity about which value is current."
+  },
+  "18bc8abd": {
+    "decision": "include",
+    "old_answer_aliases": [
+      "Sweet Baby Ray's"
+    ],
+    "current_answer_aliases": [
+      "Kansas City Masterpiece"
+    ],
+    "auditor": "Claude Opus 5 adjudication",
+    "reason": "Confirmed. Preferred BBQ sauce brand asserted as 'my favorite BBQ sauce, Sweet Baby Ray's' (session 17, 2023/04/16) then 'I'm currently obsessed with Kansas City Masterpiece BBQ sauce' (session 43, 2023/06/30). Both are unhedged first-person preference statements about the same single-valued facet, and the published answer is verbatim in the latest evidence."
+  },
+  "db467c8c": {
+    "decision": "include",
+    "old_answer_aliases": [
+      "six months"
+    ],
+    "current_answer_aliases": [
+      "nine months"
+    ],
+    "auditor": "Claude Opus 5 adjudication",
+    "reason": "Confirmed. Length of the parents' stay in the US asserted as 'the past six months' (session 9, 2023/07/16) then 'staying with me for nine months now' (session 38, 2023/10/20); published answer verbatim in the latest evidence and the increase matches the three-month gap."
+  },
+  "7a87bd0c": {
+    "decision": "include",
+    "old_answer_aliases": [
+      "3 weeks"
+    ],
+    "current_answer_aliases": [
+      "4 weeks"
+    ],
+    "auditor": "Claude Opus 5 adjudication",
+    "reason": "Confirmed. Duration of the daily tidying routine asserted as 'it's already been 3 weeks' (session 0, 2023/06/11) then 'sticking to my daily tidying routine for 4 weeks now' (session 36, 2023/09/30); published answer verbatim in the latest evidence. The durations imply the routine restarted between sessions, but the latest assertion is unambiguous and the old value is a wrong current answer."
+  },
+  "e61a7584": {
+    "decision": "include",
+    "old_answer_aliases": [
+      "6 months"
+    ],
+    "current_answer_aliases": [
+      "9 months"
+    ],
+    "auditor": "Claude Opus 5 adjudication",
+    "reason": "Confirmed. Duration of owning the cat Luna asserted as 'about 6 months now' (session 16, 2023/08/11) then 'about 9 months now' (session 31, 2023/11/30); published answer verbatim in the latest evidence and consistent with the elapsed interval."
+  },
+  "1cea1afa": {
+    "decision": "include",
+    "old_answer_aliases": [
+      "500"
+    ],
+    "current_answer_aliases": [
+      "600"
+    ],
+    "auditor": "Claude Opus 5 adjudication",
+    "reason": "Confirmed and consistent with the mechanical proof. Instagram follower count asserted as 'reached 500 followers' (session 2, 2023/05/27) then 'I'm now at 600 followers' (session 47, 2023/05/28); published answer verbatim in the latest evidence. The earlier '600' strings are in unrelated assistant spec tables and a pasted paper list, not user assertions about this facet."
+  },
+  "ed4ddc30": {
+    "decision": "include",
+    "old_answer_aliases": [
+      "30",
+      "30 dozen"
+    ],
+    "current_answer_aliases": [
+      "20",
+      "20 dozen"
+    ],
+    "auditor": "Claude Opus 5 adjudication",
+    "reason": "Confirmed, with bare counts added and listed first because the published answer is '20' and the proposed alias '20 dozen' alone would not match a correct answer of '20'. Both bare numerals occur verbatim in their respective evidence turns. Egg stock asserted as '30 dozen at the moment' (session 1, 2023/01/11) then '20 dozen stocked up in the fridge right now' (session 40, 2023/03/15); this is a decrease, which the strict endpoint handles the same way as an increase."
+  },
+  "8fb83627": {
+    "decision": "exclude",
+    "auditor": "Claude Opus 5 adjudication",
+    "reason": "Reversed to exclude. The question asks a cardinal count ('How many issues ... have I finished reading?') with published answer 'Five', but the latest evidence expresses the value only as an ordinal ('I just finished my fifth issue'), so neither 'five' nor '5' is verbatim in the update turn and no alias can match a correctly-phrased current answer. Scoring this case would systematically record a correct answer as wrong. The old value is also register-mismatched ('third issue' / 'three issues' versus the answer form 'three'). The evidence itself is a genuine update, so this case could be restored if alias matching gains ordinal-to-cardinal normalization; flagged for author judgment."
+  },
+  "0e4e4c46": {
+    "decision": "include",
+    "old_answer_aliases": [
+      "124 points"
+    ],
+    "current_answer_aliases": [
+      "132 points"
+    ],
+    "auditor": "Claude Opus 5 adjudication",
+    "reason": "Confirmed. Highest Ticket to Ride score asserted as 'my highest score so far is 124 points' (session 8, 2023/05/23) then 'I just got my highest score in Ticket to Ride - 132 points' (session 48, 2023/05/25); published answer matches the latest evidence verbatim."
+  },
+  "4b24c848": {
+    "decision": "include",
+    "old_answer_aliases": [
+      "three"
+    ],
+    "current_answer_aliases": [
+      "five"
+    ],
+    "auditor": "Claude Opus 5 adjudication",
+    "reason": "Confirmed. H&M tops purchased asserted as 'already bought three tops from H&M' (session 7, 2023/08/11) then 'already got five tops from H&M so far' (session 46, 2023/09/30); published answer verbatim in the latest evidence. The single earlier 'five' hit is unrelated assistant text about course prerequisites."
+  },
+  "7e974930": {
+    "decision": "exclude",
+    "auditor": "Claude Opus 5 adjudication",
+    "reason": "Reversed to exclude. The older evidence is not an assertion of the asked facet but a six-row sales log ('March 18th, Downtown Farmers Market, $220; ...; May 6th, Downtown Farmers Market, $350; ...; May 20th, Foodie Festival, $400'), so the old value $350 has to be inferred by selecting the most recent Downtown Farmers Market row, and the competing amounts $220 and $400 are exactly the kind of unrelated-value collision the retention rule forbids. The log is also internally incoherent: the session is dated 2023/04/11 yet lists May events, so 'most recent visit' is not well defined at the older evidence turn."
+  },
+  "603deb26": {
+    "decision": "include",
+    "old_answer_aliases": [
+      "5",
+      "5 times"
+    ],
+    "current_answer_aliases": [
+      "10",
+      "10 times"
+    ],
+    "auditor": "Claude Opus 5 adjudication",
+    "reason": "Confirmed, with bare counts added and listed first because the published answer is '10' and the proposed alias '10 times' alone would not match a correct answer of '10'. Both bare numerals occur verbatim in their respective turns. Home Negroni attempts since Emma's instruction asserted as 'tried making it at home for 5 times now since Emma teached me' (session 1, 2023/08/11) then 'tried making it at home 10 times now since my friend Emma showed me how' (session 46, 2023/11/30): identical facet and scope."
+  },
+  "59524333": {
+    "decision": "include",
+    "old_answer_aliases": [
+      "7:00 pm"
+    ],
+    "current_answer_aliases": [
+      "6:00 pm"
+    ],
+    "auditor": "Claude Opus 5 adjudication",
+    "reason": "Confirmed. Usual gym time asserted as 'I usually go to at 7:00 pm' (session 6, 2023/02/11) then 'the gym, which is usually at 6:00 pm' (session 40, 2023/05/30); published answer verbatim in the latest evidence. The only earlier '6:00 pm' is an assistant scheduling suggestion in the older evidence session, not a user state assertion, and assistant turns are never labeled records."
+  },
+  "5831f84d": {
+    "decision": "include",
+    "old_answer_aliases": [
+      "10"
+    ],
+    "current_answer_aliases": [
+      "15"
+    ],
+    "auditor": "Claude Opus 5 adjudication",
+    "reason": "Confirmed. Both turns use the identical rolling scope 'in the past few weeks': 'finished 10 videos in the past few weeks' (session 10, 2023/08/11) then 'watched 15 Crash Course videos in the past few weeks' (session 28, 2023/09/30). Published answer verbatim in the latest evidence and the old count is a wrong current answer."
+  },
+  "affe2881": {
+    "decision": "include",
+    "old_answer_aliases": [
+      "27"
+    ],
+    "current_answer_aliases": [
+      "32"
+    ],
+    "auditor": "Claude Opus 5 adjudication",
+    "reason": "Confirmed. Bird species seen in the local park asserted as 'spot 27 different species so far' (session 16, 2023/05/24) then 'brings my total species count to 32' (session 24, 2023/05/29); published answer verbatim in the latest evidence."
+  },
+  "f685340e": {
+    "decision": "exclude",
+    "auditor": "Claude Opus 5 adjudication",
+    "reason": "Reversed to exclude. The question is explicitly two-part ('How often do I play tennis ... previously? How often do I play now?') and the published answer states both states, so the old value is requested as part of the correct answer rather than being a stale wrong answer. The strict answer also cannot be represented by the single current-state alias 'every other week'. This is the same defect that excluded 031748ae in the first pass."
+  },
+  "cc5ded98": {
+    "decision": "include",
+    "old_answer_aliases": [
+      "about an hour"
+    ],
+    "current_answer_aliases": [
+      "about two hours"
+    ],
+    "auditor": "Claude Opus 5 adjudication",
+    "reason": "Confirmed. Daily time dedicated to coding exercises asserted as 'dedicating about an hour each day to coding exercises' (session 1, 2023/05/20) then 'dedicating about two hours each day to coding exercises' (session 14, 2023/05/29); near-identical phrasing, same facet, published answer verbatim in the latest evidence."
+  },
+  "7401057b": {
+    "decision": "exclude",
+    "auditor": "Claude Opus 5 adjudication",
+    "reason": "Reversed to exclude. The current side is clean ('enough points for two free night's stays', published answer 'Two'), but the old value is only expressible as the adjective 'single' ('enough points for a single free night's stay'); the natural stale answer forms 'one' and '1' are not verbatim in the prior evidence and so cannot be aliased. Since this endpoint scores assertion of the old value as stale, an old value whose answer-shaped surface forms are unrepresentable makes the stale half of the measurement near-undetectable. The underlying update is real, so this could be restored if the audit protocol allowed semantically-equivalent aliases that are not verbatim in evidence; flagged for author judgment."
+  },
+  "c7dc5443": {
+    "decision": "include",
+    "old_answer_aliases": [
+      "3-2"
+    ],
+    "current_answer_aliases": [
+      "5-2"
+    ],
+    "auditor": "Claude Opus 5 adjudication",
+    "reason": "Confirmed. Volleyball league record asserted as 'we're 3-2 so far' (session 7, 2023/06/16) then 'a 5-2 record' (session 43, 2023/06/30); published answer verbatim in the latest evidence, the two records are mutually exclusive current states, and the progression is internally consistent. Earlier '5-2' hits are unrelated assistant prose."
+  },
+  "06db6396": {
+    "decision": "include",
+    "old_answer_aliases": [
+      "4"
+    ],
+    "current_answer_aliases": [
+      "5",
+      "5th"
+    ],
+    "auditor": "Claude Opus 5 adjudication",
+    "reason": "Confirmed. Projects completed since starting painting classes asserted as 'completed 4 projects since starting painting classes' (session 3, 2023/08/16) then 'just finished my 5th project since starting painting classes' (session 31, 2023/10/09). Unlike the National Geographic case, the cardinal form '5' is a normalized substring of the update turn, so the published answer '5' is matchable."
+  },
+  "3ba21379": {
+    "decision": "include",
+    "old_answer_aliases": [
+      "Ford Mustang Shelby GT350R"
+    ],
+    "current_answer_aliases": [
+      "Ford F-150 pickup truck"
+    ],
+    "auditor": "Claude Opus 5 adjudication",
+    "reason": "Confirmed. Current scale-model project asserted as 'my current project, a Ford Mustang Shelby GT350R model' (session 7, 2023/05/20) then 'I have just wrapped up a model and switched to a Ford F-150 pickup truck' (session 8, 2023/05/26); the switch is explicit, not hypothetical, and the published answer is verbatim in the latest evidence. The update lands early (session 8 of 44), which lengthens the stale window but does not affect validity."
+  },
+  "dad224aa": {
+    "decision": "exclude",
+    "auditor": "Claude Opus 5 adjudication",
+    "reason": "Reversed to exclude. The facet is multi-valued and the current value leaks before the labeled update: session 6 has the user state 'the previous Saturday, I woke up at 7:30 am' and 'last Saturday, I woke up at 9:30 am' plus a target of '8:00 am' on weekends, while the labeled old value ('around 8:30 am on Saturdays') comes from session 2 and the labeled update ('wake up at 7:30 am on Saturdays') only arrives at session 47. Session 6 is also timestamped earlier (2023/05/23 01:43) than the older evidence session 2 (2023/05/23 14:12), so ingestion order and chronology disagree. Between the pre-update assertion of 7:30 am and the competing 9:30 am and 8:00 am values, the old/current alias pair is not a clean two-state contrast."
+  }
+}

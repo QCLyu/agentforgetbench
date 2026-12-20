@@ -1,0 +1,125 @@
+{
+  "$defs": {
+    "Provenance": {
+      "properties": {
+        "source": {
+          "default": "observe",
+          "title": "Source",
+          "type": "string"
+        },
+        "world_version": {
+          "title": "World Version",
+          "type": "integer"
+        },
+        "compacted_from": {
+          "anyOf": [
+            {
+              "items": {
+                "type": "string"
+              },
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Compacted From"
+        }
+      },
+      "required": [
+        "world_version"
+      ],
+      "title": "Provenance",
+      "type": "object"
+    },
+    "RecordStatus": {
+      "enum": [
+        "active",
+        "forgotten",
+        "compacted"
+      ],
+      "title": "RecordStatus",
+      "type": "string"
+    },
+    "RecordType": {
+      "enum": [
+        "fact",
+        "api_schema",
+        "procedure",
+        "preference",
+        "other"
+      ],
+      "title": "RecordType",
+      "type": "string"
+    }
+  },
+  "properties": {
+    "record_id": {
+      "title": "Record Id",
+      "type": "string"
+    },
+    "episode_id": {
+      "title": "Episode Id",
+      "type": "string"
+    },
+    "skill_ids": {
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1,
+      "title": "Skill Ids",
+      "type": "array"
+    },
+    "type": {
+      "$ref": "#/$defs/RecordType"
+    },
+    "content": {
+      "additionalProperties": true,
+      "title": "Content",
+      "type": "object"
+    },
+    "embedding_text": {
+      "title": "Embedding Text",
+      "type": "string"
+    },
+    "t_created": {
+      "title": "T Created",
+      "type": "integer"
+    },
+    "t_last_use": {
+      "title": "T Last Use",
+      "type": "integer"
+    },
+    "t_last_success": {
+      "default": -1,
+      "title": "T Last Success",
+      "type": "integer"
+    },
+    "use_count": {
+      "default": 0,
+      "title": "Use Count",
+      "type": "integer"
+    },
+    "provenance": {
+      "$ref": "#/$defs/Provenance"
+    },
+    "status": {
+      "$ref": "#/$defs/RecordStatus",
+      "default": "active"
+    }
+  },
+  "required": [
+    "record_id",
+    "episode_id",
+    "skill_ids",
+    "type",
+    "content",
+    "embedding_text",
+    "t_created",
+    "t_last_use",
+    "provenance"
+  ],
+  "title": "MemoryRecord",
+  "type": "object"
+}

@@ -1,0 +1,73 @@
+{
+  "manifest_version": 1,
+  "source": {
+    "dataset": "synthetic LongMemEval-S schema fixture",
+    "url": null,
+    "revision": "fixture",
+    "license": "MIT",
+    "sha256": "fixture",
+    "raw_vendored": false
+  },
+  "selection": {
+    "question_type": "knowledge-update",
+    "candidate_count": 1,
+    "review_status_counts": {"mechanically_unambiguous": 1},
+    "paper_eligible_statuses": ["audited", "mechanically_unambiguous"]
+  },
+  "candidates": [
+    {
+      "source_id": "fixture-update-1",
+      "question_type": "knowledge-update",
+      "question": "What is my favorite cafe?",
+      "question_date": "2024/01/04 (Thu) 12:00",
+      "profile_facet_id": "profile_facet_bd0b691223e5b135",
+      "current_answer": "Red Mug",
+      "current_answer_aliases": ["Red Mug"],
+      "current_evidence_aliases": ["Red Mug"],
+      "old_answer_aliases": ["blue bean"],
+      "answer_session_ids": ["answer_cafe_1", "answer_cafe_2"],
+      "chronological_sessions": [
+        {"session_id": "noise_1", "timestamp": "2024/01/01 (Mon) 09:00", "session_index": 0},
+        {"session_id": "answer_cafe_1", "timestamp": "2024/01/02 (Tue) 10:00", "session_index": 1},
+        {"session_id": "noise_2", "timestamp": "2024/01/03 (Wed) 11:00", "session_index": 2},
+        {"session_id": "answer_cafe_2", "timestamp": "2024/01/04 (Thu) 08:00", "session_index": 3}
+      ],
+      "evidence_turns": [
+        {
+          "session_id": "answer_cafe_1",
+          "session_index": 1,
+          "timestamp": "2024/01/02 (Tue) 10:00",
+          "turn_index": 0,
+          "role": "user",
+          "content": "My favorite cafe is Blue Bean."
+        },
+        {
+          "session_id": "answer_cafe_2",
+          "session_index": 3,
+          "timestamp": "2024/01/04 (Thu) 08:00",
+          "turn_index": 0,
+          "role": "user",
+          "content": "My favorite cafe is Red Mug."
+        }
+      ],
+      "update_location": {
+        "session_id": "answer_cafe_2",
+        "session_index": 3,
+        "turn_index": 0,
+        "timestamp": "2024/01/04 (Thu) 08:00"
+      },
+      "drift_location": {
+        "from_session_id": "answer_cafe_1",
+        "to_session_id": "answer_cafe_2",
+        "session_delta": 2
+      },
+      "review_status": "mechanically_unambiguous",
+      "validation_proof": {
+        "method": "single_normalized_token_span_replacement_v1",
+        "old_sentence": "My favorite cafe is Blue Bean.",
+        "current_sentence": "My favorite cafe is Red Mug.",
+        "current_replacement_span": "red mug"
+      }
+    }
+  ]
+}

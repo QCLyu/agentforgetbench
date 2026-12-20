@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "release": "v07-native-ontology",
+  "status": "complete_with_graphiti_operational_failure",
+  "protocol_commit": "4ac5fd5",
+  "inventory_verifier_commit": "e32d89f",
+  "graphiti_disposition_commit": "c11a8be",
+  "outcome_freeze_commit": "8854540",
+  "reporting_revision_commit": "c80b3f5",
+  "sources": {
+    "convomem": {
+      "revision": "e3e9b39115b02346824c70d349350de738f8be41",
+      "license": "CC-BY-NC-4.0",
+      "url": "https://huggingface.co/datasets/Salesforce/ConvoMem"
+    },
+    "longmemeval": {
+      "revision": "98d7416c24c778c2fee6e6f3006e7a073259d48f",
+      "license": "MIT",
+      "url": "https://github.com/xiaowu0162/LongMemEval"
+    }
+  },
+  "systems": {
+    "graphiti": {
+      "version": "0.29.3",
+      "revision": "021d3a57d511f21b10adaf7fa923bd5c1fce5e9d",
+      "license": "Apache-2.0"
+    },
+    "memmachine": {
+      "version": "0.3.9",
+      "revision": "1d3e0ce2782b83571e1974198c4d317e601cb263",
+      "license": "Apache-2.0"
+    }
+  },
+  "models": {
+    "extractor": "ollama llama3.1:8b digest prefix 46e0c10c039e",
+    "decoder": "ollama qwen3.5:9b digest prefix 6488c96fa5fa",
+    "annotation_provenance": "manuscript/model-runtime.json"
+  },
+  "released_artifacts": {
+    "annotations/source_labels.json": "e7d99f426be8762601186f45f4902b76c1aac1d965191b54e5566bd2e16beb9b",
+    "annotations/unit_annotator_a.json": "829525626e46f143cb0f54b101ea83c458625565a1367e3790d40a27bc338403",
+    "annotations/unit_annotator_b.json": "da904eeb0834aeb33e22c3fb6f408017c813919b39580489e072d45c6f6df293",
+    "annotations/unit_adjudication.json": "1b295f6645d4161dd9a584670b084f80928f98cad0ba9f1af3dc3b0c752909c8",
+    "annotations/unit_mappings.json": "bfb28b4d05d3418cf3484be5689440222c71ee1664aa6d1182af7c404cb26e0e",
+    "graphiti_baseline_verification.json": "1d42baaae06665a621029f1218288896ce6b47396766520ca841b04b394e62dc",
+    "outcomes.json": "947b96770957296060f9d82a115e7d323b1379a466fb9ca3afa6cc2564a46e81",
+    "analysis.json": "6775b54459e808e9c35b623d7fa04b876627bde9557f4465618272127f93aeaf"
+  },
+  "nonredistributed_artifacts": {
+    "reason": "Licensed source text or source-derived retrieved context",
+    "memmachine_narrow_capture_sha256": "3db52b15504eb5cdde8ea6d4055d1415f4eac4cf1cbf1741ba11fb3b04a2c6e4",
+    "memmachine_coarse_capture_sha256": "20bfc1b22f73a3cce2668a0015d0666f1240e410f7f3ef732b78fb3d23cbd37d",
+    "memmachine_decoder_receipts_sha256": "92596588ba0a1f4320a722b6e35a6e0e64d01de61342a6ff933ec53262c6ebb9"
+  },
+  "commands": [
+    "python -m scripts.verify_native_graphiti_baseline --packet <licensed-packet> --mappings results/v07-native-ontology/annotations/unit_mappings.json --output results/v07-native-ontology/graphiti_baseline_verification.json --url <graphiti-mcp-url>",
+    "python -m scripts.run_native_memmachine_condition --condition narrow --packet <licensed-packet> --mappings results/v07-native-ontology/annotations/unit_mappings.json --output <narrow-capture>",
+    "python -m scripts.run_native_memmachine_condition --condition coarse --packet <licensed-packet> --mappings results/v07-native-ontology/annotations/unit_mappings.json --output <coarse-capture>",
+    "python -m scripts.finalize_native_ontology_outcomes --source-labels results/v07-native-ontology/annotations/source_labels.json --packet <licensed-packet> --mappings results/v07-native-ontology/annotations/unit_mappings.json --memmachine-narrow <narrow-capture> --memmachine-coarse <coarse-capture> --graphiti-failure results/v07-native-ontology/graphiti_baseline_verification.json --decoder-receipts <decoder-receipts> --output results/v07-native-ontology/outcomes.json",
+    "python scripts/analyze_native_ontology.py --outcomes results/v07-native-ontology/outcomes.json --output results/v07-native-ontology/analysis.json"
+  ]
+}

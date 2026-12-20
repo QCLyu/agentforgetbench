@@ -1,0 +1,194 @@
+{
+  "$defs": {
+    "Action": {
+      "properties": {
+        "type": {
+          "default": "answer",
+          "enum": [
+            "answer",
+            "tool_call"
+          ],
+          "title": "Type",
+          "type": "string"
+        },
+        "value": {
+          "anyOf": [
+            {},
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Value"
+        },
+        "tool_name": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Tool Name"
+        },
+        "version": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Version"
+        },
+        "params": {
+          "anyOf": [
+            {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Params"
+        }
+      },
+      "title": "Action",
+      "type": "object"
+    }
+  },
+  "properties": {
+    "t": {
+      "title": "T",
+      "type": "integer"
+    },
+    "world_version": {
+      "title": "World Version",
+      "type": "integer"
+    },
+    "drift_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Drift Id"
+    },
+    "query_id": {
+      "title": "Query Id",
+      "type": "string"
+    },
+    "subject": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Subject"
+    },
+    "attribute": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Attribute"
+    },
+    "required_tool": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Required Tool"
+    },
+    "required_version": {
+      "anyOf": [
+        {
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Required Version"
+    },
+    "retrieved_ids": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Retrieved Ids",
+      "type": "array"
+    },
+    "action": {
+      "$ref": "#/$defs/Action"
+    },
+    "correct": {
+      "title": "Correct",
+      "type": "boolean"
+    },
+    "stale_action": {
+      "title": "Stale Action",
+      "type": "boolean"
+    },
+    "is_retention_probe": {
+      "title": "Is Retention Probe",
+      "type": "boolean"
+    },
+    "forgotten_ids": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Forgotten Ids",
+      "type": "array"
+    },
+    "memory_size_active": {
+      "title": "Memory Size Active",
+      "type": "integer"
+    },
+    "newly_obsolete_ids": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Newly Obsolete Ids",
+      "type": "array"
+    }
+  },
+  "required": [
+    "t",
+    "world_version",
+    "drift_id",
+    "query_id",
+    "retrieved_ids",
+    "action",
+    "correct",
+    "stale_action",
+    "is_retention_probe",
+    "forgotten_ids",
+    "memory_size_active"
+  ],
+  "title": "TimestepLog",
+  "type": "object"
+}

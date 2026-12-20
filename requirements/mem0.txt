@@ -1,0 +1,7 @@
+# Isolated Mem0 OSS baseline environment.
+mem0ai==2.1.0
+ollama==0.6.2
+qdrant-client==1.19.1
+fastembed==0.8.1
+spacy==3.8.16
+en-core-web-sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl
